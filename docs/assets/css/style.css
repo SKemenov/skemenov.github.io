@@ -307,27 +307,20 @@ figcaption { color: var(--muted); font-size: 15px; text-align: center; margin-to
 /* Home */
 .hero .hero-avatar { width: 140px; height: 140px; display: block; margin: 0 auto 16px; filter: drop-shadow(0 0 24px var(--glow)); }
 .grid.apps { gap: 32px; }
-/* The whole card is the link; on hover it gets the screenshots' teal edge and glow. */
+/* The whole card is the link; its hover is shared with the contact squares (below). */
 .card.app {
   padding: 24px;
   display: block;
   color: inherit;
   text-decoration: none;
-  transition: border-color .2s, box-shadow .2s, transform .2s;
 }
-.card.app:hover, .card.app:focus-visible {
-  border-color: var(--edge);
-  box-shadow: var(--lift);
-  transform: translateY(-2px);
-}
-@media (prefers-reduced-motion: reduce) { .card.app { transition: none; } .card.app:hover { transform: none; } }
 .app-head { display: flex; align-items: center; gap: 16px; margin-bottom: 8px; }
 .app-head img { width: 64px; height: 64px; flex: none; filter: drop-shadow(0 10px 24px var(--shadow)); }
 .app-head strong { display: block; color: var(--text); font-size: 21px; letter-spacing: -0.01em; }
 .app-head span span { color: var(--accent); font-size: 14px; }
 
 section[id] { scroll-margin-top: 96px; }  /* clear the sticky header on #anchors */
-/* Icon-only squares (names are aria-labels) with the app cards' hover. */
+/* Icon-only squares (names are aria-labels). */
 .contact-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; }
 .contact-links a {
   display: inline-flex;
@@ -338,15 +331,16 @@ section[id] { scroll-margin-top: 96px; }  /* clear the sticky header on #anchors
   border-radius: 12px;
   border: 1px solid var(--border);
   background: var(--surface);
-  transition: border-color .2s, box-shadow .2s, transform .2s;
 }
 .contact-links a svg { width: 22px; height: 22px; color: var(--accent); }
-.contact-links a:hover, .contact-links a:focus-visible {
-  border-color: var(--edge);
-  box-shadow: var(--lift);
-  transform: translateY(-2px);
+/* App cards and contact squares: on hover or keyboard focus they get the screenshots' teal edge and glow,
+   and lift; with reduced motion they keep the edge and glow without the lift. */
+.card.app, .contact-links a { transition: border-color .2s, box-shadow .2s, transform .2s; }
+:is(.card.app, .contact-links a):is(:hover, :focus-visible) { border-color: var(--edge); box-shadow: var(--lift); transform: translateY(-2px); }
+@media (prefers-reduced-motion: reduce) {
+  .card.app, .contact-links a { transition: none; }
+  :is(.card.app, .contact-links a):is(:hover, :focus-visible) { transform: none; }
 }
-@media (prefers-reduced-motion: reduce) { .contact-links a { transition: none; } .contact-links a:hover { transform: none; } }
 
 /* Nutrition labels */
 .label { text-align: center; }
