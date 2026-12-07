@@ -228,6 +228,9 @@ ul.checks li::before { content: "✓"; position: absolute; left: 0; color: var(-
     drop-shadow(0 0 1px color-mix(in srgb, var(--accent) 45%, transparent))
     drop-shadow(0 30px 70px var(--glow))
     drop-shadow(0 16px 32px var(--shadow));
+  /* Its own layer, repainted whole: without it Safari sometimes repaints only the image's box after
+     the first paint, leaving the glow outside the box dark until a scroll. */
+  will-change: filter;
 }
 .hero-shot { max-width: 960px; margin: 24px auto 0; }
 figure { margin: 0; }
