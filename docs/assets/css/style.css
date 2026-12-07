@@ -24,7 +24,7 @@
   --glow-soft: color-mix(in srgb, var(--btn) 18%, transparent);
   --glow-indigo: rgba(99, 102, 241, .14);
   --shadow: rgba(0, 0, 0, .45);
-  --lift: 0 0 0 .5px color-mix(in srgb, var(--accent) 60%, transparent), 0 30px 70px -10px var(--glow), 0 16px 32px var(--shadow);
+  --lift: 0 0 0 .5px var(--edge), 0 30px 70px -10px var(--glow), 0 16px 32px var(--shadow);
   --radius: 18px;
   --wide: 1080px;
   --narrow: 720px;
@@ -112,8 +112,8 @@ section:has(> .carousel) + * { margin-top: 28px; }  /* margins collapse, so both
 }
 
 /* The avatar floats; its glow follows its outline. */
-.avatar { filter: drop-shadow(0 0 10px color-mix(in srgb, var(--btn) 35%, transparent)); }
-.brand .avatar { filter: drop-shadow(0 0 4px color-mix(in srgb, var(--btn) 35%, transparent)); }
+.avatar { filter: drop-shadow(0 0 10px var(--glow)); }
+.brand .avatar { filter: drop-shadow(0 0 4px var(--glow)); }
 
 /* Type */
 h1, h2, h3 { color: var(--text); letter-spacing: -0.02em; }
@@ -135,7 +135,7 @@ code { font: 0.9em ui-monospace, SFMono-Regular, Menlo, monospace; background: v
 
 /* Hero */
 .hero { text-align: center; padding: 72px 0 24px; }
-.hero .app-icon { width: 96px; height: 96px; display: block; margin: 0 auto 20px; filter: drop-shadow(0 16px 40px rgba(0, 0, 0, .5)); }
+.hero .app-icon { width: 96px; height: 96px; display: block; margin: 0 auto 20px; filter: drop-shadow(0 16px 40px var(--shadow)); }
 .hero h1 {
   font-size: clamp(44px, 8vw, 88px);
   line-height: .98;
@@ -209,8 +209,8 @@ ul.checks li::before { content: "✓"; position: absolute; left: 0; color: var(-
   display: grid; place-items: center;
   border-radius: 10px;
   color: var(--accent);
-  background: color-mix(in srgb, var(--accent) 18%, transparent);
-  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--accent) 35%, transparent);
+  background: var(--tint);
+  box-shadow: inset 0 0 0 1px var(--edge-soft);
   font-weight: 700;
 }
 
@@ -260,7 +260,7 @@ figcaption { color: var(--muted); font-size: 15px; text-align: center; margin-to
   border-radius: 28px;
   border: 1px solid var(--border);
   background:
-    radial-gradient(70% 60% at 50% 100%, color-mix(in srgb, var(--btn) 16%, transparent), transparent 70%),
+    radial-gradient(70% 60% at 50% 100%, var(--glow-soft), transparent 70%),
     var(--surface);
   overflow: hidden;
 }
@@ -285,7 +285,7 @@ figcaption { color: var(--muted); font-size: 15px; text-align: center; margin-to
   padding: 0;
   cursor: pointer;
 }
-.carousel-nav button:hover:not(:disabled) { border-color: color-mix(in srgb, var(--accent) 45%, transparent); color: var(--accent); }
+.carousel-nav button:hover:not(:disabled) { border-color: var(--edge); color: var(--accent); }
 .carousel-nav button:disabled { opacity: .35; cursor: default; }
 @media (prefers-reduced-motion: reduce) { .track { scroll-behavior: auto; } }
 
@@ -305,7 +305,7 @@ figcaption { color: var(--muted); font-size: 15px; text-align: center; margin-to
 }
 
 /* Home */
-.hero .hero-avatar { width: 140px; height: 140px; display: block; margin: 0 auto 16px; filter: drop-shadow(0 0 24px color-mix(in srgb, var(--btn) 35%, transparent)); }
+.hero .hero-avatar { width: 140px; height: 140px; display: block; margin: 0 auto 16px; filter: drop-shadow(0 0 24px var(--glow)); }
 .grid.apps { gap: 32px; }
 /* The whole card is the link; on hover it gets the screenshots' teal edge and glow. */
 .card.app {
@@ -371,7 +371,7 @@ section[id] { scroll-margin-top: 96px; }  /* clear the sticky header on #anchors
   border-radius: 50%;
   font-size: 14px; font-weight: 700;
   color: var(--accent);
-  background: color-mix(in srgb, var(--accent) 12%, transparent);
+  background: var(--tint);
   box-shadow: inset 0 0 0 1px var(--edge-soft);
 }
 
@@ -429,7 +429,7 @@ footer a:hover { color: var(--text); }
 .languages-list {
   margin: auto; padding: 8px; min-width: 200px;
   color: var(--text); background: var(--surface-raised); border: 1px solid var(--edge-soft); border-radius: 14px;
-  box-shadow: 0 12px 40px rgba(0, 0, 0, .5), 0 0 24px var(--glow-soft);
+  box-shadow: 0 12px 40px var(--shadow), 0 0 24px var(--glow-soft);
 }
 .languages-list::backdrop { background: var(--scrim); }
 .languages-list ul { list-style: none; margin: 0; padding: 0; }
