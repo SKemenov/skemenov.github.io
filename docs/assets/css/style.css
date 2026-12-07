@@ -5,7 +5,7 @@
   --bg: #03100f;
   --surface: rgba(255, 255, 255, .04);
   --surface-strong: rgba(255, 255, 255, .07);
-  --surface-raised: #0a1f1d;  /* opaque: popovers sit over the page */
+  --surface-raised: color-mix(in srgb, white 4%, var(--bg));  /* --surface over --bg, opaque: popovers sit over the page */
   --border: rgba(255, 255, 255, .09);
   --border-strong: rgba(255, 255, 255, .2);
   --bar: color-mix(in srgb, var(--bg) 60%, transparent);
@@ -333,12 +333,15 @@ section[id] { scroll-margin-top: 96px; }  /* clear the sticky header on #anchors
   background: var(--surface);
 }
 .contact-links a svg { width: 22px; height: 22px; color: var(--accent); }
-/* App cards and contact squares: on hover or keyboard focus they get the screenshots' teal edge and glow,
-   and lift; with reduced motion they keep the edge and glow without the lift. */
-.card.app, .contact-links a { transition: border-color .2s, box-shadow .2s, transform .2s; }
-:is(.card.app, .contact-links a):is(:hover, :focus-visible) { border-color: var(--edge); box-shadow: var(--lift); transform: translateY(-2px); }
+/* Cards: app cards, contact squares and the language list. On hover or keyboard focus they get the
+   screenshots' teal edge and glow; only the links lift (the list stays anchored to the globe), and
+   with reduced motion nothing moves. */
+.card.app, .contact-links a, .languages-list { transition: border-color .2s, box-shadow .2s, transform .2s; }
+:is(.card.app, .contact-links a):is(:hover, :focus-visible),
+.languages-list:is(:hover, :focus-within) { border-color: var(--edge); box-shadow: var(--lift); }
+:is(.card.app, .contact-links a):is(:hover, :focus-visible) { transform: translateY(-2px); }
 @media (prefers-reduced-motion: reduce) {
-  .card.app, .contact-links a { transition: none; }
+  .card.app, .contact-links a, .languages-list { transition: none; }
   :is(.card.app, .contact-links a):is(:hover, :focus-visible) { transform: none; }
 }
 
@@ -422,8 +425,7 @@ footer a:hover { color: var(--text); }
 .lang-button:hover, .lang-button:hover svg { color: var(--accent); }
 .languages-list {
   margin: auto; padding: 8px; min-width: 200px;
-  color: var(--text); background: var(--surface-raised); border: 1px solid var(--edge-soft); border-radius: 14px;
-  box-shadow: 0 12px 40px var(--shadow), 0 0 24px var(--glow-soft);
+  color: var(--text); background: var(--surface-raised); border: 1px solid var(--border); border-radius: var(--radius);
 }
 .languages-list::backdrop { background: var(--scrim); }
 .languages-list ul { list-style: none; margin: 0; padding: 0; }
