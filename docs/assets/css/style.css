@@ -50,6 +50,28 @@
   --sp-block-xl: 72px;
   --sp-block-xxl: 96px;
   --sp-footer: calc(var(--sp-m) + 1px);  /* header bar side padding + its 1px border: footer content sits under the header's */
+  --size-icon-xs: 18px;       /* globe in the language button */
+  --size-icon-s: 20px;        /* footer icons */
+  --size-icon-m: 22px;        /* contact square icons, features icon column */
+  --size-step: 28px;          /* step number badge */
+  --size-glyph: 36px;         /* card glyph, feedback icon column */
+  --size-glyph-l: 44px;       /* label glyph */
+  --size-app-icon-s: 36px;    /* header app icon */
+  --size-app-icon-m: 64px;    /* home app card icons */
+  --size-app-icon-l: 96px;    /* hero app icon */
+  --size-avatar-s: 32px;      /* brand avatar (home header) */
+  --size-avatar-m: 64px;      /* footer avatar */
+  --size-avatar-l: 140px;     /* home hero avatar */
+  --size-tap: 44px;           /* carousel arrows, footer icon tap targets */
+  --size-tile: 56px;          /* contact squares */
+  --size-control-min: 32px;   /* language button min-height */
+  --size-store-badge: 48px;   /* Apple's badge: at least 40px tall */
+  --width-list-min: 200px;    /* label list column, popover */
+  --width-card-min: 260px;    /* grid column */
+  --width-shot-tall: 320px;   /* stacked tall shot */
+  --width-shot-column: 360px; /* split screenshot column */
+  --width-slide: 900px;       /* carousel slide */
+  --width-hero-shot: 960px;   /* hero shot */
   --border-s: 1px;
   --border-m: 2px;
   --wide: 1080px;
@@ -127,8 +149,8 @@ section:has(> .carousel) + * { margin-top: var(--sp-block-xs); }  /* margins col
   font-weight: 600;
   text-decoration: none;
 }
-.brand img { width: 32px; height: 32px; }
-.brand .app-mark { width: 36px; height: 36px; }
+.brand img { width: var(--size-avatar-s); height: var(--size-avatar-s); }
+.brand .app-mark { width: var(--size-app-icon-s); height: var(--size-app-icon-s); }
 .site nav { display: flex; gap: var(--sp-xxl); }
 .site nav a { color: var(--muted); text-decoration: none; font-size: 15px; }
 .site nav a:hover, .site nav a[aria-current="page"] { color: var(--text); }
@@ -162,7 +184,7 @@ code { font: 0.9em var(--mono); background: var(--surface-strong); padding: var(
 
 /* Hero */
 .hero { text-align: center; padding: var(--sp-block-xl) 0 var(--sp-xxxl); }
-.hero .app-icon { width: 96px; height: 96px; display: block; margin: 0 auto var(--sp-xxl); filter: drop-shadow(0 16px 40px var(--shadow)); }
+.hero .app-icon { width: var(--size-app-icon-l); height: var(--size-app-icon-l); display: block; margin: 0 auto var(--sp-xxl); filter: drop-shadow(0 16px 40px var(--shadow)); }
 .hero h1 {
   font-size: clamp(44px, 8vw, 88px);
   line-height: .98;
@@ -188,7 +210,7 @@ code { font: 0.9em var(--mono); background: var(--surface-strong); padding: var(
 .ctas { display: flex; gap: var(--sp-m); justify-content: center; flex-wrap: wrap; align-items: center; margin-top: var(--sp-block-s); }
 /* Apple's artwork, unmodified; the 12px gap is the required clear space (a quarter of its height). */
 .store-badge { display: block; line-height: 0; }
-.store-badge img { height: 48px; width: auto; }
+.store-badge img { height: var(--size-store-badge); width: auto; }
 .btn {
   display: inline-block;
   padding: var(--sp-l) var(--sp-block-xs);
@@ -219,11 +241,11 @@ code { font: 0.9em var(--mono); background: var(--surface-strong); padding: var(
 .card .keys { margin-top: var(--sp-xl); display: flex; flex-wrap: wrap; gap: var(--sp-s); }
 kbd { font: 500 13px/1 var(--mono); color: var(--text); letter-spacing: .15em; padding: var(--sp-xs) calc(var(--sp-s) - .15em) var(--sp-xs) var(--sp-s); border-radius: var(--radius-xxs); border: var(--border-s) solid var(--border); background: var(--surface); }
 .card ul { margin: 0; padding-left: var(--sp-xl); }
-.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: var(--sp-xl); }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(var(--width-card-min), 1fr)); gap: var(--sp-xl); }
 .grid .card { margin: 0; }
 /* Three cards: flex, so a card left alone on the second row sits centered at the same width. */
 .grid.trio { display: flex; flex-wrap: wrap; justify-content: center; }
-.grid.trio .card { flex: 1 1 260px; max-width: calc(50% - 8px); }
+.grid.trio .card { flex: 1 1 var(--width-card-min); max-width: calc(50% - 8px); }
 @media (max-width: 560px) { .grid.trio .card { max-width: none; } }
 .grid.pairs { grid-template-columns: repeat(auto-fit, minmax(min(340px, 100%), 1fr)); }  /* 2 × 2, not 3 + 1 */
 ul.checks { list-style: none; padding: 0; margin: var(--sp-s) 0 0; display: grid; gap: var(--sp-xxs); }
@@ -236,7 +258,7 @@ ul.checks li::before { content: "✓"; position: absolute; left: 0; color: var(-
 .beta-line { text-align: center; }
 .beta-line p:not(.eyebrow) { color: var(--muted); margin-top: var(--sp-m); }
 .glyph {
-  width: 36px; height: 36px;
+  width: var(--size-glyph); height: var(--size-glyph);
   display: grid; place-items: center;
   border-radius: var(--radius-s);
   color: var(--accent);
@@ -263,7 +285,7 @@ ul.checks li::before { content: "✓"; position: absolute; left: 0; color: var(-
      the first paint, leaving the glow outside the box dark until a scroll. */
   will-change: filter;
 }
-.hero-shot { max-width: 960px; margin: var(--sp-xxxl) auto 0; }
+.hero-shot { max-width: var(--width-hero-shot); margin: var(--sp-xxxl) auto 0; }
 figure { margin: 0; }
 figcaption { color: var(--muted); font-size: 15px; text-align: center; margin-top: var(--sp-m); }
 
@@ -272,7 +294,7 @@ figcaption { color: var(--muted); font-size: 15px; text-align: center; margin-to
 .track {
   display: grid;
   grid-auto-flow: column;
-  grid-auto-columns: min(86%, 900px);
+  grid-auto-columns: min(86%, var(--width-slide));
   gap: var(--sp-xxxl);
   margin: 0;
   padding: var(--sp-s) 0 var(--sp-xxxl);
@@ -309,7 +331,7 @@ figcaption { color: var(--muted); font-size: 15px; text-align: center; margin-to
 .caption strong { color: var(--text); font-weight: 600; }
 .carousel-nav { display: flex; justify-content: flex-end; gap: var(--sp-xl); margin-top: var(--sp-xxs); }
 .carousel-nav button {
-  width: 44px; height: 44px;
+  width: var(--size-tap); height: var(--size-tap);
   border-radius: var(--radius-circle);
   border: var(--border-s) solid var(--border);
   background: var(--surface-strong);
@@ -329,17 +351,17 @@ figcaption { color: var(--muted); font-size: 15px; text-align: center; margin-to
 .stage.wide .shot.framed img { max-width: 100cqw; max-height: 100cqh; }
 
 /* Two columns: a tall screenshot beside its text. */
-.split { display: grid; grid-template-columns: minmax(0, 360px) minmax(0, 1fr); gap: var(--sp-block-l); align-items: center; }
+.split { display: grid; grid-template-columns: minmax(0, var(--width-shot-column)) minmax(0, 1fr); gap: var(--sp-block-l); align-items: center; }
 .split .shot.tall img { border-radius: var(--radius-l); }
 .split .sub { margin: var(--sp-m) 0; }
 @media (max-width: 760px) {
   .split { grid-template-columns: 1fr; gap: var(--sp-block-s); }
-  .split .shot.tall { max-width: 320px; margin: 0 auto; }
+  .split .shot.tall { max-width: var(--width-shot-tall); margin: 0 auto; }
   .split .eyebrow, .split h2 { text-align: center; }  /* stacked: match the centered section heads */
 }
 
 /* Home */
-.hero .hero-avatar { width: 140px; height: 140px; display: block; margin: 0 auto var(--sp-xl); filter: drop-shadow(0 0 24px var(--glow)); }
+.hero .hero-avatar { width: var(--size-avatar-l); height: var(--size-avatar-l); display: block; margin: 0 auto var(--sp-xl); filter: drop-shadow(0 0 24px var(--glow)); }
 .grid.apps { gap: var(--sp-block-s); }
 /* The whole card is the link; its hover is shared with the contact squares (below). */
 .card.app {
@@ -348,7 +370,7 @@ figcaption { color: var(--muted); font-size: 15px; text-align: center; margin-to
   text-decoration: none;
 }
 .app-head { display: flex; align-items: center; gap: var(--sp-xl); margin-bottom: var(--sp-s); }
-.app-head img { width: 64px; height: 64px; flex: none; filter: drop-shadow(0 10px 24px var(--shadow)); }
+.app-head img { width: var(--size-app-icon-m); height: var(--size-app-icon-m); flex: none; filter: drop-shadow(0 10px 24px var(--shadow)); }
 .app-head strong { display: block; color: var(--text); font-size: 21px; letter-spacing: -0.01em; }
 .app-head span span { color: var(--accent); font-size: 14px; }
 
@@ -359,13 +381,13 @@ section[id] { scroll-margin-top: var(--sp-block-xxl); }  /* clear the sticky hea
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 56px;
-  height: 56px;
+  width: var(--size-tile);
+  height: var(--size-tile);
   border-radius: var(--radius-m);
   border: var(--border-s) solid var(--border);
   background: var(--surface);
 }
-.contact-links a svg { width: 22px; height: 22px; color: var(--accent); }
+.contact-links a svg { width: var(--size-icon-m); height: var(--size-icon-m); color: var(--accent); }
 /* Cards: app cards, contact squares and the language list. On hover or keyboard focus they get the
    screenshots' teal edge and glow; only the links lift (the list stays anchored to the globe), and
    with reduced motion nothing moves. */
@@ -380,23 +402,23 @@ section[id] { scroll-margin-top: var(--sp-block-xxl); }  /* clear the sticky hea
 
 /* Nutrition labels */
 .label { text-align: center; }
-.label .glyph { margin: 0 auto var(--sp-m); width: 44px; height: 44px; border-radius: var(--radius-circle); font-size: 20px; }
+.label .glyph { margin: 0 auto var(--sp-m); width: var(--size-glyph-l); height: var(--size-glyph-l); border-radius: var(--radius-circle); font-size: 20px; }
 .label h3 { margin: 0 0 var(--sp-xxs); }
-.label ul { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: var(--sp-m) var(--sp-xl); text-align: left; margin-top: var(--sp-xxl); }
+.label ul { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(var(--width-list-min), 1fr)); gap: var(--sp-m) var(--sp-xl); text-align: left; margin-top: var(--sp-xxl); }
 .label li { color: var(--text); margin: 0; }
 .label ul:not(.features) li::before { content: "✓ "; color: var(--accent); }
 /* Feature list: icon in its own column, so wrapped text stays aligned with the first line. */
 .features { align-items: center; }
-.features li { display: grid; grid-template-columns: 22px 1fr; column-gap: var(--sp-m); align-items: center; }
+.features li { display: grid; grid-template-columns: var(--size-icon-m) 1fr; column-gap: var(--sp-m); align-items: center; }
 .features svg { color: var(--accent); }
 
 /* Numbered steps */
 .steps { counter-reset: step; list-style: none; padding: 0; }
-.steps li { counter-increment: step; position: relative; padding-left: calc(28px + var(--sp-xl)); margin: var(--sp-xl) 0; }  /* badge + gap */
+.steps li { counter-increment: step; position: relative; padding-left: calc(var(--size-step) + var(--sp-xl)); margin: var(--sp-xl) 0; }  /* badge + gap */
 .steps li::before {
   content: counter(step);
   position: absolute; left: 0; top: -1px;
-  width: 28px; height: 28px;
+  width: var(--size-step); height: var(--size-step);
   display: grid; place-items: center;
   border-radius: var(--radius-circle);
   font-size: 14px; font-weight: 700;
@@ -418,11 +440,11 @@ main.page > p:not([class]), main.page > ul { color: var(--prose); }
 main.page > :is(.meta, ul) + .eyebrow { margin-top: var(--sp-block-xs); }
 main.page > .eyebrow + ul { margin-top: var(--sp-s); }
 .contact { margin: var(--sp-block-s) 0; }
-.contact p { display: grid; grid-template-columns: 36px 1fr; column-gap: var(--sp-m); align-items: center; margin: var(--sp-m) 0; font-size: 16px; }
+.contact p { display: grid; grid-template-columns: var(--size-glyph) 1fr; column-gap: var(--sp-m); align-items: center; margin: var(--sp-m) 0; font-size: 16px; }
 .contact p.note { display: block; border-top: var(--border-s) solid var(--border); padding-top: var(--sp-m); }
 
 /* Footer: avatar + name over year leading, contact icons centered, language trailing; all top-aligned.
-   The outer columns mirror each other (64px + 1fr each side), so the middle sits on the true center.
+   The outer columns mirror each other (avatar + 1fr each side), so the middle sits on the true center.
    On a phone everything stacks beside the avatar. Line and content follow the header bar: the page inset,
    content --sp-footer inside (bar padding + border). */
 footer {
@@ -434,14 +456,14 @@ footer {
   color: var(--muted);
   font-size: 14px;
   display: grid;
-  grid-template-columns: 64px minmax(0, 1fr) auto minmax(0, 1fr) 64px;
+  grid-template-columns: var(--size-avatar-m) minmax(0, 1fr) auto minmax(0, 1fr) var(--size-avatar-m);
   grid-template-areas: "avatar sign social lang lang";
   align-items: start;
   column-gap: var(--sp-l);
 }
 /* Footer links (name, icons) follow the global link rule: --accent, --text on hover. */
 .avatar-link { grid-area: avatar; display: block; }
-.avatar-link img { display: block; width: 64px; height: 64px; }
+.avatar-link img { display: block; width: var(--size-avatar-m); height: var(--size-avatar-m); }
 .signature { grid-area: sign; display: grid; }
 .signature .who { font-size: 17px; font-weight: 600; text-decoration: none; justify-self: start; }
 .signature .year { color: var(--muted); }
@@ -449,15 +471,15 @@ footer {
    opening a popover of every language in its own name. No JS: popover closes on Esc or a click outside. */
 .lang-button {
   grid-area: lang; justify-self: end; display: inline-flex; align-items: center; gap: var(--sp-s);
-  margin: calc(-1 * var(--sp-s)) calc(-1 * var(--sp-s)) 0 0; padding: var(--sp-s); min-height: 32px;
+  margin: calc(-1 * var(--sp-s)) calc(-1 * var(--sp-s)) 0 0; padding: var(--sp-s); min-height: var(--size-control-min);
   font: inherit; font-size: 17px; color: var(--muted); background: none; border: 0; border-radius: var(--radius-xs); cursor: pointer;
 }
 /* The current language stays --muted (a state, not a link) with an --accent globe; on hover the whole
    switcher turns --text, like a link. */
-.lang-button svg { width: 18px; height: 18px; color: var(--accent); transition: color .15s; }
+.lang-button svg { width: var(--size-icon-xs); height: var(--size-icon-xs); color: var(--accent); transition: color .15s; }
 .lang-button:hover, .lang-button:hover svg { color: var(--text); }
 .languages-list {
-  margin: auto; padding: var(--sp-s); min-width: 200px;
+  margin: auto; padding: var(--sp-s); min-width: var(--width-list-min);
   color: var(--text); background: var(--surface-raised); border: var(--border-s) solid var(--border); border-radius: var(--radius-l);
 }
 .languages-list::backdrop { background: var(--scrim); }
@@ -480,9 +502,9 @@ footer {
 .elsewhere { grid-area: social; display: grid; justify-items: center; }
 /* Icons only; each link's name is its aria-label. 44px tap targets, pulled out so the glyphs meet the
    edges; 6px down from the box top puts the glyph tops on the name's and language's cap height. */
-.social { --icon: 20px; --slack: calc((var(--icon) - 44px) / 2); display: flex; flex-wrap: wrap; gap: var(--sp-xxs); margin: calc(var(--slack) + var(--sp-xs)) var(--slack) 0; }
-.social a { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; }
-.social a svg { width: var(--icon); height: var(--icon); transition: color .15s; }
+.social { --slack: calc((var(--size-icon-s) - var(--size-tap)) / 2); display: flex; flex-wrap: wrap; gap: var(--sp-xxs); margin: calc(var(--slack) + var(--sp-xs)) var(--slack) 0; }
+.social a { display: inline-flex; align-items: center; justify-content: center; width: var(--size-tap); height: var(--size-tap); }
+.social a svg { width: var(--size-icon-s); height: var(--size-icon-s); transition: color .15s; }
 @media (max-width: 560px) {
   footer {
     grid-template-columns: auto 1fr;
