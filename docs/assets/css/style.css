@@ -25,9 +25,18 @@
   --glow-indigo: rgba(99, 102, 241, .14);
   --shadow: rgba(0, 0, 0, .45);
   --lift: 0 0 0 .5px var(--edge), 0 30px 70px -10px var(--glow), 0 16px 32px var(--shadow);
-  --radius: 18px;
+  --radius-xxs: 6px;   /* focus ring, code, kbd */
+  --radius-xs: 8px;    /* language button and rows */
+  --radius-s: 10px;    /* card glyph */
+  --radius-m: 12px;    /* contact squares */
+  --radius-l: 18px;    /* header bar, cards, popover, tall shot */
+  --radius-xl: 22px;   /* rectangular carousel shots */
+  --radius-xxl: 28px;  /* carousel stage */
+  --radius-pill: 999px;  /* buttons, chips: shrinks to half the height */
+  --radius-circle: 50%;  /* square badges and arrows */
   --wide: 1080px;
   --narrow: 720px;
+  --mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, monospace;
 }
 
 * { box-sizing: border-box; }
@@ -60,7 +69,7 @@ body::before {
 
 a { color: var(--accent); }
 a:hover { color: var(--text); }
-:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: var(--radius-xxs); }
 
 /* Layout */
 main { max-width: var(--wide); margin: 0 auto; padding: 0 16px; }
@@ -85,7 +94,7 @@ section:has(> .carousel) + * { margin-top: 28px; }  /* margins collapse, so both
   align-items: center;
   gap: 20px;
   padding: 8px 18px;
-  border-radius: var(--radius);
+  border-radius: var(--radius-l);
   background: var(--bar);
   border: 1px solid var(--border);
   -webkit-backdrop-filter: blur(16px) saturate(140%);
@@ -131,7 +140,7 @@ p, li { margin: 8px 0; }
   text-transform: uppercase;
   margin: 0;
 }
-code { font: 0.9em ui-monospace, SFMono-Regular, Menlo, monospace; background: var(--surface-strong); padding: 1px 6px; border-radius: 6px; }
+code { font: 0.9em var(--mono); background: var(--surface-strong); padding: 1px 6px; border-radius: var(--radius-xxs); }
 
 /* Hero */
 .hero { text-align: center; padding: 72px 0 24px; }
@@ -165,7 +174,7 @@ code { font: 0.9em ui-monospace, SFMono-Regular, Menlo, monospace; background: v
 .btn {
   display: inline-block;
   padding: 13px 26px;
-  border-radius: 980px;
+  border-radius: var(--radius-pill);
   font-weight: 600;
   text-decoration: none;
   transition: background-color .15s, border-color .15s;
@@ -175,18 +184,18 @@ code { font: 0.9em ui-monospace, SFMono-Regular, Menlo, monospace; background: v
 .btn.secondary { color: var(--text); border: 1px solid var(--border); background: var(--surface); }
 .btn.secondary:hover { border-color: var(--border-strong); }
 .chips { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; margin-top: 24px; padding: 0; list-style: none; }
-.chips li { margin: 0; font-size: 14px; color: var(--muted); padding: 6px 14px; border-radius: 980px; border: 1px solid var(--border); background: var(--surface); }
+.chips li { margin: 0; font-size: 14px; color: var(--muted); padding: 6px 14px; border-radius: var(--radius-pill); border: 1px solid var(--border); background: var(--surface); }
 .chips li::before { content: "✓ "; color: var(--accent); }
 .chips.plain li::before { content: none; }
 
 /* Cards */
-.card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 20px 22px; margin: 16px 0; }
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-l); padding: 20px 22px; margin: 16px 0; }
 .card h3 { margin: 12px 0 6px; font-size: 18px; }
 .card p, .card li { color: var(--muted); font-size: 15px; }
 .card strong { color: var(--text); }
 .card p + p { margin-top: 6px; }  /* one sentence per paragraph */
 .card .keys { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 6px; }
-kbd { font: 500 13px/1 ui-monospace, "SF Mono", Menlo, monospace; color: var(--text); letter-spacing: .15em; padding: 5px 6px 5px 8px; border-radius: 6px; border: 1px solid var(--border); background: var(--surface); }
+kbd { font: 500 13px/1 var(--mono); color: var(--text); letter-spacing: .15em; padding: 5px calc(8px - .15em) 5px 8px; border-radius: var(--radius-xxs); border: 1px solid var(--border); background: var(--surface); }
 .card ul { margin: 0; padding-left: 18px; }
 .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
 .grid .card { margin: 0; }
@@ -207,7 +216,7 @@ ul.checks li::before { content: "✓"; position: absolute; left: 0; color: var(-
 .glyph {
   width: 36px; height: 36px;
   display: grid; place-items: center;
-  border-radius: 10px;
+  border-radius: var(--radius-s);
   color: var(--accent);
   background: var(--tint);
   box-shadow: inset 0 0 0 1px var(--edge-soft);
@@ -260,7 +269,7 @@ figcaption { color: var(--muted); font-size: 15px; text-align: center; margin-to
   display: grid;
   place-items: center;
   padding: clamp(20px, 5%, 56px);
-  border-radius: 28px;
+  border-radius: var(--radius-xxl);
   border: 1px solid var(--border);
   background:
     radial-gradient(70% 60% at 50% 100%, var(--glow-soft), transparent 70%),
@@ -279,7 +288,7 @@ figcaption { color: var(--muted); font-size: 15px; text-align: center; margin-to
 .carousel-nav { display: flex; justify-content: flex-end; gap: 16px; margin-top: 4px; }
 .carousel-nav button {
   width: 44px; height: 44px;
-  border-radius: 50%;
+  border-radius: var(--radius-circle);
   border: 1px solid var(--border);
   background: var(--surface-strong);
   color: var(--text);
@@ -294,12 +303,12 @@ figcaption { color: var(--muted); font-size: 15px; text-align: center; margin-to
 
 /* Rectangular screenshots (no alpha): round the corners so the edge and glow follow them. */
 .stage.wide { aspect-ratio: 4 / 3; padding: 0; border: 0; background: none; }
-.shot.framed img { border-radius: 22px; }
+.shot.framed img { border-radius: var(--radius-xl); }
 .stage.wide .shot.framed img { max-width: 100cqw; max-height: 100cqh; }
 
 /* Two columns: a tall screenshot beside its text. */
 .split { display: grid; grid-template-columns: minmax(0, 360px) minmax(0, 1fr); gap: 56px; align-items: center; }
-.split .shot.tall img { border-radius: 18px; }
+.split .shot.tall img { border-radius: var(--radius-l); }
 .split .sub { margin: 12px 0; }
 @media (max-width: 760px) {
   .split { grid-template-columns: 1fr; gap: 32px; }
@@ -331,7 +340,7 @@ section[id] { scroll-margin-top: 96px; }  /* clear the sticky header on #anchors
   justify-content: center;
   width: 56px;
   height: 56px;
-  border-radius: 12px;
+  border-radius: var(--radius-m);
   border: 1px solid var(--border);
   background: var(--surface);
 }
@@ -350,7 +359,7 @@ section[id] { scroll-margin-top: 96px; }  /* clear the sticky header on #anchors
 
 /* Nutrition labels */
 .label { text-align: center; }
-.label .glyph { margin: 4px auto 12px; width: 44px; height: 44px; border-radius: 50%; font-size: 20px; }
+.label .glyph { margin: 4px auto 12px; width: 44px; height: 44px; border-radius: var(--radius-circle); font-size: 20px; }
 .label h3 { margin: 0 0 4px; }
 .label ul { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px 16px; text-align: left; margin-top: 20px; }
 .label li { color: var(--text); margin: 0; }
@@ -368,7 +377,7 @@ section[id] { scroll-margin-top: 96px; }  /* clear the sticky header on #anchors
   position: absolute; left: 0; top: -1px;
   width: 28px; height: 28px;
   display: grid; place-items: center;
-  border-radius: 50%;
+  border-radius: var(--radius-circle);
   font-size: 14px; font-weight: 700;
   color: var(--accent);
   background: var(--tint);
@@ -420,7 +429,7 @@ footer {
 .lang-button {
   grid-area: lang; justify-self: end; display: inline-flex; align-items: center; gap: 6px;
   margin: -6px -8px 0 0; padding: 6px 8px; min-height: 32px;
-  font: inherit; font-size: 17px; color: var(--muted); background: none; border: 0; border-radius: 8px; cursor: pointer;
+  font: inherit; font-size: 17px; color: var(--muted); background: none; border: 0; border-radius: var(--radius-xs); cursor: pointer;
 }
 /* The current language stays --muted (a state, not a link) with an --accent globe; on hover the whole
    switcher turns --text, like a link. */
@@ -428,11 +437,11 @@ footer {
 .lang-button:hover, .lang-button:hover svg { color: var(--text); }
 .languages-list {
   margin: auto; padding: 8px; min-width: 200px;
-  color: var(--text); background: var(--surface-raised); border: 1px solid var(--border); border-radius: var(--radius);
+  color: var(--text); background: var(--surface-raised); border: 1px solid var(--border); border-radius: var(--radius-l);
 }
 .languages-list::backdrop { background: var(--scrim); }
 .languages-list ul { list-style: none; margin: 0; padding: 0; }
-.languages-list a { display: block; padding: 10px 14px; border-radius: 8px; color: var(--muted); text-decoration: none; font-size: 16px; }
+.languages-list a { display: block; padding: 10px 14px; border-radius: var(--radius-xs); color: var(--muted); text-decoration: none; font-size: 16px; }
 .languages-list a:hover, .languages-list a:focus-visible { background: var(--surface-strong); color: var(--text); }
 .languages-list a[aria-current="page"] { color: var(--accent); }
 .languages-list a[aria-current="page"]::after { content: " ✓"; }
