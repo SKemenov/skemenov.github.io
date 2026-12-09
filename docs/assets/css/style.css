@@ -24,7 +24,6 @@
   --glow-soft: color-mix(in srgb, var(--btn) 18%, transparent);
   --glow-indigo: rgba(99, 102, 241, .14);
   --shadow: rgba(0, 0, 0, .45);
-  --lift: 0 0 0 .5px var(--edge), 0 30px 70px -10px var(--glow), 0 16px 32px var(--shadow);
   --radius-xxs: 6px;   /* focus ring, code, kbd */
   --radius-xs: 8px;    /* language button and rows */
   --radius-s: 10px;    /* card glyph */
@@ -91,6 +90,48 @@
   --fs-section: clamp(30px, 4.5vw, 44px);  /* landing section h2 */
   --fs-title: clamp(36px, 6vw, 56px);      /* document h1 */
   --fs-display: clamp(44px, 8vw, 88px);    /* hero h1 */
+  --fw-medium: 500;      /* kbd */
+  --fw-semibold: 600;    /* brand, buttons, eyebrow, caption bold, signature, ✓ */
+  --fw-bold: 700;        /* badges */
+  --fw-extrabold: 800;   /* h1, h2 */
+  --ls-name: -0.01em;    /* app name on home cards */
+  --ls-heading: -0.02em; /* h1–h3 base, document h2 */
+  --ls-section: -0.035em;
+  --ls-title: -0.04em;
+  --ls-display: -0.045em;
+  --ls-eyebrow: .14em;
+  --ls-kbd: .15em;       /* also trims kbd's right padding */
+  --lh-body: 1.55;
+  --lh-caption: 1.4;
+  --lh-heading: 1.1;
+  --lh-title: 1.05;
+  --lh-display: .98;
+  --measure-display: 13ch;  /* hero title */
+  --measure-text: 34em;     /* captions, hero subtitle */
+  --measure-head: 40em;     /* section heads */
+
+  /* Motion */
+  --dur-short: .15s;   /* buttons, icons */
+  --dur-med: .2s;      /* card hover */
+  --dur-long: .6s;     /* hero fade-up */
+  --dur-step: .06s;    /* hero stagger */
+
+  /* Effects: whole shadows, glows and filters */
+  --fx-lift: 0 0 0 .5px var(--edge), 0 30px 70px -10px var(--glow), 0 16px 32px var(--shadow);  /* card hover */
+  --fx-glow-s: drop-shadow(0 0 4px var(--glow));    /* header avatar */
+  --fx-glow-m: drop-shadow(0 0 10px var(--glow));   /* footer avatar */
+  --fx-glow-l: drop-shadow(0 0 24px var(--glow));   /* hero avatar */
+  --fx-drop-m: drop-shadow(0 10px 24px var(--shadow));  /* home app card icon */
+  --fx-drop-l: drop-shadow(0 16px 40px var(--shadow));  /* hero app icon */
+  --fx-btn: 0 10px 40px -8px var(--glow);           /* primary button */
+  --fx-glass: blur(16px) saturate(140%);            /* glass header */
+  /* Screenshots: a hairline teal edge, then the teal glow and a dark lift, all following the alpha. */
+  --fx-shot:
+    drop-shadow(0 0 .5px color-mix(in srgb, var(--accent) 90%, transparent))
+    drop-shadow(0 0 1px color-mix(in srgb, var(--accent) 45%, transparent))
+    drop-shadow(0 30px 70px var(--glow))
+    drop-shadow(0 16px 32px var(--shadow));
+  --ar-1610: 16 / 10;  /* carousel stage */
 }
 
 * { box-sizing: border-box; }
@@ -102,7 +143,7 @@ body {
   min-height: 100vh;
   background: var(--bg);
   color: var(--text);
-  font: var(--fs-m)/1.55 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+  font: var(--fs-m)/var(--lh-body) -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
   -webkit-font-smoothing: antialiased;
   position: relative;
   isolation: isolate;
@@ -151,8 +192,8 @@ section:has(> .carousel) + * { margin-top: var(--sp-block-xs); }  /* margins col
   border-radius: var(--radius-l);
   background: var(--bar);
   border: var(--border-s) solid var(--border);
-  -webkit-backdrop-filter: blur(16px) saturate(140%);
-  backdrop-filter: blur(16px) saturate(140%);
+  -webkit-backdrop-filter: var(--fx-glass);
+  backdrop-filter: var(--fx-glass);
 }
 .brand {
   display: flex;
@@ -160,7 +201,7 @@ section:has(> .carousel) + * { margin-top: var(--sp-block-xs); }  /* margins col
   gap: var(--sp-m);
   margin-right: auto;
   color: var(--text);
-  font-weight: 600;
+  font-weight: var(--fw-semibold);
   text-decoration: none;
 }
 .brand img { width: var(--size-avatar-s); height: var(--size-avatar-s); }
@@ -175,15 +216,15 @@ section:has(> .carousel) + * { margin-top: var(--sp-block-xs); }  /* margins col
 }
 
 /* The avatar floats; its glow follows its outline. */
-.avatar { filter: drop-shadow(0 0 10px var(--glow)); }
-.brand .avatar { filter: drop-shadow(0 0 4px var(--glow)); }
+.avatar { filter: var(--fx-glow-m); }
+.brand .avatar { filter: var(--fx-glow-s); }
 
 /* Type */
-h1, h2, h3 { color: var(--text); letter-spacing: -0.02em; }
+h1, h2, h3 { color: var(--text); letter-spacing: var(--ls-heading); }
 /* Plain headings are document headings (support, privacy, changelog);
    landing components size their own: .hero h1, .section-head h2, .split h2, .card h3, .label h3. */
-h1 { font-size: var(--fs-title); line-height: 1.05; font-weight: 800; letter-spacing: -0.04em; margin: var(--sp-m) 0; }
-h2 { font-size: var(--fs-heading); line-height: 1.1; font-weight: 800; margin: var(--sp-block-l) 0 var(--sp-xxs); }
+h1 { font-size: var(--fs-title); line-height: var(--lh-title); font-weight: var(--fw-extrabold); letter-spacing: var(--ls-title); margin: var(--sp-m) 0; }
+h2 { font-size: var(--fs-heading); line-height: var(--lh-heading); font-weight: var(--fw-extrabold); margin: var(--sp-block-l) 0 var(--sp-xxs); }
 h3 { font-size: var(--fs-l); margin: var(--sp-block-s) 0 var(--sp-s); }
 p, li { margin: var(--sp-s) 0; }
 .sub { color: var(--muted); font-size: var(--fs-lead); }
@@ -191,8 +232,8 @@ p, li { margin: var(--sp-s) 0; }
 .eyebrow {
   color: var(--accent);
   font-size: var(--fs-xxs);
-  font-weight: 600;
-  letter-spacing: .14em;
+  font-weight: var(--fw-semibold);
+  letter-spacing: var(--ls-eyebrow);
   text-transform: uppercase;
   margin: 0;
 }
@@ -200,27 +241,27 @@ code { font: var(--fs-code) var(--mono); background: var(--surface-strong); padd
 
 /* Hero */
 .hero { text-align: center; padding: var(--sp-block-xl) 0 var(--sp-xxxl); }
-.hero .app-icon { width: var(--size-app-icon-l); height: var(--size-app-icon-l); display: block; margin: 0 auto var(--sp-xxl); filter: drop-shadow(0 16px 40px var(--shadow)); }
+.hero .app-icon { width: var(--size-app-icon-l); height: var(--size-app-icon-l); display: block; margin: 0 auto var(--sp-xxl); filter: var(--fx-drop-l); }
 .hero h1 {
   font-size: var(--fs-display);
-  line-height: .98;
-  letter-spacing: -0.045em;
+  line-height: var(--lh-display);
+  letter-spacing: var(--ls-display);
   margin: var(--sp-xl) auto var(--sp-xxl);
-  max-width: 13ch;
+  max-width: var(--measure-display);
 }
-.hero .sub { max-width: 34em; margin: 0 auto; }
+.hero .sub { max-width: var(--measure-text); margin: 0 auto; }
 .hero h1 + .ctas { margin-top: calc(var(--sp-block-s) + var(--sp-m)); }  /* no sub between them: give the title room (44px) */
 .hero .meta { margin-top: var(--sp-block-s); }  /* same as the space above .ctas */
-.section-head { text-align: center; max-width: 40em; margin: 0 auto var(--sp-block-s); }
+.section-head { text-align: center; max-width: var(--measure-head); margin: 0 auto var(--sp-block-s); }
 .section-head .sub { margin: 0 auto; }
-.section-head h2, .split h2 { font-size: var(--fs-section); letter-spacing: -0.035em; margin: var(--sp-s) 0 var(--sp-xl); }
+.section-head h2, .split h2 { font-size: var(--fs-section); letter-spacing: var(--ls-section); margin: var(--sp-s) 0 var(--sp-xl); }
 
 @keyframes fade-up { from { opacity: 0; transform: translateY(var(--sp-xl)); } to { opacity: 1; transform: none; } }
-.hero > * { animation: fade-up .6s ease-out both; }
-.hero > :nth-child(2) { animation-delay: .06s; }
-.hero > :nth-child(3) { animation-delay: .12s; }
-.hero > :nth-child(4) { animation-delay: .18s; }
-.hero > :nth-child(n+5) { animation-delay: .24s; }
+.hero > * { animation: fade-up var(--dur-long) ease-out both; }
+.hero > :nth-child(2) { animation-delay: calc(1 * var(--dur-step)); }
+.hero > :nth-child(3) { animation-delay: calc(2 * var(--dur-step)); }
+.hero > :nth-child(4) { animation-delay: calc(3 * var(--dur-step)); }
+.hero > :nth-child(n+5) { animation-delay: calc(4 * var(--dur-step)); }
 @media (prefers-reduced-motion: reduce) { .hero > * { animation: none; } }
 
 /* Buttons and chips */
@@ -232,11 +273,11 @@ code { font: var(--fs-code) var(--mono); background: var(--surface-strong); padd
   display: inline-block;
   padding: var(--sp-l) var(--sp-block-xs);
   border-radius: var(--radius-pill);
-  font-weight: 600;
+  font-weight: var(--fw-semibold);
   text-decoration: none;
-  transition: background-color .15s, border-color .15s;
+  transition: background-color var(--dur-short), border-color var(--dur-short);
 }
-.btn.primary { background: var(--btn); color: var(--btn-text); box-shadow: 0 10px 40px -8px var(--glow); }
+.btn.primary { background: var(--btn); color: var(--btn-text); box-shadow: var(--fx-btn); }
 .btn.primary:hover { background: var(--btn-hover); color: var(--btn-text); }
 .btn.secondary { color: var(--text); border: var(--border-s) solid var(--border); background: var(--surface); }
 .btn.secondary:hover { border-color: var(--border-strong); }
@@ -254,7 +295,7 @@ code { font: var(--fs-code) var(--mono); background: var(--surface-strong); padd
 .card strong { color: var(--text); }
 .card p + p { margin-top: var(--sp-xxs); }  /* one sentence per paragraph */
 .card .keys { margin-top: var(--sp-xl); display: flex; flex-wrap: wrap; gap: var(--sp-s); }
-kbd { font: 500 var(--fs-xxs)/1 var(--mono); color: var(--text); letter-spacing: .15em; padding: var(--sp-xs) calc(var(--sp-s) - .15em) var(--sp-xs) var(--sp-s); border-radius: var(--radius-xxs); border: var(--border-s) solid var(--border); background: var(--surface); }
+kbd { font: var(--fw-medium) var(--fs-xxs)/1 var(--mono); color: var(--text); letter-spacing: var(--ls-kbd); padding: var(--sp-xs) calc(var(--sp-s) - var(--ls-kbd)) var(--sp-xs) var(--sp-s); border-radius: var(--radius-xxs); border: var(--border-s) solid var(--border); background: var(--surface); }
 .card ul:not([class]) { margin: 0; padding-left: var(--sp-xl); }
 /* Card grid: 3 or 6 cards → 3 columns, otherwise 2; a last odd card sits centered at the same width. */
 .grid { --gap: var(--sp-xl); --cols: 2; display: flex; flex-wrap: wrap; justify-content: center; gap: var(--gap); }
@@ -263,7 +304,7 @@ kbd { font: 500 var(--fs-xxs)/1 var(--mono); color: var(--text); letter-spacing:
 @media (max-width: 560px) { .grid > * { max-width: none; } }
 .checks { list-style: none; padding: 0; margin: var(--sp-s) 0 0; display: grid; gap: var(--sp-xxs); }
 .checks li { position: relative; padding-left: var(--sp-xxxl); margin: 0; }
-.checks li::before { content: "✓"; position: absolute; left: 0; color: var(--accent); font-weight: 600; }
+.checks li::before { content: "✓"; position: absolute; left: 0; color: var(--accent); font-weight: var(--fw-semibold); }
 /* Short centered sections after the main content: Languages, What's new, Public beta. */
 .aside { text-align: center; }
 .aside .chips { margin-top: var(--sp-m); }
@@ -272,7 +313,7 @@ kbd { font: 500 var(--fs-xxs)/1 var(--mono); color: var(--text); letter-spacing:
 /* Badges: support channels, labels, numbered steps; each sets its own size and shape. */
 .glyph, .steps li::before {
   display: grid; place-items: center;
-  font-weight: 700;
+  font-weight: var(--fw-bold);
   color: var(--accent);
   background: var(--tint);
   box-shadow: inset 0 0 0 var(--border-s) var(--edge-soft);
@@ -287,12 +328,7 @@ kbd { font: 500 var(--fs-xxs)/1 var(--mono); color: var(--text); letter-spacing:
   display: block;
   width: 100%;
   height: auto;
-  /* A hairline teal edge, then the teal glow and a dark lift — all following the alpha. */
-  filter:
-    drop-shadow(0 0 .5px color-mix(in srgb, var(--accent) 90%, transparent))
-    drop-shadow(0 0 1px color-mix(in srgb, var(--accent) 45%, transparent))
-    drop-shadow(0 30px 70px var(--glow))
-    drop-shadow(0 16px 32px var(--shadow));
+  filter: var(--fx-shot);
   /* Its own layer, repainted whole: without it Safari sometimes repaints only the image's box after
      the first paint, leaving the glow outside the box dark until a scroll. */
   will-change: filter;
@@ -320,7 +356,7 @@ figure { margin: 0; }
 .track:focus-visible { outline-offset: var(--sp-xs); }
 .slide { margin: 0; scroll-snap-align: start; }
 .stage {
-  aspect-ratio: 16 / 10;
+  aspect-ratio: var(--ar-1610);
   display: grid;
   place-items: center;
   padding: clamp(var(--sp-xxl), 5%, var(--sp-block-l));
@@ -338,8 +374,8 @@ figure { margin: 0; }
 /* Safari doesn't resolve a percentage max-height here, so size against the shot box itself. */
 .stage .shot { container-type: size; }
 .stage .shot img { max-width: 100cqw; max-height: 100cqh; }
-.caption { color: var(--muted); font-size: var(--fs-lead); line-height: 1.4; max-width: 34em; margin: var(--sp-xxl) var(--sp-xxxl) 0; }
-.caption strong { color: var(--text); font-weight: 600; }
+.caption { color: var(--muted); font-size: var(--fs-lead); line-height: var(--lh-caption); max-width: var(--measure-text); margin: var(--sp-xxl) var(--sp-xxxl) 0; }
+.caption strong { color: var(--text); font-weight: var(--fw-semibold); }
 .carousel-nav { display: flex; justify-content: flex-end; gap: var(--sp-xl); margin-top: var(--sp-xxs); }
 .carousel-nav button {
   width: var(--size-tap); height: var(--size-tap);
@@ -372,7 +408,7 @@ figure { margin: 0; }
 }
 
 /* Home */
-.hero .hero-avatar { width: var(--size-avatar-l); height: var(--size-avatar-l); display: block; margin: 0 auto var(--sp-xl); filter: drop-shadow(0 0 24px var(--glow)); }
+.hero .hero-avatar { width: var(--size-avatar-l); height: var(--size-avatar-l); display: block; margin: 0 auto var(--sp-xl); filter: var(--fx-glow-l); }
 .grid.apps { --gap: var(--sp-block-s); }
 /* The whole card is the link; its hover is shared with the contact squares (below). */
 .card.app {
@@ -381,8 +417,8 @@ figure { margin: 0; }
   text-decoration: none;
 }
 .app-head { display: flex; align-items: center; gap: var(--sp-xl); margin-bottom: var(--sp-s); }
-.app-head img { width: var(--size-app-icon-m); height: var(--size-app-icon-m); flex: none; filter: drop-shadow(0 10px 24px var(--shadow)); }
-.app-head strong { display: block; color: var(--text); font-size: var(--fs-xl); letter-spacing: -0.01em; }
+.app-head img { width: var(--size-app-icon-m); height: var(--size-app-icon-m); flex: none; filter: var(--fx-drop-m); }
+.app-head strong { display: block; color: var(--text); font-size: var(--fs-xl); letter-spacing: var(--ls-name); }
 .app-head span span { color: var(--accent); font-size: var(--fs-xs); }
 
 section[id] { scroll-margin-top: var(--sp-block-xxl); }  /* clear the sticky header on #anchors */
@@ -402,9 +438,9 @@ section[id] { scroll-margin-top: var(--sp-block-xxl); }  /* clear the sticky hea
 /* Cards: app cards, contact squares and the language list. On hover or keyboard focus they get the
    screenshots' teal edge and glow; only the links lift (the list stays anchored to the globe), and
    with reduced motion nothing moves. */
-.card.app, .icon-links a, .languages-list { transition: border-color .2s, box-shadow .2s, transform .2s; }
+.card.app, .icon-links a, .languages-list { transition: border-color var(--dur-med), box-shadow var(--dur-med), transform var(--dur-med); }
 :is(.card.app, .icon-links a):is(:hover, :focus-visible),
-.languages-list:is(:hover, :focus-within) { border-color: var(--edge); box-shadow: var(--lift); }
+.languages-list:is(:hover, :focus-within) { border-color: var(--edge); box-shadow: var(--fx-lift); }
 :is(.card.app, .icon-links a):is(:hover, :focus-visible) { transform: translateY(calc(-1 * var(--sp-xxxs))); }
 @media (prefers-reduced-motion: reduce) {
   .card.app, .icon-links a, .languages-list { transition: none; }
@@ -467,7 +503,7 @@ footer {
 .avatar-link { grid-area: avatar; display: block; }
 .avatar-link img { display: block; width: var(--size-avatar-m); height: var(--size-avatar-m); }
 .signature { grid-area: sign; display: grid; }
-.signature .who { font-size: var(--fs-m); font-weight: 600; text-decoration: none; justify-self: start; }
+.signature .who { font-size: var(--fs-m); font-weight: var(--fw-semibold); text-decoration: none; justify-self: start; }
 .signature .year { color: var(--muted); }
 /* Language switcher (MinimalMD pages; written by l10n/build.py): globe + current language,
    opening a popover of every language in its own name. No JS: popover closes on Esc or a click outside. */
@@ -478,7 +514,7 @@ footer {
 }
 /* The current language stays --muted (a state, not a link) with an --accent globe; on hover the whole
    switcher turns --text, like a link. */
-.lang-button svg { width: var(--size-icon-xs); height: var(--size-icon-xs); color: var(--accent); transition: color .15s; }
+.lang-button svg { width: var(--size-icon-xs); height: var(--size-icon-xs); color: var(--accent); transition: color var(--dur-short); }
 .lang-button:hover, .lang-button:hover svg { color: var(--text); }
 .languages-list {
   margin: auto; padding: var(--sp-s); min-width: var(--width-list-min);
@@ -506,7 +542,7 @@ footer {
    edges; 6px down from the box top puts the glyph tops on the name's and language's cap height. */
 .social { --slack: calc((var(--size-icon-s) - var(--size-tap)) / 2); display: flex; flex-wrap: wrap; gap: var(--sp-xxs); margin: calc(var(--slack) + var(--sp-xs)) var(--slack) 0; }
 .social a { display: inline-flex; align-items: center; justify-content: center; width: var(--size-tap); height: var(--size-tap); }
-.social a svg { width: var(--size-icon-s); height: var(--size-icon-s); transition: color .15s; }
+.social a svg { width: var(--size-icon-s); height: var(--size-icon-s); transition: color var(--dur-short); }
 @media (max-width: 560px) {
   footer {
     grid-template-columns: auto 1fr;
