@@ -3,6 +3,7 @@ name: "\U0001FAB2 Bug report"
 about: Something in an app looks or behaves wrong
 title: "[BUG] "
 labels: bug
+type: Bug
 assignees: ""
 ---
 

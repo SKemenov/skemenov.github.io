@@ -31,7 +31,7 @@ A minimalistic countdown screen saver for macOS. It counts down to, or up from, 
 
 - Free, open source, distributed through GitHub Releases: https://github.com/SKemenov/MinimalCountdown/releases/latest
 - Requires macOS 14 Sonoma or later
-- 11 accent colors, digit effects, a choice of units and numeral systems, 10 languages including right-to-left
+- 11 accent colors, digit effects, a choice of units and numeral systems, many languages, including right-to-left
 
 - [Minimal Countdown](https://skemenov.com/countdown/): features, settings and install
 

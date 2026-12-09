@@ -3,11 +3,12 @@ name: "🌐 Translation"
 about: Report a translation mistake or ask for a new language
 title: "[L10N] "
 labels: localization
+type: Refactor
 assignees: ""
 ---
 
 **App**
-MinimalMD
+Select the app: MinimalMD / Minimal Countdown
 
 **Request**
 <!-- Keep one: -->
@@ -18,7 +19,7 @@ MinimalMD
 <!-- e.g. German -->
 
 **Where**
-<!-- Menu, Settings pane, Quick Look… A screenshot helps. -->
+<!-- Menu, Settings, Quick Look, the countdown screen… A screenshot helps. -->
 
 **Current text**
 
