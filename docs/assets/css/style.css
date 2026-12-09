@@ -168,7 +168,7 @@ section:has(> .carousel) + * { margin-top: var(--sp-block-xs); }  /* margins col
 h1, h2, h3 { color: var(--text); letter-spacing: -0.02em; }
 h1 { font-size: 48px; line-height: 1.05; font-weight: 800; letter-spacing: -0.035em; margin: var(--sp-block-m) 0 var(--sp-m); }
 h2 { font-size: clamp(30px, 4.5vw, 44px); line-height: 1.1; font-weight: 800; letter-spacing: -0.035em; margin: var(--sp-s) 0 var(--sp-xl); }
-h3 { font-size: 19px; margin: var(--sp-block-xs) 0 var(--sp-s); }
+h3 { font-size: 19px; }  /* margins live with each h3: .card, .label, main.page */
 p, li { margin: var(--sp-s) 0; }
 .lead, .sub { color: var(--muted); font-size: clamp(18px, 2.2vw, 21px); }
 .meta, .note { color: var(--muted); font-size: 15px; }
@@ -225,8 +225,6 @@ code { font: 0.9em var(--mono); background: var(--surface-strong); padding: var(
 .btn.secondary:hover { border-color: var(--border-strong); }
 .chips { display: flex; gap: var(--sp-s); justify-content: center; flex-wrap: wrap; margin-top: var(--sp-xxxl); padding: 0; list-style: none; }
 .chips li { margin: 0; font-size: 14px; color: var(--muted); padding: var(--sp-xxs) var(--sp-m); border-radius: var(--radius-pill); border: var(--border-s) solid var(--border); background: var(--surface); }
-.chips li::before { content: "✓ "; color: var(--accent); }
-.chips.plain li::before { content: none; }
 
 /* Cards */
 .card { background: var(--surface); border: var(--border-s) solid var(--border); border-radius: var(--radius-l); padding: var(--sp-xxxl); margin: var(--sp-xl) 0; }
@@ -243,10 +241,6 @@ kbd { font: 500 13px/1 var(--mono); color: var(--text); letter-spacing: .15em; p
 .card ul { margin: 0; padding-left: var(--sp-xl); }
 .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(var(--width-card-min), 1fr)); gap: var(--sp-xl); }
 .grid .card { margin: 0; }
-/* Three cards: flex, so a card left alone on the second row sits centered at the same width. */
-.grid.trio { display: flex; flex-wrap: wrap; justify-content: center; }
-.grid.trio .card { flex: 1 1 var(--width-card-min); max-width: calc(50% - 8px); }
-@media (max-width: 560px) { .grid.trio .card { max-width: none; } }
 .grid.pairs { grid-template-columns: repeat(auto-fit, minmax(min(340px, 100%), 1fr)); }  /* 2 × 2, not 3 + 1 */
 ul.checks { list-style: none; padding: 0; margin: var(--sp-s) 0 0; display: grid; gap: var(--sp-xxs); }
 ul.checks li { position: relative; padding-left: var(--sp-xxxl); margin: 0; }
@@ -287,7 +281,6 @@ ul.checks li::before { content: "✓"; position: absolute; left: 0; color: var(-
 }
 .hero-shot { max-width: var(--width-hero-shot); margin: var(--sp-xxxl) auto 0; }
 figure { margin: 0; }
-figcaption { color: var(--muted); font-size: 15px; text-align: center; margin-top: var(--sp-m); }
 
 /* Carousel: scroll-snap does the work; carousel.js only adds the arrows. */
 .carousel { position: relative; }
@@ -406,7 +399,6 @@ section[id] { scroll-margin-top: var(--sp-block-xxl); }  /* clear the sticky hea
 .label h3 { margin: 0 0 var(--sp-xxs); }
 .label ul { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(var(--width-list-min), 1fr)); gap: var(--sp-m) var(--sp-xl); text-align: left; margin-top: var(--sp-xxl); }
 .label li { color: var(--text); margin: 0; }
-.label ul:not(.features) li::before { content: "✓ "; color: var(--accent); }
 /* Feature list: icon in its own column, so wrapped text stays aligned with the first line. */
 .features { align-items: center; }
 .features li { display: grid; grid-template-columns: var(--size-icon-m) 1fr; column-gap: var(--sp-m); align-items: center; }
