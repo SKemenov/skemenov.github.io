@@ -113,7 +113,7 @@ a:hover { color: var(--text); }
 
 /* Layout */
 main { max-width: var(--wide); margin: 0 auto; padding: 0 var(--sp-xl); }
-.reading { max-width: var(--narrow); margin-left: auto; margin-right: auto; }
+.narrow { max-width: var(--narrow); margin-left: auto; margin-right: auto; }
 section { margin: var(--sp-block-xxl) 0; }
 /* The arrows sit below the captions at the right edge, 28px from the captions and 28px from the next
    section, so captions to next eyebrow ≈ 100px, close to every other section's 96px. */
@@ -166,9 +166,11 @@ section:has(> .carousel) + * { margin-top: var(--sp-block-xs); }  /* margins col
 
 /* Type */
 h1, h2, h3 { color: var(--text); letter-spacing: -0.02em; }
-h1 { font-size: 48px; line-height: 1.05; font-weight: 800; letter-spacing: -0.035em; margin: var(--sp-block-m) 0 var(--sp-m); }
-h2 { font-size: clamp(30px, 4.5vw, 44px); line-height: 1.1; font-weight: 800; letter-spacing: -0.035em; margin: var(--sp-s) 0 var(--sp-xl); }
-h3 { font-size: 19px; }  /* margins live with each h3: .card, .label, main.page */
+/* Plain headings are document headings (support, privacy, changelog);
+   landing components size their own: .hero h1, .section-head h2, .split h2, .card h3, .label h3. */
+h1 { font-size: clamp(36px, 6vw, 56px); line-height: 1.05; font-weight: 800; letter-spacing: -0.04em; margin: var(--sp-m) 0; }
+h2 { font-size: clamp(22px, 3vw, 28px); line-height: 1.1; font-weight: 800; margin: var(--sp-block-l) 0 var(--sp-xxs); }
+h3 { font-size: 18px; margin: var(--sp-block-s) 0 var(--sp-s); }
 p, li { margin: var(--sp-s) 0; }
 .sub { color: var(--muted); font-size: clamp(18px, 2.2vw, 21px); }
 .meta { color: var(--muted); font-size: 15px; }
@@ -197,6 +199,7 @@ code { font: 0.9em var(--mono); background: var(--surface-strong); padding: var(
 .hero .meta { margin-top: var(--sp-block-s); }  /* same as the space above .ctas */
 .section-head { text-align: center; max-width: 40em; margin: 0 auto var(--sp-block-s); }
 .section-head .sub { margin: 0 auto; }
+.section-head h2, .split h2 { font-size: clamp(30px, 4.5vw, 44px); letter-spacing: -0.035em; margin: var(--sp-s) 0 var(--sp-xl); }
 
 @keyframes fade-up { from { opacity: 0; transform: translateY(var(--sp-xl)); } to { opacity: 1; transform: none; } }
 .hero > * { animation: fade-up .6s ease-out both; }
@@ -232,7 +235,7 @@ code { font: 0.9em var(--mono); background: var(--surface-strong); padding: var(
    top, the text at the bottom needs the extra room to look balanced. */
 .card > :first-child { margin-top: 0; }
 .card:not(.app) > :last-child, .card > ul > li:last-child { margin-bottom: 0; }
-.card h3 { margin: var(--sp-m) 0 var(--sp-s); font-size: 18px; }
+.card h3 { margin: var(--sp-m) 0 var(--sp-s); }
 .card p, .card li { color: var(--muted); font-size: 15px; }
 .card strong { color: var(--text); }
 .card p + p { margin-top: var(--sp-xxs); }  /* one sentence per paragraph */
@@ -417,15 +420,12 @@ section[id] { scroll-margin-top: var(--sp-block-xxl); }  /* clear the sticky hea
 /* 404: no header, so the message sits in the middle of the window, the footer below. */
 main.not-found { min-height: 72vh; display: flex; align-items: center; justify-content: center; }
 
-/* Text pages (support, privacy): one narrow column. */
-main.page { padding-top: var(--sp-block-l); }
-main.page h1 { font-size: clamp(36px, 6vw, 56px); letter-spacing: -0.04em; margin: var(--sp-m) 0; }
-main.page h2 { font-size: clamp(22px, 3vw, 28px); letter-spacing: -0.02em; margin: var(--sp-block-l) 0 var(--sp-xxs); }
-main.page h3 { font-size: 18px; margin: var(--sp-block-s) 0 var(--sp-s); }
-main.page > p:not([class]), main.page > ul { color: var(--prose); }
+/* Documents (support, privacy, changelog): one narrow column. */
+main.doc { max-width: var(--narrow); padding-top: var(--sp-block-l); }
+main.doc > p:not([class]), main.doc > ul { color: var(--prose); }
 /* Changelog: an eyebrow belongs to the list below it, not to the date or list above it. */
-main.page > :is(.meta, ul) + .eyebrow { margin-top: var(--sp-block-xs); }
-main.page > .eyebrow + ul { margin-top: var(--sp-s); }
+main.doc > :is(.meta, ul) + .eyebrow { margin-top: var(--sp-block-xs); }
+main.doc > .eyebrow + ul { margin-top: var(--sp-s); }
 .feedback { margin: var(--sp-block-s) 0; }
 .feedback p { margin: var(--sp-m) 0; font-size: 16px; }
 .channel { display: grid; grid-template-columns: var(--size-glyph) 1fr; column-gap: var(--sp-m); align-items: center; }
