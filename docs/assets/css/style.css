@@ -29,8 +29,7 @@
   --radius-s: 10px;    /* card glyph */
   --radius-m: 12px;    /* contact squares */
   --radius-l: 18px;    /* header bar, cards, popover, tall shot */
-  --radius-xl: 22px;   /* rectangular carousel shots */
-  --radius-xxl: 28px;  /* carousel stage */
+  --radius-xl: 28px;  /* carousel stage */
   --radius-pill: 999px;  /* buttons, chips: shrinks to half the height */
   --radius-circle: 50%;  /* square badges and arrows */
   --sp-xxxs: 2px;
@@ -334,6 +333,30 @@ kbd { font: var(--fw-medium) var(--fs-xxs)/1 var(--mono); color: var(--text); le
   will-change: filter;
 }
 .hero-shot { max-width: var(--width-hero-shot); margin: var(--sp-xxxl) auto 0; }
+/* Hero video, no script: it plays over its still (the same frame) on the device's screen, placed by the
+   bezel's screen box in %. The checkbox hides it (WCAG 2.2.2: pause, stop or hide), and so does Reduce
+   Motion; a hidden video stops decoding. An empty column on the left keeps the device centered. */
+.hero-video {
+  display: grid;
+  grid-template-columns: var(--size-tap) minmax(0, 1fr) var(--size-tap);
+  column-gap: var(--sp-xl);
+  align-items: end;
+  max-width: calc(var(--width-hero-shot) + 2 * (var(--size-tap) + var(--sp-xl)));
+}
+.hero-video .screen { position: relative; grid-column: 2; }
+.hero-video video { position: absolute; left: 8.546%; top: 1.813%; width: 82.884%; height: 89.318%; object-fit: contain; }
+.pause-toggle { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.pause-button { grid-column: 3; }
+.pause-toggle:focus-visible + .pause-button { outline: var(--border-m) solid var(--accent); outline-offset: var(--sp-xxs); }
+.pause-button .icon-play, .pause-toggle:checked + .pause-button .icon-pause { display: none; }
+.pause-toggle:checked + .pause-button .icon-play { display: block; }
+.hero-video:has(.pause-toggle:checked) video { display: none; }
+@media (max-width: 560px) {
+  .hero-video { grid-template-columns: minmax(0, 1fr); }
+  .hero-video .screen, .pause-button { grid-column: 1; }
+  .pause-button { justify-self: end; margin-top: var(--sp-xl); }
+}
+@media (prefers-reduced-motion: reduce) { .hero-video video, .pause-toggle, .pause-button { display: none; } }
 figure { margin: 0; }
 
 /* Carousel: scroll-snap does the work; carousel.js only adds the arrows. */
@@ -360,7 +383,7 @@ figure { margin: 0; }
   display: grid;
   place-items: center;
   padding: clamp(var(--sp-xxl), 5%, var(--sp-block-l));
-  border-radius: var(--radius-xxl);
+  border-radius: var(--radius-xl);
   border: var(--border-s) solid var(--border);
   background:
     radial-gradient(70% 60% at 50% 100%, var(--glow-soft), transparent 70%),
@@ -377,7 +400,8 @@ figure { margin: 0; }
 .caption { color: var(--muted); font-size: var(--fs-lead); line-height: var(--lh-caption); max-width: var(--measure-text); margin: var(--sp-xxl) var(--sp-xxxl) 0; }
 .caption strong { color: var(--text); font-weight: var(--fw-semibold); }
 .carousel-nav { display: flex; justify-content: flex-end; gap: var(--sp-xl); margin-top: var(--sp-xxs); }
-.carousel-nav button {
+/* Round buttons: carousel arrows and the hero's pause button. */
+.carousel-nav button, .pause-button {
   width: var(--size-tap); height: var(--size-tap);
   border-radius: var(--radius-circle);
   border: var(--border-s) solid var(--border);
@@ -388,14 +412,13 @@ figure { margin: 0; }
   padding: 0;
   cursor: pointer;
 }
-.carousel-nav button:hover:not(:disabled) { border-color: var(--edge); color: var(--accent); }
+:is(.carousel-nav button:not(:disabled), .pause-button):hover { border-color: var(--edge); color: var(--accent); }
 .carousel-nav button:disabled { opacity: .35; cursor: default; }
 @media (prefers-reduced-motion: reduce) { .track { scroll-behavior: auto; } }
 
-/* Rectangular screenshots (no alpha): round the corners so the edge and glow follow them. */
-.stage.wide { aspect-ratio: 4 / 3; padding: 0; border: 0; background: none; }
-.shot.framed img { border-radius: var(--radius-xl); }
-.stage.wide .shot.framed img { max-width: 100cqw; max-height: 100cqh; }
+/* Devices (Apple Product Bezels, trimmed to the device's outline): each stands on the stage's bottom edge. */
+.stage.device { padding-bottom: 0; }
+.stage.device .shot { place-items: end center; }
 
 /* Two columns: a tall screenshot beside its text. */
 .split { display: grid; grid-template-columns: minmax(0, var(--width-shot-column)) minmax(0, 1fr); gap: var(--sp-block-l); align-items: center; }
