@@ -11,7 +11,7 @@ Changes
 # What’s new in MinimalMD
 
 Every release and what changed in it, newest first.
-{: .lead}
+{: .sub}
 
 ## 1.2.0
 
