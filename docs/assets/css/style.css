@@ -239,9 +239,11 @@ code { font: 0.9em var(--mono); background: var(--surface-strong); padding: var(
 .card .keys { margin-top: var(--sp-xl); display: flex; flex-wrap: wrap; gap: var(--sp-s); }
 kbd { font: 500 13px/1 var(--mono); color: var(--text); letter-spacing: .15em; padding: var(--sp-xs) calc(var(--sp-s) - .15em) var(--sp-xs) var(--sp-s); border-radius: var(--radius-xxs); border: var(--border-s) solid var(--border); background: var(--surface); }
 .card ul:not([class]) { margin: 0; padding-left: var(--sp-xl); }
-.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(var(--width-card-min), 1fr)); gap: var(--sp-xl); }
-.grid .card { margin: 0; }
-.grid.pairs { grid-template-columns: repeat(auto-fit, minmax(min(340px, 100%), 1fr)); }  /* 2 × 2, not 3 + 1 */
+/* Card grid: 3 or 6 cards → 3 columns, otherwise 2; a last odd card sits centered at the same width. */
+.grid { --gap: var(--sp-xl); --cols: 2; display: flex; flex-wrap: wrap; justify-content: center; gap: var(--gap); }
+.grid:has(> :nth-child(3n):last-child) { --cols: 3; }
+.grid > * { margin: 0; flex: 1 1 max(var(--width-card-min), calc((100% - (var(--cols) - 1) * var(--gap)) / var(--cols))); max-width: calc(50% - var(--gap) / 2); }
+@media (max-width: 560px) { .grid > * { max-width: none; } }
 .checks { list-style: none; padding: 0; margin: var(--sp-s) 0 0; display: grid; gap: var(--sp-xxs); }
 .checks li { position: relative; padding-left: var(--sp-xxxl); margin: 0; }
 .checks li::before { content: "✓"; position: absolute; left: 0; color: var(--accent); font-weight: 600; }
@@ -355,7 +357,7 @@ figure { margin: 0; }
 
 /* Home */
 .hero .hero-avatar { width: var(--size-avatar-l); height: var(--size-avatar-l); display: block; margin: 0 auto var(--sp-xl); filter: drop-shadow(0 0 24px var(--glow)); }
-.grid.apps { gap: var(--sp-block-s); }
+.grid.apps { --gap: var(--sp-block-s); }
 /* The whole card is the link; its hover is shared with the contact squares (below). */
 .card.app {
   display: block;
