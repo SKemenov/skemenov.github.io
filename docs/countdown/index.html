@@ -46,32 +46,14 @@
       <p class="meta">Version 2.0.0 · Free · Requires macOS 14 Sonoma or later</p>
     </div>
 
-    <section>
-      <div class="carousel" data-carousel>
-        <ol class="track" tabindex="0" aria-label="Screenshots">
-          <li class="slide">
-            <div class="stage wide"><div class="shot framed"><img src="../assets/img/countdown/1.jpg" width="1200" height="900" loading="lazy" alt="The countdown on a MacBook: days, hours, minutes and seconds in thin white digits on black."></div></div>
-            <p class="caption"><strong>Quietly ticking.</strong> Days, hours, minutes and seconds, in thin digits on black, while your Mac rests.</p>
-          </li>
-          <li class="slide">
-            <div class="stage wide"><div class="shot framed"><img src="../assets/img/countdown/2.jpg" width="1200" height="900" loading="lazy" alt="Blue digits: the title SEE YOU SOON above 26 DAYS."></div></div>
-            <p class="caption"><strong>Just what you need.</strong> Add a short title, and show only the units you want — here, just the days.</p>
-          </li>
-          <li class="slide">
-            <div class="stage wide"><div class="shot framed"><img src="../assets/img/countdown/3.jpg" width="1200" height="900" loading="lazy" alt="Yellow digits with the glow effect and the title WWDC."></div></div>
-            <p class="caption"><strong>Make it glow.</strong> Pick one of 11 accent colors and a digit effect: blur, inner glow, backlight or glow.</p>
-          </li>
-          <li class="slide">
-            <div class="stage wide"><div class="shot framed"><img src="../assets/img/countdown/4.jpg" width="1200" height="900" loading="lazy" alt="Bold, rounded red digits with a glowing outline."></div></div>
-            <p class="caption"><strong>Your style.</strong> Bold, rounded digits with a glowing outline — set the weight, the effect and its color to taste.</p>
-          </li>
-        </ol>
-        <div class="carousel-nav" hidden>
-          <button type="button" class="prev" aria-label="Previous screenshot"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
-          <button type="button" class="next" aria-label="Next screenshot"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
-        </div>
+    <figure class="shot hero-shot hero-video">
+      <div class="screen">
+        <img src="../assets/img/countdown/hero.png" width="1920" height="1163" alt="The countdown ticking on a MacBook Pro: bold orange digits with a glowing outline.">
+        <video src="../assets/img/countdown/hero.mp4" width="1600" height="1062" autoplay muted loop playsinline aria-hidden="true"></video>
       </div>
-    </section>
+      <input type="checkbox" id="hero-pause" class="pause-toggle" aria-label="Pause the animation">
+      <label for="hero-pause" class="pause-button"><svg class="icon-pause" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6v12M15 6v12"/></svg><svg class="icon-play" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z"/></svg></label>
+    </figure>
 
     <section>
       <div class="section-head">
@@ -107,18 +89,43 @@
         <div class="card">
           <div class="glyph" aria-hidden="true">文</div>
           <h3>10 languages</h3>
-          <p>English, Spanish, German, French, Russian, Hebrew, Arabic, Persian, Hindi and Sanskrit — with right-to-left support in Settings.</p>
+          <p>Every label on screen and in Settings comes in your language, right-to-left included.</p>
         </div>
       </div>
     </section>
 
-    <section class="split">
-      <figure class="shot tall"><img src="../assets/img/countdown/5.jpg" width="911" height="1643" loading="lazy" alt="The Minimal Countdown settings window, opened from Options in System Settings."></figure>
-      <div>
-        <p class="eyebrow">Settings</p>
-        <h2>All in one window.</h2>
-        <p class="sub">Open System Settings → Wallpaper → Screen Saver…, select Minimal Countdown and choose Options… to set everything up.</p>
-        <p class="sub">Settings live in their own file, so you can copy them to your other Macs.</p>
+    <section>
+      <div class="section-head">
+        <p class="eyebrow">Screenshots</p>
+        <h2>A closer look.</h2>
+      </div>
+      <div class="carousel" data-carousel>
+        <ol class="track" tabindex="0" aria-label="Screenshots">
+          <li class="slide" aria-label="1 of 5">
+            <div class="stage device"><div class="shot"><img src="../assets/img/countdown/1-base.png" width="1600" height="1229" loading="lazy" alt="The countdown on a Studio Display: days, hours, minutes and seconds in thin white digits on black."></div></div>
+            <p class="caption"><strong>Quietly ticking.</strong> Days, hours, minutes and seconds, in thin digits on black, while your Mac rests.</p>
+          </li>
+          <li class="slide" aria-label="2 of 5">
+            <div class="stage device"><div class="shot"><img src="../assets/img/countdown/2-days.png" width="1600" height="1348" loading="lazy" alt="The countdown on an iMac: blue digits, the title SEE YOU SOON above 26 DAYS."></div></div>
+            <p class="caption"><strong>Just what you need.</strong> Add a short title, and show only the units you want — here, just the days.</p>
+          </li>
+          <li class="slide" aria-label="3 of 5">
+            <div class="stage device"><div class="shot"><img src="../assets/img/countdown/3-hindi.png" width="1600" height="971" loading="lazy" alt="The countdown on a MacBook Air: blue Devanagari digits with Hindi labels."></div></div>
+            <p class="caption"><strong>Your digits.</strong> Choose a numeral system — here, Devanagari, with the labels in Hindi.</p>
+          </li>
+          <li class="slide" aria-label="4 of 5">
+            <div class="stage device"><div class="shot"><img src="../assets/img/countdown/4-effect.png" width="1600" height="975" loading="lazy" alt="The countdown on a MacBook Neo: yellow digits with the glow effect and the title WWDC."></div></div>
+            <p class="caption"><strong>Make it glow.</strong> Pick one of 11 accent colors and a digit effect: blur, inner glow, backlight or glow.</p>
+          </li>
+          <li class="slide" aria-label="5 of 5">
+            <div class="stage device"><div class="shot"><img src="../assets/img/countdown/5-font.png" width="1600" height="966" loading="lazy" alt="The countdown on a MacBook Pro: bold orange digits with a glowing outline."></div></div>
+            <p class="caption"><strong>Your style.</strong> Bold digits with a glowing outline — set the weight, the effect and its color to taste.</p>
+          </li>
+        </ol>
+        <div class="carousel-nav" hidden>
+          <button type="button" class="prev" aria-label="Previous screenshot"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <button type="button" class="next" aria-label="Next screenshot"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+        </div>
       </div>
     </section>
 
@@ -136,6 +143,16 @@
       </ol>
     </section>
 
+    <section class="split">
+      <figure class="shot tall"><img src="../assets/img/countdown/settings.jpg" width="911" height="1643" loading="lazy" alt="The Minimal Countdown settings window, opened from Options in System Settings."></figure>
+      <div>
+        <p class="eyebrow">Settings</p>
+        <h2>All in one window.</h2>
+        <p class="sub">Open System Settings → Wallpaper → Screen Saver…, select Minimal Countdown and choose Options… to set everything up.</p>
+        <p class="sub">Settings live in their own file, so you can copy them to your other Macs.</p>
+      </div>
+    </section>
+
     <section id="reinstall" class="narrow">
       <div class="section-head">
         <p class="eyebrow">Reinstall</p>
@@ -148,7 +165,28 @@
         <li>Close System Settings, then run <code>killall WallpaperAgent</code> in Terminal — or just restart your Mac.</li>
         <li>Install <code>MinimalCountdown.saver</code> again the same way as above.</li>
       </ol>
-      <p class="meta">Questions, issues or ideas? <a href="https://github.com/SKemenov/MinimalCountdown/issues">Tell us on GitHub</a>.</p>
+    </section>
+
+    <section class="aside">
+      <p class="eyebrow">Languages</p>
+      <ul class="chips">
+        <li>Arabic</li>
+        <li>English</li>
+        <li>French</li>
+        <li>German</li>
+        <li>Hebrew</li>
+        <li>Hindi</li>
+        <li>Persian</li>
+        <li>Russian</li>
+        <li>Sanskrit</li>
+        <li>Spanish</li>
+      </ul>
+      <p>Want Minimal Countdown in your language? <a href="https://github.com/SKemenov/MinimalCountdown/issues/new?template=feature_request.md">Let us know</a>.</p>
+    </section>
+
+    <section class="aside">
+      <p class="eyebrow">Feedback</p>
+      <p>Questions, issues or ideas? <a href="https://github.com/SKemenov/MinimalCountdown/issues">Tell us on GitHub</a>.</p>
     </section>
   </main>
 
