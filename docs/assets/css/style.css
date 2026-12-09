@@ -247,12 +247,11 @@ kbd { font: 500 13px/1 var(--mono); color: var(--text); letter-spacing: .15em; p
 .checks { list-style: none; padding: 0; margin: var(--sp-s) 0 0; display: grid; gap: var(--sp-xxs); }
 .checks li { position: relative; padding-left: var(--sp-xxxl); margin: 0; }
 .checks li::before { content: "✓"; position: absolute; left: 0; color: var(--accent); font-weight: 600; }
-.languages { text-align: center; }
-.languages .chips { margin-top: var(--sp-m); }
-.languages p:not(.eyebrow) { color: var(--muted); margin-top: var(--sp-xl); }
+/* Short centered sections after the main content: Languages, What's new, Public beta. */
+.aside { text-align: center; }
+.aside .chips { margin-top: var(--sp-m); }
+.aside p:not(.eyebrow) { color: var(--muted); margin-top: var(--sp-xl); }
 .more { text-align: center; margin-top: var(--sp-block-xs); }
-.beta-line { text-align: center; }
-.beta-line p:not(.eyebrow) { color: var(--muted); margin-top: var(--sp-m); }
 /* Badges: support channels, labels, numbered steps; each sets its own size and shape. */
 .glyph, .steps li::before {
   display: grid; place-items: center;
