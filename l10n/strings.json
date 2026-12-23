@@ -608,12 +608,12 @@
     "it": "MinimalMD",
     "ru": "MinimalMD"
   },
-  "MinimalMD (formerly Minimal.md) opens the .md files you and your AI agents write, and shows them the way they were meant to be read — and it never changes them.": {
-    "es": "MinimalMD (antes Minimal.md) abre los archivos .md que escriben tú y tus agentes de IA, y los muestra tal como fueron pensados para leerse, sin modificarlos nunca.",
-    "de": "MinimalMD (ehemals Minimal.md) öffnet die .md-Dateien, die du und deine KI-Agenten schreiben, und zeigt sie so, wie sie gelesen werden sollen – und verändert sie nie.",
-    "fr": "MinimalMD (anciennement Minimal.md) ouvre les fichiers .md que vous et vos agents d’IA écrivez, et les affiche tels qu’ils ont été pensés pour être lus, sans jamais les modifier.",
-    "it": "MinimalMD (in precedenza Minimal.md) apre i file .md che scrivi tu e i tuoi agenti IA, e li mostra come sono stati pensati per essere letti, senza mai modificarli.",
-    "ru": "MinimalMD (ранее Minimal.md) открывает файлы .md, которые пишете вы и ваши ИИ-агенты, и показывает их такими, какими их задумали, — и никогда их не меняет."
+  "MinimalMD opens the .md files you and your AI agents write, and shows them the way they were meant to be read — and it never changes them.": {
+    "es": "MinimalMD abre los archivos .md que escriben tú y tus agentes de IA, y los muestra tal como fueron pensados para leerse, sin modificarlos nunca.",
+    "de": "MinimalMD öffnet die .md-Dateien, die du und deine KI-Agenten schreiben, und zeigt sie so, wie sie gelesen werden sollen – und verändert sie nie.",
+    "fr": "MinimalMD ouvre les fichiers .md que vous et vos agents d’IA écrivez, et les affiche tels qu’ils ont été pensés pour être lus, sans jamais les modifier.",
+    "it": "MinimalMD apre i file .md che scrivi tu e i tuoi agenti IA, e li mostra come sono stati pensati per essere letti, senza mai modificarli.",
+    "ru": "MinimalMD открывает файлы .md, которые пишете вы и ваши ИИ-агенты, и показывает их такими, какими их задумали, — и никогда их не меняет."
   },
   "MinimalMD Markdown Support": {
     "es": "Markdown compatible con MinimalMD",
