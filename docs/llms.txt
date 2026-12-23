@@ -21,11 +21,12 @@ A Markdown viewer and Quick Look extension for the Mac, made for reading the not
 
 - [MinimalMD](https://skemenov.com/md/): overview, features and screenshots
 - [Supported Markdown](https://skemenov.com/md/markdown/): what MinimalMD renders
+- [Keyboard Shortcuts](https://skemenov.com/md/shortcuts/): every shortcut in the app
 - [What's New](https://skemenov.com/md/changes/): changelog, every release
 - [Support](https://skemenov.com/md/support/): FAQ and how to contact the developer
 - [Privacy Policy](https://skemenov.com/md/privacy/): MinimalMD collects no data
 - [Public Beta](https://skemenov.com/md/beta/): join the TestFlight beta
-- The overview, Supported Markdown, Support and Privacy pages also exist in German, Spanish, French, Italian and Russian: https://skemenov.com/md/de/, /md/es/, /md/fr/, /md/it/, /md/ru/
+- The overview, Supported Markdown, Keyboard Shortcuts, Support and Privacy pages also exist in German, Spanish, French, Italian and Russian: https://skemenov.com/md/de/, /md/es/, /md/fr/, /md/it/, /md/ru/
 
 ## Minimal Countdown
 

@@ -41,7 +41,7 @@ LANGUAGES = {
 }
 TRANSLATED = [code for code in LANGUAGES if code != "en"]
 
-PAGES = ["/md/", "/md/markdown/", "/md/support/", "/md/privacy/"]
+PAGES = ["/md/", "/md/markdown/", "/md/shortcuts/", "/md/support/", "/md/privacy/"]
 
 # Screenshots and the store badge have a copy per language.
 SHOT = re.compile(r"^/assets/img/md/(\d-[a-z-]+\.png)$")

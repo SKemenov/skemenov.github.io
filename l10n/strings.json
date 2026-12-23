@@ -1552,5 +1552,208 @@
     "fr": "Coup d’œil suit les mêmes choix, sauf pour les boutons de copie : ils n’existent que dans l’app.",
     "it": "Visualizzazione rapida segue le stesse scelte, tranne che per i pulsanti di copia: sono solo nell’app.",
     "ru": "Быстрый просмотр следует тем же настройкам, кроме кнопок копирования: они есть только в приложении."
+  },
+  "Shortcuts": {
+    "de": "Kurzbefehle",
+    "es": "Atajos",
+    "fr": "Raccourcis",
+    "it": "Tasti rapidi",
+    "ru": "Сочетания клавиш"
+  },
+  "Hands on the keyboard.": {
+    "de": "Hände auf die Tastatur.",
+    "es": "Las manos en el teclado.",
+    "fr": "Les mains sur le clavier.",
+    "it": "Mani sulla tastiera.",
+    "ru": "Руки на клавиатуре."
+  },
+  "Every shortcut in MinimalMD, on <a href=\"shortcuts/\">one page</a>.": {
+    "de": "Alle Kurzbefehle in MinimalMD, auf <a href=\"shortcuts/\">einer Seite</a>.",
+    "es": "Todos los atajos de MinimalMD, en <a href=\"shortcuts/\">una sola página</a>.",
+    "fr": "Tous les raccourcis de MinimalMD, sur <a href=\"shortcuts/\">une seule page</a>.",
+    "it": "Tutti i tasti rapidi di MinimalMD, in <a href=\"shortcuts/\">un’unica pagina</a>.",
+    "ru": "Все сочетания клавиш MinimalMD на <a href=\"shortcuts/\">одной странице</a>."
+  },
+  "Every shortcut in MinimalMD, on one page.": {
+    "de": "Alle Kurzbefehle in MinimalMD, auf einer Seite.",
+    "es": "Todos los atajos de MinimalMD, en una sola página.",
+    "fr": "Tous les raccourcis de MinimalMD, sur une seule page.",
+    "it": "Tutti i tasti rapidi di MinimalMD, in un’unica pagina.",
+    "ru": "Все сочетания клавиш MinimalMD на одной странице."
+  },
+  "MinimalMD Keyboard Shortcuts": {
+    "de": "MinimalMD – Tastaturkurzbefehle",
+    "es": "Atajos de teclado de MinimalMD",
+    "fr": "Raccourcis clavier de MinimalMD",
+    "it": "Tasti rapidi di MinimalMD",
+    "ru": "Сочетания клавиш MinimalMD"
+  },
+  "Documents": {
+    "de": "Dokumente",
+    "es": "Documentos",
+    "fr": "Documents",
+    "it": "Documenti",
+    "ru": "Документы"
+  },
+  "New window": {
+    "de": "Neues Fenster",
+    "es": "Nueva ventana",
+    "fr": "Nouvelle fenêtre",
+    "it": "Nuova finestra",
+    "ru": "Новое окно"
+  },
+  "New tab <span class=\"tag\">New</span>": {
+    "de": "Neuer Tab <span class=\"tag\">Neu</span>",
+    "es": "Nueva pestaña <span class=\"tag\">Nuevo</span>",
+    "fr": "Nouvel onglet <span class=\"tag\">Nouveau</span>",
+    "it": "Nuovo pannello <span class=\"tag\">Novità</span>",
+    "ru": "Новая вкладка <span class=\"tag\">Новое</span>"
+  },
+  "Show all tabs <span class=\"tag\">New</span>": {
+    "de": "Alle Tabs einblenden <span class=\"tag\">Neu</span>",
+    "es": "Mostrar todas las pestañas <span class=\"tag\">Nuevo</span>",
+    "fr": "Afficher tous les onglets <span class=\"tag\">Nouveau</span>",
+    "it": "Mostra tutti i pannelli <span class=\"tag\">Novità</span>",
+    "ru": "Показать все вкладки <span class=\"tag\">Новое</span>"
+  },
+  "<span>Open a document<span class=\"mark\">*</span></span>": {
+    "de": "<span>Dokument öffnen<span class=\"mark\">*</span></span>",
+    "es": "<span>Abrir un documento<span class=\"mark\">*</span></span>",
+    "fr": "<span>Ouvrir un document<span class=\"mark\">*</span></span>",
+    "it": "<span>Apri un documento<span class=\"mark\">*</span></span>",
+    "ru": "<span>Открыть документ<span class=\"mark\">*</span></span>"
+  },
+  "Open in your editor": {
+    "de": "In deinem Editor öffnen",
+    "es": "Abrir en tu editor",
+    "fr": "Ouvrir dans votre éditeur",
+    "it": "Apri nel tuo editor",
+    "ru": "Открыть в редакторе"
+  },
+  "Copy Document as Markdown": {
+    "de": "Dokument als Markdown kopieren",
+    "es": "Copiar documento como Markdown",
+    "fr": "Copier le document au format Markdown",
+    "it": "Copia documento come Markdown",
+    "ru": "Скопировать документ как Markdown"
+  },
+  "Settings": {
+    "de": "Einstellungen",
+    "es": "Configuración",
+    "fr": "Réglages",
+    "it": "Impostazioni",
+    "ru": "Настройки"
+  },
+  "Finding your way": {
+    "de": "Orientierung",
+    "es": "Cómo moverte",
+    "fr": "S’y retrouver",
+    "it": "Orientarsi",
+    "ru": "Навигация"
+  },
+  "Show or hide the sidebar": {
+    "de": "Seitenleiste ein- oder ausblenden",
+    "es": "Mostrar u ocultar la barra lateral",
+    "fr": "Afficher ou masquer la barre latérale",
+    "it": "Mostra o nascondi la barra laterale",
+    "ru": "Показать или скрыть боковую панель"
+  },
+  "Previous heading": {
+    "de": "Vorherige Überschrift",
+    "es": "Encabezado anterior",
+    "fr": "Titre précédent",
+    "it": "Titolo precedente",
+    "ru": "Предыдущий заголовок"
+  },
+  "Next heading": {
+    "de": "Nächste Überschrift",
+    "es": "Encabezado siguiente",
+    "fr": "Titre suivant",
+    "it": "Titolo successivo",
+    "ru": "Следующий заголовок"
+  },
+  "Start of document": {
+    "de": "Anfang des Dokuments",
+    "es": "Principio del documento",
+    "fr": "Début du document",
+    "it": "Inizio del documento",
+    "ru": "Начало документа"
+  },
+  "End of document": {
+    "de": "Ende des Dokuments",
+    "es": "Final del documento",
+    "fr": "Fin du document",
+    "it": "Fine del documento",
+    "ru": "Конец документа"
+  },
+  "Larger text": {
+    "de": "Text vergrößern",
+    "es": "Aumentar el texto",
+    "fr": "Agrandir le texte",
+    "it": "Ingrandisci il testo",
+    "ru": "Увеличить текст"
+  },
+  "Smaller text": {
+    "de": "Text verkleinern",
+    "es": "Reducir el texto",
+    "fr": "Réduire le texte",
+    "it": "Riduci il testo",
+    "ru": "Уменьшить текст"
+  },
+  "Actual size": {
+    "de": "Originalgröße",
+    "es": "Tamaño real",
+    "fr": "Taille réelle",
+    "it": "Dimensioni reali",
+    "ru": "Фактический размер"
+  },
+  "Show or hide local images": {
+    "de": "Lokale Bilder ein- oder ausblenden",
+    "es": "Mostrar u ocultar imágenes locales",
+    "fr": "Afficher ou masquer les images locales",
+    "it": "Mostra o nascondi le immagini locali",
+    "ru": "Показать или скрыть локальные изображения"
+  },
+  "Show or hide comments <span class=\"tag\">New</span>": {
+    "de": "Kommentare ein- oder ausblenden <span class=\"tag\">Neu</span>",
+    "es": "Mostrar u ocultar comentarios <span class=\"tag\">Nuevo</span>",
+    "fr": "Afficher ou masquer les commentaires <span class=\"tag\">Nouveau</span>",
+    "it": "Mostra o nascondi i commenti <span class=\"tag\">Novità</span>",
+    "ru": "Показать или скрыть комментарии <span class=\"tag\">Новое</span>"
+  },
+  "<span class=\"mark\">*</span> In a new window or a new tab, depending on <em>Open documents in tabs instead of new windows</em> (in <em>Settings → General</em>).": {
+    "de": "<span class=\"mark\">*</span> In einem neuen Fenster oder einem neuen Tab, je nach <em>Dokumente in Tabs statt neuen Fenstern öffnen</em> (in <em>Einstellungen → Allgemein</em>).",
+    "es": "<span class=\"mark\">*</span> En una ventana nueva o en una pestaña nueva, según <em>Abrir documentos en pestañas en lugar de abrirlos en ventanas</em> (en <em>Configuración → General</em>).",
+    "fr": "<span class=\"mark\">*</span> Dans une nouvelle fenêtre ou un nouvel onglet, selon <em>Ouvrir les documents dans des onglets plutôt que dans de nouvelles fenêtres</em> (dans <em>Réglages → Général</em>).",
+    "it": "<span class=\"mark\">*</span> In una nuova finestra o in un nuovo pannello, a seconda di <em>Apri documenti in pannelli anziché in finestre</em> (in <em>Impostazioni → Generali</em>).",
+    "ru": "<span class=\"mark\">*</span> В новом окне или новой вкладке — зависит от параметра <em>Открывать документы во вкладках, а не в новых окнах</em> (в <em>Настройках → Основные</em>)."
+  },
+  "The same list is in the app: open <em>Help → MinimalMD Help</em>.": {
+    "de": "Dieselbe Liste gibt es in der App: Öffne <em>Hilfe → MinimalMD-Hilfe</em>.",
+    "es": "La misma lista está en la app: abre <em>Ayuda → Ayuda de MinimalMD</em>.",
+    "fr": "La même liste se trouve dans l’app : ouvrez <em>Aide → Aide MinimalMD</em>.",
+    "it": "Lo stesso elenco è nell’app: apri <em>Aiuto → Aiuto di MinimalMD</em>.",
+    "ru": "Этот же список есть в приложении: откройте <em>Справка → Справка MinimalMD</em>."
+  },
+  "Every keyboard shortcut in MinimalMD, the Markdown viewer for the Mac: open documents and tabs, move by heading, change the text size and copy as Markdown.": {
+    "de": "Alle Tastaturkurzbefehle in MinimalMD, dem Markdown-Viewer für den Mac: Dokumente und Tabs öffnen, zu Überschriften springen, Textgröße ändern und kopieren.",
+    "es": "Todos los atajos de teclado de MinimalMD, el visor de Markdown para Mac: abre documentos y pestañas, salta entre encabezados y cambia el tamaño del texto.",
+    "fr": "Tous les raccourcis clavier de MinimalMD, le lecteur Markdown pour Mac : ouvrir documents et onglets, passer d’un titre à l’autre, changer la taille du texte.",
+    "it": "Tutti i tasti rapidi di MinimalMD, il lettore Markdown per Mac: apri documenti e pannelli, passa da un titolo all’altro e cambia le dimensioni del testo.",
+    "ru": "Все сочетания клавиш MinimalMD, приложения для чтения Markdown на Mac: открытие документов и вкладок, переход по заголовкам, размер текста и копирование."
+  },
+  "Where can I find all the keyboard shortcuts?": {
+    "de": "Wo finde ich alle Tastaturkurzbefehle?",
+    "es": "¿Dónde encuentro todos los atajos de teclado?",
+    "fr": "Où trouver tous les raccourcis clavier ?",
+    "it": "Dove trovo tutti i tasti rapidi?",
+    "ru": "Где найти все сочетания клавиш?"
+  },
+  "On the <a href=\"../shortcuts/\">keyboard shortcuts page</a>, or in the app: choose <em>Help → MinimalMD Help</em>.": {
+    "de": "Auf der <a href=\"../shortcuts/\">Seite mit den Tastaturkurzbefehlen</a> oder in der App: Wähle <em>Hilfe → MinimalMD-Hilfe</em>.",
+    "es": "En la <a href=\"../shortcuts/\">página de atajos de teclado</a> o en la app: elige <em>Ayuda → Ayuda de MinimalMD</em>.",
+    "fr": "Sur la <a href=\"../shortcuts/\">page des raccourcis clavier</a>, ou dans l’app : choisissez <em>Aide → Aide MinimalMD</em>.",
+    "it": "Nella <a href=\"../shortcuts/\">pagina dei tasti rapidi</a> o nell’app: scegli <em>Aiuto → Aiuto di MinimalMD</em>.",
+    "ru": "На <a href=\"../shortcuts/\">странице с сочетаниями клавиш</a> или в приложении: выберите <em>Справка → Справка MinimalMD</em>."
   }
 }
