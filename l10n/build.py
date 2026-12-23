@@ -50,7 +50,7 @@ OG_IMAGE = f"{SITE}/assets/img/og/md.jpg"
 TAG = re.compile(r"<[^>]+>")
 DESCRIPTION = re.compile(r'<meta name="description" content="([^"]*)"')
 
-INLINE = {"a", "strong", "em", "b", "i", "kbd", "code", "br", "span", "small", "sup", "sub"}
+INLINE = {"a", "strong", "em", "b", "i", "kbd", "code", "br", "span", "small", "sup", "sub", "wbr"}
 CANDIDATES = {"title", "a", "h1", "h2", "h3", "h4", "p", "li", "span", "figcaption", "dt", "dd", "td", "th"}
 NO_LETTERS = {"kbd", "code"}  # text inside these doesn't make an element translatable
 VOID = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "source", "track", "wbr"}
