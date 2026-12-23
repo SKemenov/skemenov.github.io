@@ -13,7 +13,7 @@ A Markdown viewer and Quick Look extension for the Mac, made for reading the not
 - Hands a document to your Markdown editor (toolbar button or File → Open in…, ⌘E; the editor is chosen in Settings → General) and copies its full source as Markdown (⇧⌘C)
 - Quick Look: press Space in Finder to read a rendered file without opening the app
 - Table of contents sidebar, heading-by-heading navigation, links between Markdown files
-- Privacy: no network connections, no data collected, remote images never loaded
+- Privacy: no network connections (except for the App Store), no data collected, remote images never loaded
 - Not supported: editing, printing, in-document search, syntax highlighting, footnotes, math, Mermaid diagrams, GitHub alerts
 - Languages: English, French, German, Italian, Russian, Spanish
 

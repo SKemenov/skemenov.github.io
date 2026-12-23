@@ -307,6 +307,13 @@
     "it": "Dati non raccolti",
     "ru": "Сбор данных не ведется"
   },
+  "Deleting the app leaves this data on your Mac, so a reinstall picks it up again. To remove it completely, follow <em>Uninstalling</em> in <em>MinimalMD Help</em> or the steps on the <a href=\"../support/\">support page</a>.": {
+    "es": "Si eliminas la app, estos datos se quedan en tu Mac, y al reinstalarla se recuperan. Para eliminarlos por completo, sigue la sección <em>Desinstalar</em> de la <em>Ayuda de MinimalMD</em> o los pasos de la <a href=\"../support/\">página de soporte</a>.",
+    "de": "Wenn du die App löschst, bleiben diese Daten auf deinem Mac, sodass eine Neuinstallation sie wieder übernimmt. Um sie vollständig zu entfernen, folge dem Abschnitt <em>Deinstallieren</em> in der <em>MinimalMD-Hilfe</em> oder den Schritten auf der <a href=\"../support/\">Support-Seite</a>.",
+    "fr": "Si vous supprimez l’app, ces données restent sur votre Mac et sont reprises en cas de réinstallation. Pour les supprimer complètement, suivez la section <em>Désinstaller</em> de l’<em>aide de MinimalMD</em> ou les étapes de la <a href=\"../support/\">page d’assistance</a>.",
+    "it": "Se elimini l’app, questi dati restano sul tuo Mac, così una nuova installazione li ritrova. Per rimuoverli del tutto, segui la sezione <em>Disinstallare</em> nell’<em>Aiuto di MinimalMD</em> o i passaggi nella <a href=\"../support/\">pagina di supporto</a>.",
+    "ru": "Если удалить приложение, эти данные останутся на вашем Mac, и после повторной установки оно будет использовать их снова. Чтобы удалить их полностью, следуйте разделу <em>Удаление</em> в <em>Справке MinimalMD</em> или инструкции на <a href=\"../support/\">странице поддержки</a>."
+  },
   "Differentiate Without Color&nbsp;Alone": {
     "es": "Diferenciación no sólo con&nbsp;color",
     "de": "Nicht nur durch Farben&nbsp;differenzieren",
@@ -468,6 +475,20 @@
     "it": "Come rendo MinimalMD la mia app predefinita per Markdown?",
     "ru": "Как сделать MinimalMD программой по умолчанию для Markdown?"
   },
+  "How do I remove MinimalMD completely?": {
+    "es": "¿Cómo elimino MinimalMD por completo?",
+    "de": "Wie entferne ich MinimalMD vollständig?",
+    "fr": "Comment supprimer complètement MinimalMD ?",
+    "it": "Come rimuovo completamente MinimalMD?",
+    "ru": "Как полностью удалить MinimalMD?"
+  },
+  "If Finder can't find a folder, it was never created, so there's nothing to remove.": {
+    "es": "Si el Finder no encuentra una carpeta, es que nunca se creó, así que no hay nada que eliminar.",
+    "de": "Findet der Finder einen Ordner nicht, wurde er nie angelegt, und es gibt nichts zu entfernen.",
+    "fr": "Si le Finder ne trouve pas un dossier, c’est qu’il n’a jamais été créé : il n’y a rien à supprimer.",
+    "it": "Se il Finder non trova una cartella, vuol dire che non è mai stata creata e non c’è niente da rimuovere.",
+    "ru": "Если Finder не находит папку, значит, она не создавалась и удалять нечего."
+  },
   "If a document looks wrong, please attach a screenshot and, if you can, the Markdown file itself.": {
     "es": "Si un documento se ve mal, adjunta una captura de pantalla y, si puedes, el propio archivo Markdown.",
     "de": "Wenn ein Dokument falsch aussieht, hänge bitte ein Bildschirmfoto an und, wenn möglich, die Markdown-Datei selbst.",
@@ -495,6 +516,13 @@
     "fr": "Images",
     "it": "Immagini",
     "ru": "Изображения"
+  },
+  "Images on the web are never loaded; you see a placeholder for them too.": {
+    "es": "Las imágenes de la web nunca se cargan; también verás un marcador en su lugar.",
+    "de": "Bilder aus dem Internet werden nie geladen; auch für sie siehst du einen Platzhalter.",
+    "fr": "Les images du web ne sont jamais chargées ; vous voyez là aussi un repère.",
+    "it": "Le immagini sul web non vengono mai caricate; anche per queste vedi un segnaposto.",
+    "ru": "Изображения из интернета никогда не загружаются: вместо них вы тоже увидите заглушку."
   },
   "Images stored next to your document appear in place.": {
     "es": "Las imágenes guardadas junto a tu documento aparecen en su lugar.",
@@ -531,12 +559,12 @@
     "it": "Lingue",
     "ru": "Языки"
   },
-  "Last updated: November 11, 2026": {
-    "es": "Última actualización: 11 de noviembre de 2026 · Traducción de la versión original en inglés, que prevalece en caso de diferencia.",
-    "de": "Zuletzt aktualisiert: 11. November 2026 · Übersetzung der englischen Originalfassung, die bei Abweichungen maßgeblich ist.",
-    "fr": "Dernière mise à jour : 11 novembre 2026 · Traduction de la version originale en anglais, qui fait foi en cas de divergence.",
-    "it": "Ultimo aggiornamento: 11 novembre 2026 · Traduzione della versione originale in inglese, che prevale in caso di differenze.",
-    "ru": "Последнее обновление: 11 ноября 2026 г. · Перевод оригинальной английской версии, которая имеет приоритет при расхождениях."
+  "Last updated: December 23, 2026": {
+    "es": "Última actualización: 23 de diciembre de 2026 · Traducción de la versión original en inglés, que prevalece en caso de diferencia.",
+    "de": "Zuletzt aktualisiert: 23. Dezember 2026 · Übersetzung der englischen Originalfassung, die bei Abweichungen maßgeblich ist.",
+    "fr": "Dernière mise à jour : 23 décembre 2026 · Traduction de la version originale en anglais, qui fait foi en cas de divergence.",
+    "it": "Ultimo aggiornamento: 23 dicembre 2026 · Traduzione della versione originale in inglese, che prevale in caso di differenze.",
+    "ru": "Последнее обновление: 23 декабря 2026 г. · Перевод оригинальной английской версии, которая имеет приоритет при расхождениях."
   },
   "Light or dark: MinimalMD follows your Mac's appearance.": {
     "es": "Claro u oscuro: MinimalMD sigue la apariencia de tu Mac.",
@@ -608,13 +636,6 @@
     "it": "MinimalMD",
     "ru": "MinimalMD"
   },
-  "MinimalMD opens the .md files you and your AI agents write, and shows them the way they were meant to be read — and it never changes them.": {
-    "es": "MinimalMD abre los archivos .md que escriben tú y tus agentes de IA, y los muestra tal como fueron pensados para leerse, sin modificarlos nunca.",
-    "de": "MinimalMD öffnet die .md-Dateien, die du und deine KI-Agenten schreiben, und zeigt sie so, wie sie gelesen werden sollen – und verändert sie nie.",
-    "fr": "MinimalMD ouvre les fichiers .md que vous et vos agents d’IA écrivez, et les affiche tels qu’ils ont été pensés pour être lus, sans jamais les modifier.",
-    "it": "MinimalMD apre i file .md che scrivi tu e i tuoi agenti IA, e li mostra come sono stati pensati per essere letti, senza mai modificarli.",
-    "ru": "MinimalMD открывает файлы .md, которые пишете вы и ваши ИИ-агенты, и показывает их такими, какими их задумали, — и никогда их не меняет."
-  },
   "MinimalMD Markdown Support": {
     "es": "Markdown compatible con MinimalMD",
     "de": "Von MinimalMD unterstütztes Markdown",
@@ -636,6 +657,13 @@
     "it": "Supporto di MinimalMD",
     "ru": "Поддержка MinimalMD"
   },
+  "MinimalMD also keeps a count of documents read and the date it last asked for a rating, used only to decide when to ask.": {
+    "es": "MinimalMD también guarda la cantidad de documentos leídos y la fecha en que pidió una calificación por última vez, solo para decidir cuándo pedirla.",
+    "de": "MinimalMD speichert außerdem die Anzahl gelesener Dokumente und das Datum der letzten Bitte um eine Bewertung, nur um zu entscheiden, wann es darum bittet.",
+    "fr": "MinimalMD conserve aussi le nombre de documents lus et la date de sa dernière demande d’évaluation, uniquement pour décider quand la demander.",
+    "it": "MinimalMD conserva anche il numero di documenti letti e la data dell’ultima richiesta di valutazione, solo per decidere quando chiederla.",
+    "ru": "MinimalMD также хранит количество прочитанных документов и дату последней просьбы об оценке — только чтобы решить, когда попросить о ней."
+  },
   "MinimalMD app icon": {
     "es": "Ícono de la app MinimalMD",
     "de": "App-Symbol von MinimalMD",
@@ -650,12 +678,12 @@
     "it": "MinimalMD non raccoglie dati. I tuoi documenti restano sul tuo Mac.",
     "ru": "MinimalMD не собирает данные. Ваши документы остаются на вашем Mac."
   },
-  "MinimalMD collects no data: no accounts, analytics, ads or tracking, and no network connections. It reads only the Markdown files and folders you open.": {
-    "es": "MinimalMD no recopila datos: sin cuentas, analíticas, anuncios ni rastreo, y sin conexiones de red. Solo lee los archivos Markdown y las carpetas que abres.",
-    "de": "MinimalMD erfasst keine Daten: keine Accounts, Analysen, Werbung, kein Tracking, keine Netzwerkverbindungen. Gelesen wird nur, was du öffnest.",
-    "fr": "MinimalMD ne collecte aucune donnée : ni compte, ni analyse, ni publicité, ni suivi, ni connexion réseau. Il ne lit que les fichiers que vous ouvrez.",
-    "it": "MinimalMD non raccoglie dati: niente account, analisi, pubblicità, tracciamento o connessioni di rete. Legge solo i file Markdown e le cartelle che apri.",
-    "ru": "MinimalMD не собирает данные: без учётных записей, аналитики, рекламы, отслеживания и сетевых подключений. Читает только открытые вами файлы и папки."
+  "MinimalMD collects no data: no accounts, analytics, ads or tracking. It reads only the Markdown files you open and, in shared folders, the files they link to.": {
+    "es": "MinimalMD no recopila datos: sin cuentas, analíticas, anuncios ni rastreo. Solo lee los archivos que abres y, en carpetas compartidas, los que estos enlazan.",
+    "de": "MinimalMD erfasst keine Daten: keine Accounts, Analysen, Werbung, kein Tracking. Gelesen wird nur, was du öffnest, und was darin aus Ordnern verlinkt ist.",
+    "fr": "MinimalMD ne collecte aucune donnée : ni compte, ni analyse, ni pub, ni suivi. Il ne lit que vos fichiers ouverts et ceux qu’ils lient dans vos dossiers.",
+    "it": "MinimalMD non raccoglie dati: niente account, analisi, pubblicità o tracciamento. Legge solo i file che apri e, nelle cartelle condivise, quelli collegati.",
+    "ru": "MinimalMD не собирает данные: без учётных записей, аналитики, рекламы и отслеживания. Читает только открытые вами файлы и файлы по ссылкам из них."
   },
   "MinimalMD collects no information from anyone, including children.": {
     "es": "MinimalMD no recopila información de nadie, incluidos los menores.",
@@ -663,6 +691,13 @@
     "fr": "MinimalMD ne collecte aucune information auprès de quiconque, y compris les enfants.",
     "it": "MinimalMD non raccoglie informazioni da nessuno, inclusi i minori.",
     "ru": "MinimalMD не собирает информацию ни о ком, включая детей."
+  },
+  "MinimalMD connects only to the App Store, through macOS, for the optional Tip Jar in <em>Settings → Support</em>: to show the price, complete a tip you choose to buy and show your purchases. Apple processes the payment under its own privacy policy; MinimalMD never receives your name or payment details.": {
+    "es": "MinimalMD solo se conecta con el App Store, a través de macOS, para el Bote de propinas opcional de <em>Configuración → Apoyo</em>: para mostrar el precio, completar una propina que decidas comprar y mostrar tus compras. Apple procesa el pago según su propia política de privacidad; MinimalMD nunca recibe tu nombre ni tus datos de pago.",
+    "de": "MinimalMD verbindet sich nur mit dem App Store, über macOS, für das optionale Trinkgeldglas in <em>Einstellungen → Unterstützung</em>: um den Preis anzuzeigen, ein Trinkgeld abzuschließen, das du kaufen möchtest, und deine Käufe anzuzeigen. Apple verarbeitet die Zahlung nach seiner eigenen Datenschutzrichtlinie; MinimalMD erhält nie deinen Namen oder deine Zahlungsdaten.",
+    "fr": "MinimalMD se connecte uniquement à l’App Store, par l’intermédiaire de macOS, pour le Pot à pourboires facultatif de <em>Réglages → Soutien</em> : pour afficher le prix, effectuer un pourboire que vous choisissez d’acheter et afficher vos achats. Apple traite le paiement selon sa propre politique de confidentialité ; MinimalMD ne reçoit jamais votre nom ni vos informations de paiement.",
+    "it": "MinimalMD si connette solo all’App Store, tramite macOS, per il Barattolo delle mance facoltativo in <em>Impostazioni → Sostegno</em>: per mostrare il prezzo, completare una mancia che scegli di acquistare e mostrare i tuoi acquisti. Apple elabora il pagamento secondo la propria informativa sulla privacy; MinimalMD non riceve mai il tuo nome né i tuoi dati di pagamento.",
+    "ru": "MinimalMD подключается только к App Store, через macOS, для корректной работы раздела «Поддержать разработку» в <em>Настройках → Поддержка</em>: чтобы показать цену, провести выбранную вами покупку и показать ваши покупки. Apple обрабатывает платёж по своей политике конфиденциальности; MinimalMD никогда не получает ваше имя и платёжные данные."
   },
   "MinimalMD is free <a href=\"https://apps.apple.com/app/apple-store/id6808280979?pt=102473809&amp;ct=site&amp;mt=8\">on the Mac App Store</a> and requires macOS 15.6 Sequoia or later.": {
     "es": "MinimalMD es gratis <a href=\"https://apps.apple.com/app/apple-store/id6808280979?pt=102473809&amp;ct=site&amp;mt=8\">en el Mac App Store</a> y requiere macOS 15.6 Sequoia o posterior.",
@@ -677,6 +712,13 @@
     "fr": "MinimalMD n’écrit jamais dans vos fichiers. Ouvrez du Markdown depuis le Finder ou avec Ouvrir avec, ou faites-en votre app Markdown par défaut dans Réglages → Général.",
     "it": "MinimalMD non scrive mai nei tuoi file. Apri i file Markdown dal Finder o con Apri con, oppure rendila la tua app predefinita per Markdown in Impostazioni → Generali.",
     "ru": "MinimalMD никогда не записывает в ваши файлы. Открывайте Markdown из Finder или через «Открыть в приложении» либо назначьте MinimalMD программой по умолчанию для Markdown в Настройках → Основные."
+  },
+  "MinimalMD opens the .md files you and your AI agents write, and shows them the way they were meant to be read — and it never changes them.": {
+    "es": "MinimalMD abre los archivos .md que escriben tú y tus agentes de IA, y los muestra tal como fueron pensados para leerse, sin modificarlos nunca.",
+    "de": "MinimalMD öffnet die .md-Dateien, die du und deine KI-Agenten schreiben, und zeigt sie so, wie sie gelesen werden sollen – und verändert sie nie.",
+    "fr": "MinimalMD ouvre les fichiers .md que vous et vos agents d’IA écrivez, et les affiche tels qu’ils ont été pensés pour être lus, sans jamais les modifier.",
+    "it": "MinimalMD apre i file .md che scrivi tu e i tuoi agenti IA, e li mostra come sono stati pensati per essere letti, senza mai modificarli.",
+    "ru": "MinimalMD открывает файлы .md, которые пишете вы и ваши ИИ-агенты, и показывает их такими, какими их задумали, — и никогда их не меняет."
   },
   "MinimalMD — Markdown viewer for the Mac": {
     "es": "MinimalMD: visor de Markdown para Mac",
@@ -720,26 +762,26 @@
     "it": "Nessun editor, nessuna sincronizzazione, nessun account.",
     "ru": "Без редактора, синхронизации и учётной записи."
   },
-  "No network connections, no data collected, and remote images are never loaded. It reads only the files you open and the folders you share.": {
-    "es": "Sin conexiones de red ni datos recopilados, y las imágenes remotas nunca se cargan. Solo lee los archivos que abres y las carpetas que compartes.",
-    "de": "Keine Netzwerkverbindungen, keine erfassten Daten, und Bilder aus dem Internet werden nie geladen. Die App liest nur die Dateien, die du öffnest, und die Ordner, die du freigibst.",
-    "fr": "Aucune connexion réseau, aucune donnée collectée, et les images distantes ne sont jamais chargées. Il ne lit que les fichiers que vous ouvrez et les dossiers que vous partagez.",
-    "it": "Nessuna connessione di rete, nessun dato raccolto, e le immagini remote non vengono mai caricate. Legge solo i file che apri e le cartelle che condividi.",
-    "ru": "Никаких сетевых подключений и сбора данных, удалённые изображения никогда не загружаются. Приложение читает только открытые вами файлы и папки, к которым вы дали доступ."
+  "No network connections (except for the App Store), no data collected, and remote images are never loaded. It reads only the files you open and the folders you share.": {
+    "es": "Sin conexiones de red (excepto con el App Store) ni datos recopilados, y las imágenes remotas nunca se cargan. Solo lee los archivos que abres y las carpetas que compartes.",
+    "de": "Keine Netzwerkverbindungen (außer zum App Store), keine erfassten Daten, und Bilder aus dem Internet werden nie geladen. Die App liest nur die Dateien, die du öffnest, und die Ordner, die du freigibst.",
+    "fr": "Aucune connexion réseau (sauf avec l’App Store), aucune donnée collectée, et les images distantes ne sont jamais chargées. Il ne lit que les fichiers que vous ouvrez et les dossiers que vous partagez.",
+    "it": "Nessuna connessione di rete (tranne che con l’App Store), nessun dato raccolto, e le immagini remote non vengono mai caricate. Legge solo i file che apri e le cartelle che condividi.",
+    "ru": "Никаких сетевых подключений (кроме App Store) и сбора данных, удалённые изображения никогда не загружаются. Приложение читает только открытые вами файлы и папки, к которым вы дали доступ."
   },
-  "No — MinimalMD is a viewer and never changes your files. To edit a document, click the editor button in the toolbar or choose File → Open in… (⌘E): MinimalMD hands it to your editor. Choose which one in Settings → General, or keep the system default. To take its text elsewhere, use Copy Document as Markdown in the toolbar or the Edit menu.": {
-    "de": "Nein – MinimalMD ist ein Viewer und verändert deine Dateien nie. Um ein Dokument zu bearbeiten, klicke auf die Editor-Taste in der Symbolleiste oder wähle Ablage → In … öffnen (⌘E): MinimalMD übergibt es an deinen Editor. Welchen, wählst du in Einstellungen → Allgemein, oder du behältst den Systemstandard. Um seinen Text woanders zu verwenden, wähle „Dokument als Markdown kopieren“ in der Symbolleiste oder im Menü „Bearbeiten“.",
-    "es": "No: MinimalMD es un visor y nunca modifica tus archivos. Para editar un documento, haz clic en el botón del editor en la barra de herramientas o elige Archivo → Abrir en… (⌘E): MinimalMD lo pasa a tu editor. Elige cuál en Configuración (Ajustes en España) → General, o deja el predeterminado del sistema. Para llevar su texto a otro lugar, usa Copiar documento como Markdown en la barra de herramientas o en el menú Edición.",
-    "fr": "Non : MinimalMD est un lecteur et ne modifie jamais vos fichiers. Pour modifier un document, cliquez sur le bouton de l’éditeur dans la barre d’outils ou choisissez Fichier → Ouvrir dans… (⌘E) : MinimalMD le transmet à votre éditeur. Choisissez lequel dans Réglages → Général, ou gardez celui du système par défaut. Pour en reprendre le texte ailleurs, utilisez Copier le document au format Markdown dans la barre d’outils ou le menu Édition.",
-    "it": "No: MinimalMD è un lettore e non modifica mai i tuoi file. Per modificare un documento, fai clic sul pulsante dell’editor nella barra degli strumenti o scegli Archivio → Apri in… (⌘E): MinimalMD lo passa al tuo editor. Scegli quale in Impostazioni → Generali, oppure mantieni quello predefinito del sistema. Per portarne il testo altrove, usa Copia documento come Markdown nella barra degli strumenti o nel menu Composizione.",
-    "ru": "Нет: MinimalMD — приложение для чтения, оно никогда не меняет ваши файлы. Чтобы изменить документ, нажмите кнопку редактора на панели инструментов или выберите Файл → Открыть в… (⌘E): MinimalMD передаст его вашему редактору. Какому — выберите в Настройках → Основные или оставьте системный по умолчанию. Чтобы перенести текст в другое место, выберите «Скопировать документ как Markdown» на панели инструментов или в меню «Правка»."
+  "No — MinimalMD is a viewer and never changes your files. To edit a document, click the editor button in the toolbar, choose <em>File → Open in…</em> or press <kbd>⌘E</kbd>: MinimalMD hands it to your editor. Choose which one in <em>Settings → General</em>, or keep the system default. To take its text elsewhere, use <em>Copy Document as Markdown</em> in the toolbar or the <em>Edit</em> menu.": {
+    "es": "No: MinimalMD es un visor y nunca modifica tus archivos. Para editar un documento, haz clic en el botón del editor en la barra de herramientas, elige <em>Archivo → Abrir en…</em> o presiona <kbd>⌘E</kbd>: MinimalMD lo pasa a tu editor. Elige cuál en <em>Configuración → General</em>, o deja el predeterminado del sistema. Para llevar su texto a otro lugar, usa <em>Copiar documento como Markdown</em> en la barra de herramientas o en el menú <em>Edición</em>.",
+    "de": "Nein – MinimalMD ist ein Viewer und verändert deine Dateien nie. Um ein Dokument zu bearbeiten, klicke auf die Editor-Taste in der Symbolleiste, wähle <em>Ablage → In … öffnen</em> oder drücke <kbd>⌘E</kbd>: MinimalMD übergibt es an deinen Editor. Welchen, wählst du in <em>Einstellungen → Allgemein</em>, oder du behältst den Systemstandard. Um seinen Text woanders zu verwenden, wähle <em>Dokument als Markdown kopieren</em> in der Symbolleiste oder im Menü <em>Bearbeiten</em>.",
+    "fr": "Non : MinimalMD est un lecteur et ne modifie jamais vos fichiers. Pour modifier un document, cliquez sur le bouton de l’éditeur dans la barre d’outils, choisissez <em>Fichier → Ouvrir dans…</em> ou appuyez sur <kbd>⌘E</kbd> : MinimalMD le transmet à votre éditeur. Choisissez lequel dans <em>Réglages → Général</em>, ou gardez celui du système par défaut. Pour en reprendre le texte ailleurs, utilisez <em>Copier le document au format Markdown</em> dans la barre d’outils ou le menu <em>Édition</em>.",
+    "it": "No: MinimalMD è un lettore e non modifica mai i tuoi file. Per modificare un documento, fai clic sul pulsante dell’editor nella barra degli strumenti, scegli <em>Archivio → Apri in…</em> o premi <kbd>⌘E</kbd>: MinimalMD lo passa al tuo editor. Scegli quale in <em>Impostazioni → Generali</em>, oppure mantieni quello predefinito del sistema. Per portarne il testo altrove, usa <em>Copia documento come Markdown</em> nella barra degli strumenti o nel menu <em>Composizione</em>.",
+    "ru": "Нет: MinimalMD — приложение для чтения, оно никогда не меняет ваши файлы. Чтобы изменить документ, нажмите кнопку редактора на панели инструментов, выберите <em>Файл → Открыть в…</em> или нажмите <kbd>⌘E</kbd>: MinimalMD передаст его вашему редактору. Какому — выберите в <em>Настройках → Основные</em> или оставьте системный по умолчанию. Чтобы перенести текст в другое место, выберите <em>Скопировать документ как Markdown</em> на панели инструментов или в меню <em>Правка</em>."
   },
-  "Nothing. MinimalMD has no accounts, no analytics, no advertising and no tracking of any kind. It doesn't make network connections — the app isn't allowed to by its own sandbox settings — so nothing you open can leave your Mac through it. Images hosted on the web are never loaded.": {
-    "es": "Nada. MinimalMD no tiene cuentas, analíticas, publicidad ni rastreo de ningún tipo. No establece conexiones de red (su propia configuración de sandbox no se lo permite), así que nada de lo que abres puede salir de tu Mac a través de ella. Las imágenes alojadas en la web nunca se cargan.",
-    "de": "Nichts. MinimalMD hat keine Accounts, keine Analysen, keine Werbung und kein Tracking jeglicher Art. Die App baut keine Netzwerkverbindungen auf – ihre eigenen Sandbox-Einstellungen erlauben es nicht –, daher kann nichts, was du öffnest, über sie deinen Mac verlassen. Bilder aus dem Internet werden nie geladen.",
-    "fr": "Rien. MinimalMD n’a ni compte, ni analyse, ni publicité, ni suivi d’aucune sorte. Il n’établit aucune connexion réseau (ses propres réglages de sandbox ne le lui permettent pas), donc rien de ce que vous ouvrez ne peut quitter votre Mac par son intermédiaire. Les images hébergées sur le web ne sont jamais chargées.",
-    "it": "Nulla. MinimalMD non ha account, analisi, pubblicità né tracciamento di alcun tipo. Non effettua connessioni di rete (le sue stesse impostazioni di sandbox non lo consentono), quindi nulla di ciò che apri può lasciare il tuo Mac tramite l’app. Le immagini ospitate sul web non vengono mai caricate.",
-    "ru": "Ничего. В MinimalMD нет учётных записей, аналитики, рекламы и любого отслеживания. Приложение не устанавливает сетевых подключений — этого не позволяют его собственные настройки песочницы, — поэтому ничто из открытого вами не может покинуть ваш Mac через него. Изображения из интернета никогда не загружаются."
+  "Nothing. MinimalMD has no accounts, no analytics, no advertising and no tracking of any kind. It never sends your documents anywhere: nothing you open leaves your Mac through it. Images hosted on the web are never loaded.": {
+    "es": "Nada. MinimalMD no tiene cuentas, analíticas, publicidad ni rastreo de ningún tipo. Nunca envía tus documentos a ningún lugar: nada de lo que abres sale de tu Mac a través de ella. Las imágenes alojadas en la web nunca se cargan.",
+    "de": "Nichts. MinimalMD hat keine Accounts, keine Analysen, keine Werbung und kein Tracking jeglicher Art. Die App sendet deine Dokumente nirgendwohin: Nichts, was du öffnest, verlässt über sie deinen Mac. Bilder aus dem Internet werden nie geladen.",
+    "fr": "Rien. MinimalMD n’a ni compte, ni analyse, ni publicité, ni suivi d’aucune sorte. Il n’envoie jamais vos documents où que ce soit : rien de ce que vous ouvrez ne quitte votre Mac par son intermédiaire. Les images hébergées sur le web ne sont jamais chargées.",
+    "it": "Nulla. MinimalMD non ha account, analisi, pubblicità né tracciamento di alcun tipo. Non invia mai i tuoi documenti da nessuna parte: nulla di ciò che apri lascia il tuo Mac tramite l’app. Le immagini ospitate sul web non vengono mai caricate.",
+    "ru": "Ничего. В MinimalMD нет учётных записей, аналитики, рекламы и любого отслеживания. Приложение никуда не отправляет ваши документы: ничто из открытого вами не покидает ваш Mac через него. Изображения из интернета никогда не загружаются."
   },
   "One document, split down the middle: light mode on the left, dark mode on the right.": {
     "es": "Un documento dividido por la mitad: modo claro a la izquierda y modo oscuro a la derecha.",
@@ -748,33 +790,33 @@
     "it": "Un documento diviso a metà: modalità chiara a sinistra, modalità scura a destra.",
     "ru": "Один документ, разделённый пополам: слева светлая тема, справа тёмная."
   },
-  "Only the Markdown files you open, and the folders you explicitly choose to share so their local images can be shown. The Quick Look preview reads the file you're previewing in Finder. MinimalMD never writes to your files.": {
-    "es": "Solo los archivos Markdown que abres y las carpetas que eliges compartir de forma explícita para que se muestren sus imágenes locales. La previsualización de Vista Rápida lee el archivo que estás previsualizando en el Finder. MinimalMD nunca escribe en tus archivos.",
-    "de": "Nur die Markdown-Dateien, die du öffnest, und die Ordner, die du ausdrücklich freigibst, damit ihre lokalen Bilder angezeigt werden können. Die Übersicht liest die Datei, die du im Finder ansiehst. MinimalMD schreibt nie in deine Dateien.",
-    "fr": "Uniquement les fichiers Markdown que vous ouvrez, et les dossiers que vous choisissez explicitement de partager pour que leurs images locales s’affichent. L’aperçu Coup d’œil lit le fichier que vous prévisualisez dans le Finder. MinimalMD n’écrit jamais dans vos fichiers.",
-    "it": "Solo i file Markdown che apri e le cartelle che scegli esplicitamente di condividere perché se ne possano mostrare le immagini locali. L’anteprima di Visualizzazione rapida legge il file che stai visualizzando nel Finder. MinimalMD non scrive mai nei tuoi file.",
-    "ru": "Только открытые вами файлы Markdown и папки, к которым вы явно дали доступ, чтобы показывать их локальные изображения. Быстрый просмотр читает файл, который вы просматриваете в Finder. MinimalMD никогда не записывает в ваши файлы."
+  "Only the Markdown files you open, and the folders you explicitly choose to share so their local images can be shown. In a shared folder, it reads only the files your document links to: its images, and other Markdown files when you open them. The Quick Look preview reads the file you're previewing in Finder. MinimalMD never writes to your files.": {
+    "es": "Solo los archivos Markdown que abres y las carpetas que eliges compartir de forma explícita para que se muestren sus imágenes locales. En una carpeta compartida, solo lee los archivos que tu documento enlaza: sus imágenes y otros archivos Markdown cuando los abres. La previsualización de Vista Rápida lee el archivo que estás previsualizando en el Finder. MinimalMD nunca escribe en tus archivos.",
+    "de": "Nur die Markdown-Dateien, die du öffnest, und die Ordner, die du ausdrücklich freigibst, damit ihre lokalen Bilder angezeigt werden können. In einem freigegebenen Ordner liest die App nur die Dateien, auf die dein Dokument verweist: seine Bilder und andere Markdown-Dateien, wenn du sie öffnest. Die Übersicht liest die Datei, die du im Finder ansiehst. MinimalMD schreibt nie in deine Dateien.",
+    "fr": "Uniquement les fichiers Markdown que vous ouvrez, et les dossiers que vous choisissez explicitement de partager pour que leurs images locales s’affichent. Dans un dossier partagé, il ne lit que les fichiers vers lesquels votre document pointe : ses images, et d’autres fichiers Markdown quand vous les ouvrez. L’aperçu Coup d’œil lit le fichier que vous prévisualisez dans le Finder. MinimalMD n’écrit jamais dans vos fichiers.",
+    "it": "Solo i file Markdown che apri e le cartelle che scegli esplicitamente di condividere perché se ne possano mostrare le immagini locali. In una cartella condivisa legge solo i file a cui rimanda il tuo documento: le sue immagini e altri file Markdown quando li apri. L’anteprima di Visualizzazione rapida legge il file che stai visualizzando nel Finder. MinimalMD non scrive mai nei tuoi file.",
+    "ru": "Только открытые вами файлы Markdown и папки, к которым вы явно дали доступ, чтобы показывать их локальные изображения. В папке с доступом приложение читает только файлы, на которые ссылается ваш документ: его изображения и другие файлы Markdown, когда вы их открываете. Быстрый просмотр читает файл, который вы просматриваете в Finder. MinimalMD никогда не записывает в ваши файлы."
   },
-  "Open MinimalMD once after installing it, so macOS registers its Quick Look extension. If previews still show plain text, check that MinimalMD is turned on in System Settings → General → Login Items &amp; Extensions → Quick Look.": {
-    "es": "Abre MinimalMD una vez después de instalarla para que macOS registre su extensión de Vista Rápida. Si las previsualizaciones siguen mostrando texto sin formato, comprueba que MinimalMD esté activada en Configuración del Sistema → General → Elementos de inicio y extensiones → Vista Rápida.",
-    "de": "Öffne MinimalMD nach der Installation einmal, damit macOS die Übersicht-Erweiterung registriert. Zeigen Vorschauen weiterhin reinen Text, prüfe, ob MinimalMD in Systemeinstellungen → Allgemein → Anmeldeobjekte &amp; Erweiterungen → Übersicht aktiviert ist.",
-    "fr": "Ouvrez MinimalMD une fois après l’avoir installé, pour que macOS enregistre son extension Coup d’œil. Si les aperçus affichent toujours du texte brut, vérifiez que MinimalMD est activé dans Réglages Système → Général → Ouverture et extensions → Coup d’œil.",
-    "it": "Apri MinimalMD una volta dopo averla installata, così macOS registra la sua estensione di Visualizzazione rapida. Se le anteprime mostrano ancora testo semplice, verifica che MinimalMD sia attiva in Impostazioni di Sistema → Generali → Elementi login ed estensioni → Visualizzazione rapida.",
-    "ru": "Откройте MinimalMD один раз после установки, чтобы macOS зарегистрировала его расширение Быстрого просмотра. Если просмотр по-прежнему показывает простой текст, проверьте, что MinimalMD включено в Системных настройках → Основные → Объекты входа и расширения → Быстрый просмотр."
+  "Open <em>Settings → General</em> and choose <em>Restore</em> next to <em>Give it back to …</em>. That row appears while MinimalMD is the default and your previous app is still installed. Otherwise, select any Markdown file in Finder, choose <em>File → Get Info</em>, pick an app under <em>Open with</em>, and click <em>Change All</em>.": {
+    "es": "Abre <em>Configuración → General</em> y elige <em>Restaurar</em> junto a <em>Volver a usar … como app predeterminada</em>. Esa fila aparece mientras MinimalMD es la app predeterminada y tu app anterior sigue instalada. Si no, selecciona cualquier archivo Markdown en el Finder, elige <em>Archivo → Obtener información</em>, escoge una app en <em>Abrir con</em> y haz clic en <em>Cambiar todo</em>.",
+    "de": "Öffne <em>Einstellungen → Allgemein</em> und wähle <em>Wiederherstellen</em> neben <em>An … zurückgeben</em>. Diese Zeile erscheint, solange MinimalMD die Standard-App ist und deine vorherige App noch installiert ist. Andernfalls wähle im Finder eine beliebige Markdown-Datei aus, wähle <em>Ablage → Informationen</em>, wähle unter <em>Öffnen mit</em> eine App und klicke auf <em>Alle ändern</em>.",
+    "fr": "Ouvrez <em>Réglages → Général</em> et choisissez <em>Rétablir</em> à côté de <em>Revenir à …</em>. Cette ligne apparaît tant que MinimalMD est l’app par défaut et que votre app précédente est encore installée. Sinon, sélectionnez un fichier Markdown dans le Finder, choisissez <em>Fichier → Lire les informations</em>, choisissez une app sous <em>Ouvrir avec</em>, puis cliquez sur <em>Tout modifier</em>.",
+    "it": "Apri <em>Impostazioni → Generali</em> e scegli <em>Ripristina</em> accanto a <em>Restituisci il ruolo a …</em>. Questa riga appare finché MinimalMD è l’app predefinita e la tua app precedente è ancora installata. Altrimenti, seleziona un file Markdown nel Finder, scegli <em>Archivio → Ottieni informazioni</em>, scegli un’app in <em>Apri con</em> e fai clic su <em>Modifica tutto</em>.",
+    "ru": "Откройте <em>Настройки → Основные</em> и нажмите <em>Восстановить</em> рядом с <em>Снова открывать файлы Markdown в программе …</em>. Эта строка видна, пока MinimalMD назначено по умолчанию, а прежняя программа ещё установлена. Иначе выберите любой файл Markdown в Finder, выберите <em>Файл → Свойства</em>, укажите программу в разделе <em>Открывать в приложении</em> и нажмите <em>Изменить все</em>."
   },
-  "Open Settings → General and choose Restore next to “Give it back to …”. That row appears while MinimalMD is the default and your previous app is still installed. Otherwise, select any Markdown file in Finder, choose File → Get Info, pick an app under Open with, and click Change All.": {
-    "es": "Abre Configuración → General y elige Restaurar junto a “Volver a usar … como app predeterminada”. Esa fila aparece mientras MinimalMD es la app predeterminada y tu app anterior sigue instalada. Si no, selecciona cualquier archivo Markdown en el Finder, elige Archivo → Obtener información, escoge una app en Abrir con y haz clic en Cambiar todo.",
-    "de": "Öffne Einstellungen → Allgemein und wähle „Wiederherstellen“ neben „An … zurückgeben“. Diese Zeile erscheint, solange MinimalMD die Standard-App ist und deine vorherige App noch installiert ist. Andernfalls wähle im Finder eine beliebige Markdown-Datei aus, wähle Ablage → Informationen, wähle unter „Öffnen mit“ eine App und klicke auf „Alle ändern“.",
-    "fr": "Ouvrez Réglages → Général et choisissez Rétablir à côté de « Revenir à … ». Cette ligne apparaît tant que MinimalMD est l’app par défaut et que votre app précédente est encore installée. Sinon, sélectionnez un fichier Markdown dans le Finder, choisissez Fichier → Lire les informations, choisissez une app sous Ouvrir avec, puis cliquez sur Tout modifier.",
-    "it": "Apri Impostazioni → Generali e scegli Ripristina accanto a “Restituisci il ruolo a …”. Questa riga appare finché MinimalMD è l’app predefinita e la tua app precedente è ancora installata. Altrimenti, seleziona un file Markdown nel Finder, scegli Archivio → Ottieni informazioni, scegli un’app in Apri con e fai clic su Modifica tutto.",
-    "ru": "Откройте Настройки → Основные и нажмите «Восстановить» рядом с «Снова открывать файлы Markdown в программе …». Эта строка видна, пока MinimalMD назначено по умолчанию, а прежняя программа ещё установлена. Иначе выберите любой файл Markdown в Finder, выберите Файл → Свойства, укажите программу в разделе «Открывать в приложении» и нажмите «Изменить все»."
+  "Open <em>Settings → General</em> and choose <em>Set as Default</em>. macOS asks you to confirm the change.": {
+    "es": "Abre <em>Configuración → General</em> y elige <em>Establecer como predeterminada</em>. macOS te pide que confirmes el cambio.",
+    "de": "Öffne <em>Einstellungen → Allgemein</em> und wähle <em>Als Standard festlegen</em>. macOS bittet dich, die Änderung zu bestätigen.",
+    "fr": "Ouvrez <em>Réglages → Général</em> et choisissez <em>Définir par défaut</em>. macOS vous demande de confirmer la modification.",
+    "it": "Apri <em>Impostazioni → Generali</em> e scegli <em>Imposta come predefinita</em>. macOS ti chiede di confermare la modifica.",
+    "ru": "Откройте <em>Настройки → Основные</em> и нажмите <em>Назначить по умолчанию</em>. macOS попросит подтвердить изменение."
   },
-  "Open Settings → General and choose Set as Default. macOS asks you to confirm the change.": {
-    "es": "Abre Configuración (Ajustes en España) → General y elige Establecer como predeterminada. macOS te pide que confirmes el cambio.",
-    "de": "Öffne Einstellungen → Allgemein und wähle „Als Standard festlegen“. macOS bittet dich, die Änderung zu bestätigen.",
-    "fr": "Ouvrez Réglages → Général et choisissez Définir par défaut. macOS vous demande de confirmer la modification.",
-    "it": "Apri Impostazioni → Generali e scegli Imposta come predefinita. macOS ti chiede di confermare la modifica.",
-    "ru": "Откройте Настройки → Основные и нажмите «Назначить по умолчанию». macOS попросит подтвердить изменение."
+  "Open MinimalMD once after installing it, so macOS registers its Quick Look extension. If previews still show plain text, check that MinimalMD is turned on in <em>System Settings → General → Login Items &amp; Extensions → Quick Look</em>.": {
+    "es": "Abre MinimalMD una vez después de instalarla para que macOS registre su extensión de Vista Rápida. Si las previsualizaciones siguen mostrando texto sin formato, comprueba que MinimalMD esté activada en <em>Configuración del Sistema → General → Elementos de inicio y extensiones → Vista Rápida</em>.",
+    "de": "Öffne MinimalMD nach der Installation einmal, damit macOS die Übersicht-Erweiterung registriert. Zeigen Vorschauen weiterhin reinen Text, prüfe, ob MinimalMD in <em>Systemeinstellungen → Allgemein → Anmeldeobjekte &amp; Erweiterungen → Übersicht</em> aktiviert ist.",
+    "fr": "Ouvrez MinimalMD une fois après l’avoir installé, pour que macOS enregistre son extension Coup d’œil. Si les aperçus affichent toujours du texte brut, vérifiez que MinimalMD est activé dans <em>Réglages Système → Général → Ouverture et extensions → Coup d’œil</em>.",
+    "it": "Apri MinimalMD una volta dopo averla installata, così macOS registra la sua estensione di Visualizzazione rapida. Se le anteprime mostrano ancora testo semplice, verifica che MinimalMD sia attiva in <em>Impostazioni di Sistema → Generali → Elementi login ed estensioni → Visualizzazione rapida</em>.",
+    "ru": "Откройте MinimalMD один раз после установки, чтобы macOS зарегистрировала его расширение Быстрого просмотра. Если просмотр по-прежнему показывает простой текст, проверьте, что MinimalMD включено в <em>Системных настройках → Основные → Объекты входа и расширения → Быстрый просмотр</em>."
   },
   "Open a Markdown file and just read it.": {
     "es": "Abre un archivo Markdown y simplemente léelo.",
@@ -845,6 +887,13 @@
     "fr": "Coup d’œil n’affiche pas mes fichiers Markdown en rendu.",
     "it": "Visualizzazione rapida non mostra i miei file Markdown resi.",
     "ru": "Быстрый просмотр не отрисовывает мои файлы Markdown."
+  },
+  "Quit MinimalMD, then drag it from the Applications folder to the Trash.": {
+    "es": "Sal de MinimalMD y arrastra la app desde la carpeta Aplicaciones hasta el Basurero.",
+    "de": "Beende MinimalMD und ziehe die App aus dem Ordner „Programme“ in den Papierkorb.",
+    "fr": "Quittez MinimalMD, puis faites glisser l’app depuis le dossier Applications vers la Corbeille.",
+    "it": "Esci da MinimalMD, poi trascina l’app dalla cartella Applicazioni al Cestino.",
+    "ru": "Закройте MinimalMD, затем перетяните иконку из папки «Программы» в Корзину."
   },
   "Read, don't edit": {
     "es": "Leer, no editar",
@@ -993,6 +1042,27 @@
     "it": "È voluto: ciò che MinimalMD non può rendere fedelmente appare come sorgente invece di essere nascosto. Se pensi che debba essere reso, inviaci il documento. Vedi <a href=\"../markdown/\">cosa visualizza MinimalMD</a>.",
     "ru": "Так и задумано: всё, что MinimalMD не может отрисовать точно, показано исходным текстом, а не скрыто. Если считаете, что это нужно отрисовывать, пришлите нам документ. См. <a href=\"../markdown/\">что отрисовывает MinimalMD</a>."
   },
+  "That's up to you: without access, you see a placeholder with the image's description instead. To hide the placeholders too, turn off <em>Local Images</em> in the toolbar or press <kbd>⌥⌘L</kbd>. You can review and revoke access at any time in <em>Settings → Privacy</em>.": {
+    "es": "Tú decides: sin acceso, verás en su lugar un marcador con la descripción de la imagen. Para ocultar también los marcadores, desactiva <em>Imágenes locales</em> en la barra de herramientas o presiona <kbd>⌥⌘L</kbd>. Puedes revisar y revocar el acceso en cualquier momento en <em>Configuración (Ajustes en España) → Privacidad</em>.",
+    "de": "Das entscheidest du: Ohne Zugriff siehst du stattdessen einen Platzhalter mit der Bildbeschreibung. Um auch die Platzhalter auszublenden, schalte <em>Lokale Bilder</em> in der Symbolleiste aus oder drücke <kbd>⌥⌘L</kbd>. Du kannst den Zugriff jederzeit in <em>Einstellungen → Datenschutz</em> prüfen und entziehen.",
+    "fr": "C’est à vous de décider : sans accès, vous voyez à la place un repère avec la description de l’image. Pour masquer aussi ces repères, désactivez <em>Images locales</em> dans la barre d’outils ou appuyez sur <kbd>⌥⌘L</kbd>. Vous pouvez vérifier et retirer l’accès à tout moment dans <em>Réglages → Confidentialité</em>.",
+    "it": "Decidi tu: senza accesso, vedi al suo posto un segnaposto con la descrizione dell’immagine. Per nascondere anche i segnaposto, disattiva <em>Immagini locali</em> nella barra degli strumenti o premi <kbd>⌥⌘L</kbd>. Puoi controllare e revocare l’accesso in qualsiasi momento in <em>Impostazioni → Privacy</em>.",
+    "ru": "Решать вам: без доступа вместо изображения вы увидите заглушку с его описанием. Чтобы скрыть и заглушки, выключите <em>Локальные изображения</em> на панели инструментов или нажмите <kbd>⌥⌘L</kbd>. Просмотреть и отозвать доступ можно в любой момент в <em>Настройках → Конфиденциальность</em>."
+  },
+  "The Quick Look preview's data:<br><code>~/Library/Containers/<wbr>com.skemenov.<wbr>MinimalMD.QuickLook</code>": {
+    "es": "Los datos de la previsualización de Vista Rápida:<br><code>~/Library/Containers/<wbr>com.skemenov.<wbr>MinimalMD.QuickLook</code>",
+    "de": "Die Daten der Übersicht:<br><code>~/Library/Containers/<wbr>com.skemenov.<wbr>MinimalMD.QuickLook</code>",
+    "fr": "Les données de l’aperçu Coup d’œil :<br><code>~/Library/Containers/<wbr>com.skemenov.<wbr>MinimalMD.QuickLook</code>",
+    "it": "I dati dell’anteprima di Visualizzazione rapida:<br><code>~/Library/Containers/<wbr>com.skemenov.<wbr>MinimalMD.QuickLook</code>",
+    "ru": "Данные быстрого просмотра:<br><code>~/Library/Containers/<wbr>com.skemenov.<wbr>MinimalMD.QuickLook</code>"
+  },
+  "The app's own data:<br><code>~/Library/Containers/<wbr>com.skemenov.<wbr>MinimalMD</code>": {
+    "es": "Los datos propios de la app:<br><code>~/Library/Containers/<wbr>com.skemenov.<wbr>MinimalMD</code>",
+    "de": "Die eigenen Daten der App:<br><code>~/Library/Containers/<wbr>com.skemenov.<wbr>MinimalMD</code>",
+    "fr": "Les données propres à l’app :<br><code>~/Library/Containers/<wbr>com.skemenov.<wbr>MinimalMD</code>",
+    "it": "I dati propri dell’app:<br><code>~/Library/Containers/<wbr>com.skemenov.<wbr>MinimalMD</code>",
+    "ru": "Собственные данные приложения:<br><code>~/Library/Containers/<wbr>com.skemenov.<wbr>MinimalMD</code>"
+  },
   "The developer does not collect any data from this app.": {
     "es": "El desarrollador no recopila ningún dato en esta app.",
     "de": "Der Entwickler erfasst keine Daten von dieser App.",
@@ -1140,12 +1210,26 @@
     "it": "Front matter YAML, mostrato come tabella",
     "ru": "YAML front matter в виде таблицы"
   },
-  "Your settings (such as text size and whether to show local images) and the list of folders you've shared are stored locally on your Mac, where both the app and its Quick Look preview can read them. You can revoke folder access at any time in Settings → Privacy. Deleting the app removes this data.": {
-    "es": "Tu configuración (como el tamaño del texto y si se muestran las imágenes locales) y la lista de carpetas que compartiste se guardan localmente en tu Mac, donde tanto la app como su previsualización de Vista Rápida pueden leerlas. Puedes revocar el acceso a las carpetas en cualquier momento en Configuración → Privacidad. Al eliminar la app se eliminan estos datos.",
-    "de": "Deine Einstellungen (etwa die Textgröße und ob lokale Bilder angezeigt werden) und die Liste der freigegebenen Ordner werden lokal auf deinem Mac gespeichert, wo die App und ihre Übersicht sie lesen können. Den Ordnerzugriff kannst du jederzeit in Einstellungen → Datenschutz entziehen. Wenn du die App löschst, werden diese Daten entfernt.",
-    "fr": "Vos réglages (comme la taille du texte et l’affichage des images locales) et la liste des dossiers que vous avez partagés sont stockés localement sur votre Mac, où l’app et son aperçu Coup d’œil peuvent les lire. Vous pouvez retirer l’accès aux dossiers à tout moment dans Réglages → Confidentialité. Supprimer l’app supprime ces données.",
-    "it": "Le tue impostazioni (come le dimensioni del testo e la visualizzazione delle immagini locali) e l’elenco delle cartelle che hai condiviso sono salvati in locale sul tuo Mac, dove sia l’app sia la sua anteprima di Visualizzazione rapida possono leggerli. Puoi revocare l’accesso alle cartelle in qualsiasi momento in Impostazioni → Privacy. Eliminando l’app, questi dati vengono rimossi.",
-    "ru": "Ваши настройки (например, масштаб текста и показ локальных изображений) и список папок с доступом хранятся локально на вашем Mac, где их могут читать и приложение, и его Быстрый просмотр. Доступ к папкам можно отозвать в любой момент в Настройках → Конфиденциальность. При удалении приложения эти данные удаляются."
+  "Your settings (such as text size and whether to show local images) and the list of folders you've shared are stored locally on your Mac, where both the app and its Quick Look preview can read them. You can revoke folder access at any time in <em>Settings → Privacy</em>.": {
+    "es": "Tu configuración (como el tamaño del texto y si se muestran las imágenes locales) y la lista de carpetas que compartiste se guardan localmente en tu Mac, donde tanto la app como su previsualización de Vista Rápida pueden leerlas. Puedes revocar el acceso a las carpetas en cualquier momento en <em>Configuración (Ajustes en España) → Privacidad</em>.",
+    "de": "Deine Einstellungen (etwa die Textgröße und ob lokale Bilder angezeigt werden) und die Liste der freigegebenen Ordner werden lokal auf deinem Mac gespeichert, wo die App und ihre Übersicht sie lesen können. Den Ordnerzugriff kannst du jederzeit in <em>Einstellungen → Datenschutz</em> entziehen.",
+    "fr": "Vos réglages (comme la taille du texte et l’affichage des images locales) et la liste des dossiers que vous avez partagés sont stockés localement sur votre Mac, où l’app et son aperçu Coup d’œil peuvent les lire. Vous pouvez retirer l’accès aux dossiers à tout moment dans <em>Réglages → Confidentialité</em>.",
+    "it": "Le tue impostazioni (come le dimensioni del testo e la visualizzazione delle immagini locali) e l’elenco delle cartelle che hai condiviso sono salvati in locale sul tuo Mac, dove sia l’app sia la sua anteprima di Visualizzazione rapida possono leggerli. Puoi revocare l’accesso alle cartelle in qualsiasi momento in <em>Impostazioni → Privacy</em>.",
+    "ru": "Ваши настройки (например, масштаб текста и показ локальных изображений) и список папок с доступом хранятся локально на вашем Mac, где их могут читать и приложение, и его Быстрый просмотр. Доступ к папкам можно отозвать в любой момент в <em>Настройках → Конфиденциальность</em>."
+  },
+  "Your settings and shared folders:<br><code>~/Library/Group Containers/<wbr>group.com.skemenov.<wbr>MinimalMD</code>": {
+    "es": "Tu configuración y carpetas compartidas:<br><code>~/Library/Group Containers/<wbr>group.com.skemenov.<wbr>MinimalMD</code>",
+    "de": "Deine Einstellungen und freigegebenen Ordner:<br><code>~/Library/Group Containers/<wbr>group.com.skemenov.<wbr>MinimalMD</code>",
+    "fr": "Vos réglages et dossiers partagés :<br><code>~/Library/Group Containers/<wbr>group.com.skemenov.<wbr>MinimalMD</code>",
+    "it": "Le tue impostazioni e le cartelle condivise:<br><code>~/Library/Group Containers/<wbr>group.com.skemenov.<wbr>MinimalMD</code>",
+    "ru": "Ваши настройки и папки с доступом:<br><code>~/Library/Group Containers/<wbr>group.com.skemenov.<wbr>MinimalMD</code>"
+  },
+  "Your settings and the folders you've shared stay on your Mac, so a reinstall picks them up again. To remove them too, close any Quick Look preview of a Markdown file. Then, for each folder below, choose <em>Go → Go to Folder…</em> in Finder or press <kbd>⇧⌘G</kbd>, paste the path and press <kbd>↵</kbd>. Press <kbd>⌘↑</kbd> to go up one level, then <kbd>⌘⌫</kbd> to move the folder to the Trash.": {
+    "es": "Tu configuración y las carpetas que compartiste se quedan en tu Mac, así que si reinstalas la app, las recupera. Para eliminarlas también, cierra cualquier previsualización de Vista Rápida de un archivo Markdown. Luego, para cada carpeta de abajo, elige <em>Ir → Ir a la carpeta…</em> en el Finder o presiona <kbd>⇧⌘G</kbd>, pega la ruta y presiona <kbd>↵</kbd>. Presiona <kbd>⌘↑</kbd> para subir un nivel y luego <kbd>⌘⌫</kbd> para mover la carpeta al Basurero.",
+    "de": "Deine Einstellungen und die freigegebenen Ordner bleiben auf deinem Mac, sodass eine Neuinstallation sie wieder übernimmt. Um auch sie zu entfernen, schließe eine geöffnete Übersicht einer Markdown-Datei. Wähle dann für jeden Ordner unten im Finder <em>Gehe zu → Gehe zu Ordner …</em> oder drücke <kbd>⇧⌘G</kbd>, füge den Pfad ein und drücke <kbd>↵</kbd>. Drücke <kbd>⌘↑</kbd>, um eine Ebene höher zu gehen, dann <kbd>⌘⌫</kbd>, um den Ordner in den Papierkorb zu legen.",
+    "fr": "Vos réglages et les dossiers que vous avez partagés restent sur votre Mac, si bien qu’une réinstallation les retrouve. Pour les supprimer aussi, fermez tout aperçu Coup d’œil d’un fichier Markdown. Ensuite, pour chaque dossier ci-dessous, choisissez <em>Aller → Aller au dossier…</em> dans le Finder ou appuyez sur <kbd>⇧⌘G</kbd>, collez le chemin et appuyez sur <kbd>↵</kbd>. Appuyez sur <kbd>⌘↑</kbd> pour remonter d’un niveau, puis sur <kbd>⌘⌫</kbd> pour placer le dossier dans la Corbeille.",
+    "it": "Le tue impostazioni e le cartelle che hai condiviso restano sul Mac, così una nuova installazione le ritrova. Per rimuovere anche quelle, chiudi qualsiasi anteprima di Visualizzazione rapida di un file Markdown. Poi, per ogni cartella qui sotto, scegli <em>Vai → Vai alla cartella…</em> nel Finder o premi <kbd>⇧⌘G</kbd>, incolla il percorso e premi <kbd>↵</kbd>. Premi <kbd>⌘↑</kbd> per salire di un livello, poi <kbd>⌘⌫</kbd> per spostare la cartella nel Cestino.",
+    "ru": "Ваши настройки и папки, к которым вы дали доступ, остаются на Mac, поэтому после переустановки приложение будет использовать их снова. Чтобы удалить и их, закройте быстрый просмотр файла Markdown, если он открыт. Затем для каждой папки ниже выберите в Finder <em>Переход → Переход к папке…</em> или нажмите <kbd>⇧⌘G</kbd>, вставьте путь и нажмите <kbd>↵</kbd>. Нажмите <kbd>⌘↑</kbd>, чтобы подняться на уровень выше, затем <kbd>⌘⌫</kbd>, чтобы переместить папку в Корзину."
   },
   "iOS and macOS developer": {
     "de": "iOS- und macOS-Entwickler",
@@ -1161,11 +1245,11 @@
     "it": "macOS 15.6 Sequoia o versione successiva",
     "ru": "macOS 15.6 Sequoia или новее"
   },
-  "macOS lets MinimalMD read only the files you open. For images stored next to your document, a bar appears at the bottom of the window — choose the folder there to grant access. You can review and revoke access at any time in Settings → Privacy. Images on the web are never loaded: MinimalMD makes no network connections.": {
-    "es": "macOS solo permite que MinimalMD lea los archivos que abres. Para las imágenes guardadas junto a tu documento, aparece una barra en la parte inferior de la ventana: elige ahí la carpeta para permitir el acceso. Puedes revisar y revocar el acceso en cualquier momento en Configuración (Ajustes en España) → Privacidad. Las imágenes de la web nunca se cargan: MinimalMD no establece conexiones de red.",
-    "de": "macOS erlaubt MinimalMD, nur die Dateien zu lesen, die du öffnest. Für Bilder neben deinem Dokument erscheint unten im Fenster eine Leiste – wähle dort den Ordner, um den Zugriff zu erlauben. Du kannst den Zugriff jederzeit in Einstellungen → Datenschutz prüfen und entziehen. Bilder aus dem Internet werden nie geladen: MinimalMD baut keine Netzwerkverbindungen auf.",
-    "fr": "macOS ne laisse MinimalMD lire que les fichiers que vous ouvrez. Pour les images enregistrées à côté de votre document, une barre apparaît en bas de la fenêtre : choisissez-y le dossier pour autoriser l’accès. Vous pouvez vérifier et retirer l’accès à tout moment dans Réglages → Confidentialité. Les images du web ne sont jamais chargées : MinimalMD n’établit aucune connexion réseau.",
-    "it": "macOS consente a MinimalMD di leggere solo i file che apri. Per le immagini salvate accanto al documento, compare una barra in fondo alla finestra: scegli lì la cartella per consentire l’accesso. Puoi controllare e revocare l’accesso in qualsiasi momento in Impostazioni → Privacy. Le immagini sul web non vengono mai caricate: MinimalMD non effettua connessioni di rete.",
-    "ru": "macOS разрешает MinimalMD читать только открытые вами файлы. Для изображений рядом с документом внизу окна появляется панель — выберите там папку, чтобы предоставить доступ. Просмотреть и отозвать доступ можно в любой момент в Настройках → Конфиденциальность. Изображения из интернета никогда не загружаются: MinimalMD не устанавливает сетевых подключений."
+  "macOS lets MinimalMD read only the files you open. For images stored next to your document, a bar appears at the bottom of the window — choose the folder there to grant access.": {
+    "es": "macOS solo permite que MinimalMD lea los archivos que abres. Para las imágenes guardadas junto a tu documento, aparece una barra en la parte inferior de la ventana: elige ahí la carpeta para permitir el acceso.",
+    "de": "macOS erlaubt MinimalMD, nur die Dateien zu lesen, die du öffnest. Für Bilder neben deinem Dokument erscheint unten im Fenster eine Leiste – wähle dort den Ordner, um den Zugriff zu erlauben.",
+    "fr": "macOS ne laisse MinimalMD lire que les fichiers que vous ouvrez. Pour les images enregistrées à côté de votre document, une barre apparaît en bas de la fenêtre : choisissez-y le dossier pour autoriser l’accès.",
+    "it": "macOS consente a MinimalMD di leggere solo i file che apri. Per le immagini salvate accanto al documento, compare una barra in fondo alla finestra: scegli lì la cartella per consentire l’accesso.",
+    "ru": "macOS разрешает MinimalMD читать только открытые вами файлы. Для изображений рядом с документом внизу окна появляется панель — выберите там папку, чтобы предоставить доступ."
   }
 }
