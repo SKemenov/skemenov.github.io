@@ -8,13 +8,15 @@ A Markdown viewer and Quick Look extension for the Mac, made for reading the not
 
 - Free on the Mac App Store: https://apps.apple.com/app/apple-store/id6808280979?pt=102473809&ct=site&mt=8
 - Requires macOS 15.6 Sequoia or later
-- Renders GitHub-flavored Markdown natively with the system fonts: tables with alignment, task lists, fenced code, YAML front matter shown as a table, local images and a safe subset of HTML
+- Renders GitHub-flavored Markdown natively with the system fonts: tables with alignment, task lists, fenced code, YAML front matter shown as a table, local images and a safe subset of HTML, including expandable sections
+- Draws Mermaid diagrams (flowcharts, sequence, class and state diagrams, pie charts and more) on the Mac, in the app and in Quick Look, and GitHub alerts (Note, Tip, Important, Warning, Caution) with their own color and icon
+- Opens documents as tabs in one window (⌘T); copy buttons on code blocks and diagrams; System, Light or Dark appearance; HTML comments hidden, or shown on request (⌥⌘/)
 - Follows a file live while an AI agent writes it, and never conflicts with the agent's edits
 - Hands a document to your Markdown editor (toolbar button or File → Open in…, ⌘E; the editor is chosen in Settings → General) and copies its full source as Markdown (⇧⌘C)
 - Quick Look: press Space in Finder to read a rendered file without opening the app
-- Table of contents sidebar, heading-by-heading navigation, links between Markdown files
+- Table of contents sidebar, heading-by-heading navigation, links between Markdown files, opening at the heading the link names
 - Privacy: no network connections (except for the App Store), no data collected, remote images never loaded
-- Not supported: editing, printing, in-document search, syntax highlighting, footnotes, math, Mermaid diagrams, GitHub alerts
+- Not supported: editing, printing, in-document search, syntax highlighting, footnotes, math, Mermaid mindmaps and architecture diagrams
 - Languages: English, French, German, Italian, Russian, Spanish
 
 - [MinimalMD](https://skemenov.com/md/): overview, features and screenshots

@@ -69,13 +69,6 @@
     "it": "<span class=\"glyph\" aria-hidden=\"true\">@</span><span><strong>Email</strong><br><a class=\"support-email\">attiva JavaScript per vedere l’indirizzo</a></span>",
     "ru": "<span class=\"glyph\" aria-hidden=\"true\">@</span><span><strong>Эл. почта</strong><br><a class=\"support-email\">включите JavaScript, чтобы увидеть адрес</a></span>"
   },
-  "<strong>At home in light and dark.</strong> Documents follow your Mac’s appearance, with the system fonts and a text size you can adjust.": {
-    "es": "<strong>Perfecto en modo claro y oscuro.</strong> Los documentos siguen la apariencia de tu Mac, con las fuentes del sistema y un tamaño de texto que puedes ajustar.",
-    "de": "<strong>Zu Hause in Hell und Dunkel.</strong> Dokumente folgen dem Erscheinungsbild deines Mac, mit den Systemschriften und einer Textgröße, die du anpassen kannst.",
-    "fr": "<strong>À l’aise en clair comme en sombre.</strong> Les documents suivent l’apparence de votre Mac, avec les polices du système et une taille de texte réglable.",
-    "it": "<strong>A suo agio in chiaro e in scuro.</strong> I documenti seguono l’aspetto del tuo Mac, con i font di sistema e dimensioni del testo regolabili.",
-    "ru": "<strong>Хорош в светлой и тёмной теме.</strong> Документы следуют оформлению вашего Mac, с системными шрифтами и настраиваемым масштабом текста."
-  },
   "<strong>Diagrams and alerts, drawn in place.</strong> Mermaid flowcharts, sequence diagrams and more appear right in the document, and each GitHub alert has its own color and icon.": {
     "es": "<strong>Diagramas y avisos, dibujados en su lugar.</strong> Los diagramas de flujo, de secuencia y más de Mermaid aparecen en el propio documento, y cada aviso de GitHub tiene su propio color e ícono.",
     "de": "<strong>Diagramme und Hinweisblöcke direkt im Text.</strong> Mermaid-Flussdiagramme, Sequenzdiagramme und mehr erscheinen direkt im Dokument, und jeder GitHub-Hinweisblock hat seine eigene Farbe und sein eigenes Symbol.",
@@ -132,13 +125,6 @@
     "it": "Un file Markdown reso nel pannello Visualizzazione rapida del Finder.",
     "ru": "Файл Markdown, отрисованный в окне Быстрого просмотра Finder."
   },
-  "A Markdown viewer and Quick Look extension for the Mac, for your notes and the plans and reports your AI agents write.": {
-    "es": "Un visor de Markdown y extensión de Vista Rápida para Mac, para tus notas y para los planes y reportes que escriben tus agentes de IA.",
-    "de": "Ein Markdown-Viewer mit Übersicht-Erweiterung für den Mac, für deine Notizen und für die Pläne und Berichte deiner KI-Agenten.",
-    "fr": "Un lecteur Markdown et une extension Coup d’œil pour Mac, pour vos notes et pour les plans et rapports qu’écrivent vos agents d’IA.",
-    "it": "Un lettore Markdown ed estensione di Visualizzazione rapida per Mac, per le tue note e per i piani e i report che scrivono i tuoi agenti IA.",
-    "ru": "Приложение для чтения Markdown и расширение Быстрого просмотра для Mac — для ваших заметок и для планов и отчётов, которые пишут ваши ИИ-агенты."
-  },
   "A Mermaid flowchart drawn in the document, above three GitHub alerts: Note, Tip and Important.": {
     "es": "Un diagrama de flujo de Mermaid dibujado en el documento, sobre tres avisos de GitHub: Note, Tip e Important.",
     "de": "Ein Mermaid-Flussdiagramm im Dokument, darunter drei GitHub-Hinweisblöcke: Note, Tip und Important.",
@@ -153,26 +139,12 @@
     "it": "Uno sguardo da vicino.",
     "ru": "Рассмотрим подробнее."
   },
-  "A free Markdown viewer for the Mac. Read what you and your AI agents write, rendered natively, live and in Quick Look. Nothing to edit, nothing collected.": {
-    "es": "Visor de Markdown gratuito para Mac. Lee lo que escriben tú y tus agentes de IA, con renderizado nativo, en vivo y en Vista Rápida. Sin editar ni recopilar.",
-    "de": "Kostenloser Markdown-Viewer für den Mac. Lies, was du und deine KI-Agenten schreiben – nativ dargestellt, live und in der Übersicht. Nichts erfasst.",
-    "fr": "Lecteur Markdown gratuit pour Mac. Lisez ce que vous et vos agents d’IA écrivez, en natif, en direct et dans Coup d’œil. Rien à modifier, rien de collecté.",
-    "it": "Lettore Markdown gratis per Mac: leggi ciò che scrivete tu e i tuoi agenti IA, in modo nativo, in tempo reale e in Visualizzazione rapida. Nessun dato raccolto.",
-    "ru": "Бесплатное приложение для чтения Markdown на Mac. Читайте то, что пишете вы и ваши ИИ-агенты, — нативно, на лету и в Быстром просмотре. Без сбора данных."
-  },
   "A link to a heading scrolls to it.": {
     "es": "Un enlace a un encabezado te lleva hasta él.",
     "de": "Ein Link zu einer Überschrift scrollt dorthin.",
     "fr": "Un lien vers un titre y mène.",
     "it": "Un link a un titolo lo raggiunge.",
     "ru": "Ссылка на заголовок ведёт к нему."
-  },
-  "A link to another Markdown file opens it.": {
-    "es": "Un enlace a otro archivo Markdown lo abre.",
-    "de": "Ein Link zu einer anderen Markdown-Datei öffnet sie.",
-    "fr": "Un lien vers un autre fichier Markdown l’ouvre.",
-    "it": "Un link a un altro file Markdown lo apre.",
-    "ru": "Ссылка на другой файл Markdown открывает его."
   },
   "A rendered table, a task list and a Swift code block.": {
     "es": "Una tabla renderizada, una lista de tareas y un bloque de código Swift.",
@@ -265,13 +237,6 @@
     "it": "Fai clic su uno per raggiungerlo.",
     "ru": "Нажмите на заголовок, чтобы перейти к нему."
   },
-  "Code blocks in the system monospaced font": {
-    "es": "Bloques de código en la fuente monoespaciada del sistema",
-    "de": "Codeblöcke in der Festbreitenschrift des Systems",
-    "fr": "Blocs de code dans la police à chasse fixe du système",
-    "it": "Blocchi di codice nel font a spaziatura fissa del sistema",
-    "ru": "Блоки кода системным моноширинным шрифтом"
-  },
   "Comfort": {
     "es": "Comodidad",
     "de": "Komfort",
@@ -356,13 +321,6 @@
     "it": "Tutto ciò che c’è nel documento.",
     "ru": "Всё, что есть в документе."
   },
-  "Extras": {
-    "es": "Extras",
-    "de": "Extras",
-    "fr": "Extras",
-    "it": "Extra",
-    "ru": "Дополнительно"
-  },
   "Features": {
     "es": "Funciones",
     "de": "Funktionen",
@@ -411,20 +369,6 @@
     "fr": "Markdown façon GitHub, rendu en natif.",
     "it": "Markdown in stile GitHub, reso in modo nativo.",
     "ru": "Markdown в стиле GitHub, отрисованный нативно."
-  },
-  "HTML comments stay hidden": {
-    "es": "Los comentarios HTML permanecen ocultos",
-    "de": "HTML-Kommentare bleiben verborgen",
-    "fr": "Les commentaires HTML restent masqués",
-    "it": "I commenti HTML restano nascosti",
-    "ru": "HTML-комментарии остаются скрытыми"
-  },
-  "HTML: centered text, sized images, simple tables": {
-    "es": "HTML: texto centrado, imágenes con tamaño, tablas sencillas",
-    "de": "HTML: zentrierter Text, Bilder mit Größenangabe, einfache Tabellen",
-    "fr": "HTML : texte centré, images dimensionnées, tableaux simples",
-    "it": "HTML: testo centrato, immagini dimensionate, tabelle semplici",
-    "ru": "HTML: текст по центру, изображения с размерами, простые таблицы"
   },
   "Heading by heading": {
     "es": "Encabezado por encabezado",
@@ -566,13 +510,6 @@
     "it": "Ultimo aggiornamento: 23 dicembre 2026 · Traduzione della versione originale in inglese, che prevale in caso di differenze.",
     "ru": "Последнее обновление: 23 декабря 2026 г. · Перевод оригинальной английской версии, которая имеет приоритет при расхождениях."
   },
-  "Light or dark: MinimalMD follows your Mac's appearance.": {
-    "es": "Claro u oscuro: MinimalMD sigue la apariencia de tu Mac.",
-    "de": "Hell oder dunkel: MinimalMD folgt dem Erscheinungsbild deines Mac.",
-    "fr": "Clair ou sombre : MinimalMD suit l’apparence de votre Mac.",
-    "it": "Chiaro o scuro: MinimalMD segue l’aspetto del tuo Mac.",
-    "ru": "Светлая или тёмная тема: MinimalMD следует оформлению вашего Mac."
-  },
   "Line breaks": {
     "es": "Saltos de línea",
     "de": "Zeilenumbrüche",
@@ -607,13 +544,6 @@
     "fr": "Conçu pour la lecture.",
     "it": "Pensato per la lettura.",
     "ru": "Создано для чтения."
-  },
-  "Make the text larger or smaller from the toolbar — every window and Quick Look follow.": {
-    "es": "Agranda o reduce el texto desde la barra de herramientas: todas las ventanas y Vista Rápida se ajustan.",
-    "de": "Vergrößere oder verkleinere den Text in der Symbolleiste – alle Fenster und die Übersicht folgen.",
-    "fr": "Agrandissez ou réduisez le texte depuis la barre d’outils : toutes les fenêtres et Coup d’œil suivent.",
-    "it": "Ingrandisci o riduci il testo dalla barra degli strumenti: tutte le finestre e Visualizzazione rapida si adeguano.",
-    "ru": "Увеличивайте или уменьшайте текст на панели инструментов — все окна и Быстрый просмотр подстроятся."
   },
   "Markdown": {
     "es": "Markdown",
@@ -733,13 +663,6 @@
     "fr": "Une app macOS native, avec les raccourcis que vous attendez.",
     "it": "Un’app nativa per macOS, con le abbreviazioni da tastiera che ti aspetti.",
     "ru": "Нативное приложение macOS и привычные сочетания клавиш."
-  },
-  "Need the whole text? Copy Document as Markdown, in the toolbar or the Edit menu, copies the full source.": {
-    "de": "Du brauchst den ganzen Text? „Dokument als Markdown kopieren“ in der Symbolleiste oder im Menü „Bearbeiten“ kopiert den gesamten Quelltext.",
-    "es": "¿Necesitas todo el texto? Copiar documento como Markdown, en la barra de herramientas o en el menú Edición, copia todo el código fuente.",
-    "fr": "Besoin de tout le texte ? Copier le document au format Markdown, dans la barre d’outils ou le menu Édition, copie l’intégralité de la source.",
-    "it": "Ti serve tutto il testo? Copia documento come Markdown, nella barra degli strumenti o nel menu Modifica, copia l’intera sorgente.",
-    "ru": "Нужен весь текст? «Скопировать документ как Markdown» на панели инструментов или в меню «Правка» копирует весь исходный текст."
   },
   "Never conflicts with an agent editing the same file.": {
     "es": "Nunca choca con un agente que edita el mismo archivo.",
@@ -1035,13 +958,6 @@
     "it": "Testo",
     "ru": "Текст"
   },
-  "That's deliberate: anything MinimalMD can't render faithfully is shown as its source rather than hidden. If you think it should be rendered, please send us the document. See <a href=\"../markdown/\">what MinimalMD renders</a>.": {
-    "es": "Es intencional: lo que MinimalMD no puede renderizar fielmente se muestra como código fuente en lugar de ocultarse. Si crees que debería renderizarse, envíanos el documento. Consulta <a href=\"../markdown/\">qué renderiza MinimalMD</a>.",
-    "de": "Das ist Absicht: Was MinimalMD nicht originalgetreu darstellen kann, erscheint als Quelltext, statt verborgen zu werden. Wenn du meinst, dass es dargestellt werden sollte, schick uns bitte das Dokument. Siehe <a href=\"../markdown/\">was MinimalMD darstellt</a>.",
-    "fr": "C’est voulu : ce que MinimalMD ne peut pas rendre fidèlement s’affiche en code source au lieu d’être masqué. Si vous pensez qu’il devrait être rendu, envoyez-nous le document. Voir <a href=\"../markdown/\">ce que MinimalMD affiche en rendu</a>.",
-    "it": "È voluto: ciò che MinimalMD non può rendere fedelmente appare come sorgente invece di essere nascosto. Se pensi che debba essere reso, inviaci il documento. Vedi <a href=\"../markdown/\">cosa visualizza MinimalMD</a>.",
-    "ru": "Так и задумано: всё, что MinimalMD не может отрисовать точно, показано исходным текстом, а не скрыто. Если считаете, что это нужно отрисовывать, пришлите нам документ. См. <a href=\"../markdown/\">что отрисовывает MinimalMD</a>."
-  },
   "That's up to you: without access, you see a placeholder with the image's description instead. To hide the placeholders too, turn off <em>Local Images</em> in the toolbar or press <kbd>⌥⌘L</kbd>. You can review and revoke access at any time in <em>Settings → Privacy</em>.": {
     "es": "Tú decides: sin acceso, verás en su lugar un marcador con la descripción de la imagen. Para ocultar también los marcadores, desactiva <em>Imágenes locales</em> en la barra de herramientas o presiona <kbd>⌥⌘L</kbd>. Puedes revisar y revocar el acceso en cualquier momento en <em>Configuración (Ajustes en España) → Privacidad</em>.",
     "de": "Das entscheidest du: Ohne Zugriff siehst du stattdessen einen Platzhalter mit der Bildbeschreibung. Um auch die Platzhalter auszublenden, schalte <em>Lokale Bilder</em> in der Symbolleiste aus oder drücke <kbd>⌥⌘L</kbd>. Du kannst den Zugriff jederzeit in <em>Einstellungen → Datenschutz</em> prüfen und entziehen.",
@@ -1112,13 +1028,6 @@
     "it": "Vuoi le nuove build in anteprima? <a href=\"beta/\">Partecipa alla beta</a> (in inglese).",
     "ru": "Хотите получать новые сборки раньше? <a href=\"beta/\">Присоединяйтесь к тестированию</a> (на английском)."
   },
-  "Want to change it? Open in your editor, from the toolbar or File → Open in…, hands the document to the editor you choose in Settings → General.": {
-    "de": "Du willst ihn ändern? „In … öffnen“ in der Symbolleiste oder unter Ablage → In … öffnen übergibt das Dokument an den Editor, den du in Einstellungen → Allgemein auswählst.",
-    "es": "¿Quieres cambiarlo? Abrir en…, desde la barra de herramientas o Archivo → Abrir en…, pasa el documento al editor que elijas en Configuración → General.",
-    "fr": "Envie de le modifier ? Ouvrir dans…, depuis la barre d’outils ou Fichier → Ouvrir dans…, transmet le document à l’éditeur que vous choisissez dans Réglages → Général.",
-    "it": "Vuoi modificarlo? Apri in…, dalla barra degli strumenti o da File → Apri in…, passa il documento all’editor che scegli in Impostazioni → Generali.",
-    "ru": "Хотите его изменить? «Открыть в…» на панели инструментов или в меню Файл → Открыть в… передаёт документ редактору, который вы выберете в Настройках → Основные."
-  },
   "Web images are never loaded: you see a placeholder with the image's description, not a gap.": {
     "es": "Las imágenes web nunca se cargan: ves un marcador con la descripción de la imagen, no un hueco.",
     "de": "Bilder aus dem Internet werden nie geladen: Du siehst einen Platzhalter mit der Bildbeschreibung statt einer Lücke.",
@@ -1174,13 +1083,6 @@
     "fr": "Où obtenir MinimalMD ?",
     "it": "Dove trovo MinimalMD?",
     "ru": "Где взять MinimalMD?"
-  },
-  "Which Markdown MinimalMD renders: text, headings, lists and task lists, tables and code, YAML front matter, local images and a safe subset of HTML.": {
-    "es": "Qué Markdown renderiza MinimalMD: texto, encabezados, listas y listas de tareas, tablas y código, front matter YAML, imágenes locales y HTML seguro.",
-    "de": "Welches Markdown MinimalMD darstellt: Text, Überschriften, Listen und Aufgabenlisten, Tabellen, Code, YAML-Front-Matter, lokale Bilder und sicheres HTML.",
-    "fr": "Le Markdown rendu par MinimalMD : texte, titres, listes et listes de tâches, tableaux et code, front matter YAML, images locales et HTML sûr.",
-    "it": "Il Markdown visualizzato da MinimalMD: testo, titoli, elenchi ed elenchi di attività, tabelle e codice, front matter YAML, immagini locali e HTML sicuro.",
-    "ru": "Какой Markdown отрисовывает MinimalMD: текст, заголовки, списки и списки задач, таблицы и код, YAML front matter, локальные изображения и безопасный HTML."
   },
   "Which languages does MinimalMD support?": {
     "es": "¿Qué idiomas admite MinimalMD?",
@@ -1251,5 +1153,404 @@
     "fr": "macOS ne laisse MinimalMD lire que les fichiers que vous ouvrez. Pour les images enregistrées à côté de votre document, une barre apparaît en bas de la fenêtre : choisissez-y le dossier pour autoriser l’accès.",
     "it": "macOS consente a MinimalMD di leggere solo i file che apri. Per le immagini salvate accanto al documento, compare una barra in fondo alla finestra: scegli lì la cartella per consentire l’accesso.",
     "ru": "macOS разрешает MinimalMD читать только открытые вами файлы. Для изображений рядом с документом внизу окна появляется панель — выберите там папку, чтобы предоставить доступ."
+  },
+  "<strong>At home in light and dark.</strong> Documents follow your Mac’s appearance or the one you choose, with the system fonts and a text size you can adjust.": {
+    "de": "<strong>Zu Hause in Hell und Dunkel.</strong> Dokumente folgen dem Erscheinungsbild deines Mac oder dem, das du wählst, mit den Systemschriften und einer Textgröße, die du anpassen kannst.",
+    "es": "<strong>Perfecto en modo claro y oscuro.</strong> Los documentos siguen la apariencia de tu Mac o la que elijas, con las fuentes del sistema y un tamaño de texto que puedes ajustar.",
+    "fr": "<strong>À l’aise en clair comme en sombre.</strong> Les documents suivent l’apparence de votre Mac ou celle que vous choisissez, avec les polices du système et une taille de texte réglable.",
+    "it": "<strong>A suo agio in chiaro e in scuro.</strong> I documenti seguono l’aspetto del tuo Mac o quello che scegli, con i font di sistema e dimensioni del testo regolabili.",
+    "ru": "<strong>Хорош в светлой и тёмной теме.</strong> Документы следуют оформлению вашего Mac или выбранной вами теме, с системными шрифтами и настраиваемым масштабом текста."
+  },
+  "In the document": {
+    "de": "Im Dokument",
+    "es": "En el documento",
+    "fr": "Dans le document",
+    "it": "Nel documento",
+    "ru": "В документе"
+  },
+  "Markdown, and then some.": {
+    "de": "Markdown und noch viel mehr.",
+    "es": "Markdown y mucho más.",
+    "fr": "Du Markdown, et bien plus.",
+    "it": "Markdown e molto di più.",
+    "ru": "Markdown и даже больше."
+  },
+  "Drawn, not shown as source.": {
+    "de": "Dargestellt, nicht als Quelltext gezeigt.",
+    "es": "Con formato, no como código fuente.",
+    "fr": "Mis en forme, sans code source visible.",
+    "it": "Con la formattazione, non come codice sorgente.",
+    "ru": "В готовом виде, а не как исходный текст."
+  },
+  "Mermaid diagrams": {
+    "de": "Mermaid-Diagramme",
+    "es": "Diagramas de Mermaid",
+    "fr": "Diagrammes Mermaid",
+    "it": "Diagrammi Mermaid",
+    "ru": "Диаграммы Mermaid"
+  },
+  "New": {
+    "de": "Neu",
+    "es": "Nuevo",
+    "fr": "Nouveau",
+    "it": "Novità",
+    "ru": "Новое"
+  },
+  "Flowcharts, sequence diagrams and more, drawn right in the document and in Quick Look.": {
+    "de": "Flussdiagramme, Sequenzdiagramme und mehr, direkt im Dokument und in der Übersicht gezeichnet.",
+    "es": "Diagramas de flujo, de secuencia y más, dibujados en el propio documento y en Vista Rápida.",
+    "fr": "Organigrammes, diagrammes de séquence et plus encore, dessinés directement dans le document et dans Coup d’œil.",
+    "it": "Diagrammi di flusso, di sequenza e altro ancora, disegnati direttamente nel documento e in Visualizzazione rapida.",
+    "ru": "Блок-схемы, диаграммы последовательностей и многое другое — прямо в документе и в Быстром просмотре."
+  },
+  "They are drawn on your Mac, with nothing sent anywhere.": {
+    "de": "Sie werden auf deinem Mac gezeichnet, nichts wird irgendwohin gesendet.",
+    "es": "Se dibujan en tu Mac, sin enviar nada a ninguna parte.",
+    "fr": "Ils sont dessinés sur votre Mac, sans rien envoyer nulle part.",
+    "it": "Vengono disegnati sul tuo Mac, senza inviare nulla da nessuna parte.",
+    "ru": "Они рисуются на вашем Mac и никуда не отправляются."
+  },
+  "GitHub alerts": {
+    "de": "GitHub-Hinweisblöcke",
+    "es": "Avisos de GitHub",
+    "fr": "Encadrés GitHub",
+    "it": "Riquadri di GitHub",
+    "ru": "Оповещения GitHub"
+  },
+  "Note, Tip, Important, Warning and Caution each get their own color and icon.": {
+    "de": "Note, Tip, Important, Warning und Caution haben jeweils eine eigene Farbe und ein eigenes Symbol.",
+    "es": "Note, Tip, Important, Warning y Caution tienen cada uno su propio color e ícono.",
+    "fr": "Note, Tip, Important, Warning et Caution ont chacun leur couleur et leur icône.",
+    "it": "Note, Tip, Important, Warning e Caution hanno ognuno il proprio colore e la propria icona.",
+    "ru": "Note, Tip, Important, Warning и Caution — каждое со своим цветом и значком."
+  },
+  "Improved": {
+    "de": "Verbessert",
+    "es": "Mejorado",
+    "fr": "Amélioré",
+    "it": "Migliorato",
+    "ru": "Улучшено"
+  },
+  "Tables keep their alignment, and code stays monospaced.": {
+    "de": "Tabellen behalten ihre Ausrichtung, und Code bleibt in Festbreitenschrift.",
+    "es": "Las tablas conservan su alineación y el código sigue en fuente monoespaciada.",
+    "fr": "Les tableaux gardent leur alignement, et le code reste en chasse fixe.",
+    "it": "Le tabelle mantengono l’allineamento e il codice resta a spaziatura fissa.",
+    "ru": "Таблицы сохраняют выравнивание, а код — моноширинный шрифт."
+  },
+  "Copy a code block or a diagram's source in one click.": {
+    "de": "Kopiere einen Codeblock oder den Quelltext eines Diagramms mit einem Klick.",
+    "es": "Copia un bloque de código o el código fuente de un diagrama con un clic.",
+    "fr": "Copiez un bloc de code ou la source d’un diagramme en un clic.",
+    "it": "Copia un blocco di codice o il sorgente di un diagramma in un clic.",
+    "ru": "Копируйте блок кода или исходный текст диаграммы в один клик."
+  },
+  "HTML and comments": {
+    "de": "HTML und Kommentare",
+    "es": "HTML y comentarios",
+    "fr": "HTML et commentaires",
+    "it": "HTML e commenti",
+    "ru": "HTML и комментарии"
+  },
+  "Centered text, sized images, simple tables and expandable sections.": {
+    "de": "Zentrierter Text, Bilder mit Größenangabe, einfache Tabellen und aufklappbare Abschnitte.",
+    "es": "Texto centrado, imágenes con tamaño, tablas sencillas y secciones desplegables.",
+    "fr": "Texte centré, images dimensionnées, tableaux simples et sections dépliables.",
+    "it": "Testo centrato, immagini dimensionate, tabelle semplici e sezioni espandibili.",
+    "ru": "Текст по центру, изображения с размерами, простые таблицы и раскрывающиеся разделы."
+  },
+  "Curious about the notes authors hide in comments? Show them.": {
+    "de": "Neugierig, welche Notizen Autoren in Kommentaren verstecken? Blende sie ein.",
+    "es": "¿Te intrigan las notas que los autores ocultan en los comentarios? Muéstralas.",
+    "fr": "Curieux des notes que les auteurs cachent dans les commentaires ? Affichez-les.",
+    "it": "Vuoi leggere le note che gli autori nascondono nei commenti? Mostrale.",
+    "ru": "Интересно, что авторы прячут в комментариях? Включите их показ."
+  },
+  "A link to another Markdown file opens it, at the heading if the link names one.": {
+    "de": "Ein Link zu einer anderen Markdown-Datei öffnet sie, direkt an der Überschrift, wenn der Link eine nennt.",
+    "es": "Un enlace a otro archivo Markdown lo abre, y en el encabezado si el enlace lo indica.",
+    "fr": "Un lien vers un autre fichier Markdown l’ouvre, au bon titre si le lien en indique un.",
+    "it": "Un link a un altro file Markdown lo apre, al titolo giusto se il link ne indica uno.",
+    "ru": "Ссылка на другой файл Markdown открывает его, а если в ней указан заголовок — сразу на нём."
+  },
+  "Tabs": {
+    "de": "Tabs",
+    "es": "Pestañas",
+    "fr": "Onglets",
+    "it": "Pannelli",
+    "ru": "Вкладки"
+  },
+  "Open documents as tabs in one window.": {
+    "de": "Öffne Dokumente als Tabs in einem Fenster.",
+    "es": "Abre documentos como pestañas en una sola ventana.",
+    "fr": "Ouvrez des documents sous forme d’onglets dans une même fenêtre.",
+    "it": "Apri i documenti come pannelli in un’unica finestra.",
+    "ru": "Открывайте документы во вкладках одного окна."
+  },
+  "Lost one? Show All Tabs lays them all out at once.": {
+    "de": "Einen verloren? „Alle Tabs einblenden“ zeigt sie alle auf einmal.",
+    "es": "¿Perdiste una? Mostrar todas las pestañas las muestra todas a la vez.",
+    "fr": "Vous en avez perdu un ? Afficher tous les onglets les montre tous à la fois.",
+    "it": "Ne hai perso uno? Mostra tutti i pannelli li visualizza tutti insieme.",
+    "ru": "Потеряли нужную? Нажмите «Показать все вкладки», и увидите их все сразу."
+  },
+  "Make the text larger or smaller: every window and Quick Look follow.": {
+    "de": "Vergrößere oder verkleinere den Text: Alle Fenster und die Übersicht folgen.",
+    "es": "Agranda o reduce el texto: todas las ventanas y Vista Rápida se ajustan.",
+    "fr": "Agrandissez ou réduisez le texte : toutes les fenêtres et Coup d’œil suivent.",
+    "it": "Ingrandisci o riduci il testo: tutte le finestre e Visualizzazione rapida si adeguano.",
+    "ru": "Увеличивайте или уменьшайте текст: все окна и Быстрый просмотр подстроятся."
+  },
+  "Choose System, Light or Dark in Settings → Appearance.": {
+    "de": "Wähle „System“, „Hell“ oder „Dunkel“ in Einstellungen → Erscheinungsbild.",
+    "es": "Elige Sistema, Claro u Oscuro en Configuración → Apariencia.",
+    "fr": "Choisissez Système, Clair ou Sombre dans Réglages → Apparence.",
+    "it": "Scegli Sistema, Chiaro o Scuro in Impostazioni → Aspetto.",
+    "ru": "Выберите «Как в системе», «Светлая тема» или «Тёмная тема» в Настройках → Оформление."
+  },
+  "Copy and edit": {
+    "de": "Kopieren und bearbeiten",
+    "es": "Copiar y editar",
+    "fr": "Copier et modifier",
+    "it": "Copia e modifica",
+    "ru": "Копирование и правка"
+  },
+  "Copy Document as Markdown copies the full source.": {
+    "de": "„Dokument als Markdown kopieren“ kopiert den gesamten Quelltext.",
+    "es": "Copiar documento como Markdown copia todo el código fuente.",
+    "fr": "Copier le document au format Markdown copie l’intégralité de la source.",
+    "it": "Copia documento come Markdown copia l’intera sorgente.",
+    "ru": "«Скопировать документ как Markdown» копирует весь исходный текст."
+  },
+  "Open in your editor hands the document to the editor you choose in Settings → General.": {
+    "de": "„In … öffnen“ übergibt das Dokument an den Editor, den du in Einstellungen → Allgemein auswählst.",
+    "es": "Abrir en… pasa el documento al editor que elijas en Configuración → General.",
+    "fr": "Ouvrir dans… transmet le document à l’éditeur que vous choisissez dans Réglages → Général.",
+    "it": "Apri in… passa il documento all’editor che scegli in Impostazioni → Generali.",
+    "ru": "«Открыть в…» передаёт документ редактору, который вы выберете в Настройках → Основные."
+  },
+  "A free Markdown viewer for the Mac, with Mermaid diagrams and GitHub alerts. Read what you and your AI agents write, live and in Quick Look. Nothing collected.": {
+    "de": "Kostenloser Markdown-Viewer für den Mac, mit Mermaid-Diagrammen. Lies, was du und deine KI-Agenten schreiben, live und in der Übersicht. Nichts wird erfasst.",
+    "es": "Visor de Markdown gratuito para Mac, con diagramas de Mermaid. Lee lo que escriben tú y tus agentes de IA, en vivo y en Vista Rápida. Sin recopilar datos.",
+    "fr": "Lecteur Markdown gratuit pour Mac, avec diagrammes Mermaid. Lisez ce que vous et vos agents d’IA écrivez, en direct et dans Coup d’œil. Rien de collecté.",
+    "it": "Lettore Markdown gratis per Mac, con diagrammi Mermaid. Leggi ciò che scrivete tu e i tuoi agenti IA, in tempo reale e in Visualizzazione rapida. Zero dati.",
+    "ru": "Бесплатное приложение для чтения Markdown на Mac с диаграммами Mermaid. Читайте, что пишете вы и ИИ-агенты, на лету и в Быстром просмотре. Без сбора данных."
+  },
+  "Code blocks in the system monospaced font, each with a copy button": {
+    "de": "Codeblöcke in der Festbreitenschrift des Systems, jeweils mit Kopiertaste",
+    "es": "Bloques de código en la fuente monoespaciada del sistema, cada uno con un botón de copiar",
+    "fr": "Blocs de code dans la police à chasse fixe du système, chacun avec un bouton de copie",
+    "it": "Blocchi di codice nel font a spaziatura fissa del sistema, ognuno con un pulsante di copia",
+    "ru": "Блоки кода системным моноширинным шрифтом, у каждого кнопка копирования"
+  },
+  "Diagrams and alerts": {
+    "de": "Diagramme und Hinweisblöcke",
+    "es": "Diagramas y avisos",
+    "fr": "Diagrammes et encadrés",
+    "it": "Diagrammi e riquadri",
+    "ru": "Диаграммы и оповещения"
+  },
+  "Mermaid: flowcharts, sequence, class and state diagrams, pie charts and more": {
+    "de": "Mermaid: Fluss-, Sequenz-, Klassen- und Zustandsdiagramme, Kreisdiagramme und mehr",
+    "es": "Mermaid: diagramas de flujo, de secuencia, de clases y de estados, gráficos circulares y más",
+    "fr": "Mermaid : organigrammes, diagrammes de séquence, de classes et d’états, diagrammes circulaires et plus encore",
+    "it": "Mermaid: diagrammi di flusso, di sequenza, delle classi e di stato, grafici a torta e altro ancora",
+    "ru": "Mermaid: блок-схемы, диаграммы последовательностей, классов и состояний, круговые диаграммы и многое другое"
+  },
+  "GitHub alerts: Note, Tip, Important, Warning and Caution": {
+    "de": "GitHub-Hinweisblöcke: Note, Tip, Important, Warning und Caution",
+    "es": "Avisos de GitHub: Note, Tip, Important, Warning y Caution",
+    "fr": "Encadrés GitHub : Note, Tip, Important, Warning et Caution",
+    "it": "Riquadri di GitHub: Note, Tip, Important, Warning e Caution",
+    "ru": "Оповещения GitHub: Note, Tip, Important, Warning и Caution"
+  },
+  "A copy button for a diagram's source": {
+    "de": "Eine Kopiertaste für den Quelltext eines Diagramms",
+    "es": "Un botón para copiar el código fuente de un diagrama",
+    "fr": "Un bouton de copie pour la source d’un diagramme",
+    "it": "Un pulsante per copiare il sorgente di un diagramma",
+    "ru": "Кнопка копирования исходного текста диаграммы"
+  },
+  "Front matter and images": {
+    "de": "Front Matter und Bilder",
+    "es": "Front matter e imágenes",
+    "fr": "Front matter et images",
+    "it": "Front matter e immagini",
+    "ru": "Front matter и изображения"
+  },
+  "A placeholder for an image that can't be shown": {
+    "de": "Ein Platzhalter für Bilder, die nicht angezeigt werden können",
+    "es": "Un marcador para las imágenes que no se pueden mostrar",
+    "fr": "Un repère pour une image qui ne peut pas s’afficher",
+    "it": "Un segnaposto per le immagini che non si possono mostrare",
+    "ru": "Заглушка вместо изображения, которое нельзя показать"
+  },
+  "HTML": {
+    "de": "HTML",
+    "es": "HTML",
+    "fr": "HTML",
+    "it": "HTML",
+    "ru": "HTML"
+  },
+  "Headings, and centered or right-aligned text": {
+    "de": "Überschriften sowie zentrierter oder rechtsbündiger Text",
+    "es": "Encabezados y texto centrado o alineado a la derecha",
+    "fr": "Titres, et texte centré ou aligné à droite",
+    "it": "Titoli e testo centrato o allineato a destra",
+    "ru": "Заголовки и текст по центру или по правому краю"
+  },
+  "Sized images": {
+    "de": "Bilder mit Größenangabe",
+    "es": "Imágenes con tamaño",
+    "fr": "Images dimensionnées",
+    "it": "Immagini dimensionate",
+    "ru": "Изображения с размерами"
+  },
+  "Simple tables": {
+    "de": "Einfache Tabellen",
+    "es": "Tablas sencillas",
+    "fr": "Tableaux simples",
+    "it": "Tabelle semplici",
+    "ru": "Простые таблицы"
+  },
+  "Expandable sections": {
+    "de": "Aufklappbare Abschnitte",
+    "es": "Secciones desplegables",
+    "fr": "Sections dépliables",
+    "it": "Sezioni espandibili",
+    "ru": "Раскрывающиеся разделы"
+  },
+  "Comments: hidden, or shown if you like": {
+    "de": "Kommentare: ausgeblendet oder auf Wunsch eingeblendet",
+    "es": "Comentarios: ocultos, o visibles si quieres",
+    "fr": "Commentaires : masqués, ou affichés si vous le souhaitez",
+    "it": "Commenti: nascosti, o visibili se vuoi",
+    "ru": "Комментарии: скрыты или показаны, по желанию"
+  },
+  "Which Markdown MinimalMD renders: text, lists, tables, code, Mermaid diagrams, GitHub alerts, YAML front matter, local images and a safe subset of HTML.": {
+    "de": "Welches Markdown MinimalMD darstellt: Text, Listen, Tabellen, Code, Mermaid-Diagramme, GitHub-Hinweisblöcke, YAML-Front-Matter, lokale Bilder und HTML.",
+    "es": "Qué Markdown renderiza MinimalMD: texto, listas, tablas, código, diagramas de Mermaid, avisos de GitHub, front matter YAML, imágenes locales y HTML seguro.",
+    "fr": "Le Markdown rendu par MinimalMD : texte, listes, tableaux, code, diagrammes Mermaid, encadrés GitHub, front matter YAML, images locales et HTML sûr.",
+    "it": "Il Markdown visualizzato da MinimalMD: testo, elenchi, tabelle, codice, diagrammi Mermaid, riquadri di GitHub, front matter YAML, immagini locali e HTML.",
+    "ru": "Какой Markdown отрисовывает MinimalMD: текст, списки, таблицы, код, диаграммы Mermaid, оповещения GitHub, YAML front matter, локальные изображения и HTML."
+  },
+  "How do I open documents in tabs?": {
+    "de": "Wie öffne ich Dokumente in Tabs?",
+    "es": "¿Cómo abro documentos en pestañas?",
+    "fr": "Comment ouvrir des documents dans des onglets ?",
+    "it": "Come apro i documenti nei pannelli?",
+    "ru": "Как открывать документы во вкладках?"
+  },
+  "Choose <em>File → New Tab</em> or press <kbd>⌘T</kbd>. To open every document as a tab, turn on <em>Open documents in tabs instead of new windows</em> in <em>Settings → General</em>. To see all your tabs at once, choose <em>View → Show All Tabs</em> or press <kbd>⇧⌘\\</kbd>.": {
+    "de": "Wähle <em>Ablage → Neuer Tab</em> oder drücke <kbd>⌘T</kbd>. Um jedes Dokument als Tab zu öffnen, aktiviere <em>Dokumente in Tabs statt neuen Fenstern öffnen</em> in <em>Einstellungen → Allgemein</em>. Um alle Tabs auf einmal zu sehen, wähle <em>Darstellung → Alle Tabs einblenden</em> oder drücke <kbd>⇧⌘\\</kbd>.",
+    "es": "Elige <em>Archivo → Nueva pestaña</em> o presiona <kbd>⌘T</kbd>. Para abrir cada documento como pestaña, activa <em>Abrir documentos en pestañas en lugar de abrirlos en ventanas</em> en <em>Configuración → General</em>. Para ver todas las pestañas a la vez, elige <em>Visualización → Mostrar todas las pestañas</em> o presiona <kbd>⇧⌘\\</kbd>.",
+    "fr": "Choisissez <em>Fichier → Nouvel onglet</em> ou appuyez sur <kbd>⌘T</kbd>. Pour ouvrir chaque document dans un onglet, activez <em>Ouvrir les documents dans des onglets plutôt que dans de nouvelles fenêtres</em> dans <em>Réglages → Général</em>. Pour voir tous vos onglets à la fois, choisissez <em>Présentation → Afficher tous les onglets</em> ou appuyez sur <kbd>⇧⌘\\</kbd>.",
+    "it": "Scegli <em>File → Nuovo pannello</em> o premi <kbd>⌘T</kbd>. Per aprire ogni documento in un pannello, attiva <em>Apri documenti in pannelli anziché in finestre</em> in <em>Impostazioni → Generali</em>. Per vedere tutti i pannelli insieme, scegli <em>Vista → Mostra tutti i pannelli</em> o premi <kbd>⇧⌘\\</kbd>.",
+    "ru": "Выберите <em>Файл → Новая вкладка</em> или нажмите <kbd>⌘T</kbd>. Чтобы каждый документ открывался во вкладке, включите <em>Открывать документы во вкладках, а не в новых окнах</em> в <em>Настройках → Основные</em>. Чтобы увидеть все вкладки сразу, выберите <em>Вид → Показать все вкладки</em> или нажмите <kbd>⇧⌘\\</kbd>."
+  },
+  "How can I support MinimalMD?": {
+    "de": "Wie kann ich MinimalMD unterstützen?",
+    "es": "¿Cómo puedo apoyar MinimalMD?",
+    "fr": "Comment soutenir MinimalMD ?",
+    "it": "Come posso sostenere MinimalMD?",
+    "ru": "Как поддержать MinimalMD?"
+  },
+  "Reading in MinimalMD is free, and always will be. If the app is useful to you, there are two ways to help, both in <em>Settings → Support</em>:": {
+    "de": "Lesen in MinimalMD ist kostenlos und bleibt es auch. Wenn dir die App nützt, kannst du auf zwei Arten helfen, beide in <em>Einstellungen → Unterstützung</em>:",
+    "es": "Leer en MinimalMD es gratis, y siempre lo será. Si la app te resulta útil, hay dos formas de ayudar, ambas en <em>Configuración → Apoyo</em>:",
+    "fr": "Lire dans MinimalMD est gratuit, et le restera toujours. Si l’app vous est utile, vous pouvez aider de deux façons, dans <em>Réglages → Soutien</em> :",
+    "it": "Leggere in MinimalMD è gratis, e lo sarà sempre. Se l’app ti è utile, puoi aiutare in due modi, entrambi in <em>Impostazioni → Sostegno</em>:",
+    "ru": "Читать в MinimalMD можно бесплатно, и так будет всегда. Если приложение вам полезно, помочь можно двумя способами, оба в <em>Настройках → Поддержка</em>:"
+  },
+  "Buy the developer a coffee in the <em>Tip Jar</em>. Each tip is a one-time purchase through the App Store, and as a thank-you the app shows a cup for every coffee you've bought.": {
+    "de": "Spendiere dem Entwickler einen Kaffee im <em>Trinkgeldglas</em>. Jedes Trinkgeld ist ein einmaliger Kauf über den App Store, und als Dankeschön zeigt die App für jeden gekauften Kaffee eine Tasse.",
+    "es": "Invita al desarrollador a un café en el <em>Bote de propinas</em>. Cada propina es una compra única a través del App Store y, como agradecimiento, la app muestra una taza por cada café que hayas comprado.",
+    "fr": "Offrez un café au développeur dans le <em>Pot à pourboires</em>. Chaque pourboire est un achat unique sur l’App Store et, en remerciement, l’app affiche une tasse pour chaque café acheté.",
+    "it": "Offri un caffè allo sviluppatore nel <em>Barattolo delle mance</em>. Ogni mancia è un acquisto singolo tramite l’App Store e, come ringraziamento, l’app mostra una tazzina per ogni caffè acquistato.",
+    "ru": "Угостите разработчика кофе в разделе <em>Поддержать разработку</em>. Это разовая покупка в App Store, а в благодарность приложение покажет количество купленных чашек кофе."
+  },
+  "Choose <em>Rate MinimalMD…</em> to rate or review the app on the App Store. It helps other people find it.": {
+    "de": "Wähle <em>MinimalMD bewerten …</em>, um die App im App Store zu bewerten oder eine Rezension zu schreiben. Das hilft anderen, sie zu finden.",
+    "es": "Elige <em>Calificar MinimalMD…</em> para calificar la app o escribir una reseña en el App Store. Ayuda a otras personas a encontrarla.",
+    "fr": "Choisissez <em>Évaluer MinimalMD…</em> pour laisser une note ou un avis sur l’App Store. Cela aide d’autres personnes à trouver l’app.",
+    "it": "Scegli <em>Valuta MinimalMD…</em> per valutare o recensire l’app sull’App Store. Aiuta altre persone a trovarla.",
+    "ru": "Нажмите <em>Оценить MinimalMD…</em>, чтобы поставить оценку или оставить отзыв в App Store. Это помогает другим найти приложение."
+  },
+  "That's deliberate: anything MinimalMD can't render faithfully is shown as its source rather than hidden. A Mermaid diagram with a mistake in it, or of a type MinimalMD doesn't draw yet, is shown as its code. If you think it should be rendered, please send us the document. See <a href=\"../markdown/\">what MinimalMD renders</a>.": {
+    "de": "Das ist Absicht: Was MinimalMD nicht originalgetreu darstellen kann, erscheint als Quelltext, statt verborgen zu werden. Ein Mermaid-Diagramm, das einen Fehler enthält oder dessen Typ MinimalMD noch nicht zeichnet, erscheint als Code. Wenn du meinst, dass es dargestellt werden sollte, schick uns bitte das Dokument. Siehe <a href=\"../markdown/\">was MinimalMD darstellt</a>.",
+    "es": "Es intencional: lo que MinimalMD no puede renderizar fielmente se muestra como código fuente en lugar de ocultarse. Un diagrama de Mermaid con un error, o de un tipo que MinimalMD aún no dibuja, se muestra como código. Si crees que debería renderizarse, envíanos el documento. Consulta <a href=\"../markdown/\">qué renderiza MinimalMD</a>.",
+    "fr": "C’est voulu : ce que MinimalMD ne peut pas rendre fidèlement s’affiche en code source au lieu d’être masqué. Un diagramme Mermaid qui contient une erreur, ou d’un type que MinimalMD ne dessine pas encore, s’affiche sous forme de code. Si vous pensez qu’il devrait être rendu, envoyez-nous le document. Voir <a href=\"../markdown/\">ce que MinimalMD affiche en rendu</a>.",
+    "it": "È voluto: ciò che MinimalMD non può rendere fedelmente appare come sorgente invece di essere nascosto. Un diagramma Mermaid con un errore, o di un tipo che MinimalMD non disegna ancora, appare come codice. Se pensi che debba essere reso, inviaci il documento. Vedi <a href=\"../markdown/\">cosa visualizza MinimalMD</a>.",
+    "ru": "Так и задумано: всё, что MinimalMD не может отрисовать точно, показано исходным текстом, а не скрыто. Диаграмма Mermaid с ошибкой или такого типа, который MinimalMD пока не рисует, показана как код. Если считаете, что это нужно отрисовывать, пришлите нам документ. См. <a href=\"../markdown/\">что отрисовывает MinimalMD</a>."
+  },
+  "A Markdown viewer and Quick Look extension for the Mac, with Mermaid diagrams and GitHub alerts, for your notes and the plans and reports your AI agents write.": {
+    "de": "Ein Markdown-Viewer mit Übersicht-Erweiterung für den Mac, mit Mermaid-Diagrammen und GitHub-Hinweisblöcken, für deine Notizen und die Pläne und Berichte, die deine KI-Agenten schreiben.",
+    "es": "Un visor de Markdown y extensión de Vista Rápida para Mac, con diagramas de Mermaid y avisos de GitHub, para tus notas y para los planes y reportes que escriben tus agentes de IA.",
+    "fr": "Un lecteur Markdown et une extension Coup d’œil pour Mac, avec diagrammes Mermaid et encadrés GitHub, pour vos notes et les plans et rapports qu’écrivent vos agents d’IA.",
+    "it": "Un lettore Markdown ed estensione di Visualizzazione rapida per Mac, con diagrammi Mermaid e riquadri di GitHub, per le tue note e per i piani e i report scritti dai tuoi agenti IA.",
+    "ru": "Приложение для чтения Markdown и расширение Быстрого просмотра для Mac с диаграммами Mermaid и оповещениями GitHub — для ваших заметок и для планов и отчётов, которые пишут ваши ИИ-агенты."
+  },
+  "Keyboard keys and small print": {
+    "de": "Tastaturtasten und Kleingedrucktes",
+    "es": "Teclas y letra pequeña",
+    "fr": "Touches du clavier et petits caractères",
+    "it": "Tasti della tastiera e caratteri piccoli",
+    "ru": "Клавиши и мелкий шрифт"
+  },
+  "Can I change how documents look?": {
+    "de": "Kann ich ändern, wie Dokumente aussehen?",
+    "es": "¿Puedo cambiar el aspecto de los documentos?",
+    "fr": "Puis-je changer l’apparence des documents ?",
+    "it": "Posso cambiare l’aspetto dei documenti?",
+    "ru": "Можно ли изменить вид документов?"
+  },
+  "Yes. Since version 1.3, MinimalMD has a dedicated <em>Appearance</em> pane in Settings. Open <em>Settings → Appearance</em> to:": {
+    "de": "Ja. Seit Version 1.3 hat MinimalMD in den Einstellungen einen eigenen Bereich <em>Erscheinungsbild</em>. In <em>Einstellungen → Erscheinungsbild</em> kannst du:",
+    "es": "Sí. Desde la versión 1.3, MinimalMD tiene un panel propio, <em>Apariencia</em>, en Configuración. En <em>Configuración → Apariencia</em> puedes:",
+    "fr": "Oui. Depuis la version 1.3, MinimalMD a une section dédiée, <em>Apparence</em>, dans Réglages. Dans <em>Réglages → Apparence</em>, vous pouvez :",
+    "it": "Sì. Dalla versione 1.3, MinimalMD ha una sezione dedicata, <em>Aspetto</em>, nelle Impostazioni. In <em>Impostazioni → Aspetto</em> puoi:",
+    "ru": "Да. Начиная с версии 1.3 в Настройках MinimalMD есть отдельный раздел <em>Оформление</em>. В <em>Настройках → Оформление</em> можно:"
+  },
+  "Choose <em>System</em>, <em>Light</em> or <em>Dark</em>.": {
+    "de": "<em>System</em>, <em>Hell</em> oder <em>Dunkel</em> wählen.",
+    "es": "Elegir <em>Sistema</em>, <em>Claro</em> u <em>Oscuro</em>.",
+    "fr": "Choisir <em>Système</em>, <em>Clair</em> ou <em>Sombre</em>.",
+    "it": "Scegliere <em>Sistema</em>, <em>Chiaro</em> o <em>Scuro</em>.",
+    "ru": "Выбрать <em>Как в системе</em>, <em>Светлая тема</em> или <em>Тёмная тема</em>."
+  },
+  "Make the text larger or smaller, or press <kbd>⌘+</kbd> and <kbd>⌘−</kbd> in a document.": {
+    "de": "Den Text vergrößern oder verkleinern. In einem Dokument geht das auch mit <kbd>⌘+</kbd> und <kbd>⌘−</kbd>.",
+    "es": "Agrandar o reducir el texto. En un documento también puedes presionar <kbd>⌘+</kbd> y <kbd>⌘−</kbd>.",
+    "fr": "Agrandir ou réduire le texte. Dans un document, vous pouvez aussi appuyer sur <kbd>⌘+</kbd> et <kbd>⌘−</kbd>.",
+    "it": "Ingrandire o ridurre il testo. In un documento puoi anche premere <kbd>⌘+</kbd> e <kbd>⌘−</kbd>.",
+    "ru": "Увеличить или уменьшить текст. В документе для этого можно нажать <kbd>⌘+</kbd> и <kbd>⌘−</kbd>."
+  },
+  "Show or hide local images, or press <kbd>⌥⌘L</kbd>.": {
+    "de": "Lokale Bilder ein- oder ausblenden, auch mit <kbd>⌥⌘L</kbd>.",
+    "es": "Mostrar u ocultar las imágenes locales, también con <kbd>⌥⌘L</kbd>.",
+    "fr": "Afficher ou masquer les images locales, aussi avec <kbd>⌥⌘L</kbd>.",
+    "it": "Mostrare o nascondere le immagini locali, anche con <kbd>⌥⌘L</kbd>.",
+    "ru": "Показать или скрыть локальные изображения, в том числе клавишами <kbd>⌥⌘L</kbd>."
+  },
+  "Show the comments an author left in the file, or press <kbd>⌥⌘/</kbd>.": {
+    "de": "Die Kommentare einblenden, die ein Autor in der Datei hinterlassen hat, auch mit <kbd>⌥⌘/</kbd>.",
+    "es": "Mostrar los comentarios que un autor dejó en el archivo, también con <kbd>⌥⌘/</kbd>.",
+    "fr": "Afficher les commentaires qu’un auteur a laissés dans le fichier, aussi avec <kbd>⌥⌘/</kbd>.",
+    "it": "Mostrare i commenti che un autore ha lasciato nel file, anche con <kbd>⌥⌘/</kbd>.",
+    "ru": "Показать комментарии, которые автор оставил в файле, в том числе клавишами <kbd>⌥⌘/</kbd>."
+  },
+  "Keep the copy buttons on code blocks and diagrams always in view, or show them only on hover.": {
+    "de": "Festlegen, ob die Kopiertasten an Codeblöcken und Diagrammen immer sichtbar sind oder nur, wenn der Zeiger darauf zeigt.",
+    "es": "Dejar siempre visibles los botones de copiar en bloques de código y diagramas, o mostrarlos solo al pasar el puntero.",
+    "fr": "Garder toujours visibles les boutons de copie sur les blocs de code et les diagrammes, ou ne les afficher qu’au survol.",
+    "it": "Tenere sempre visibili i pulsanti di copia su blocchi di codice e diagrammi, o mostrarli solo al passaggio del puntatore.",
+    "ru": "Всегда показывать кнопки копирования у блоков кода и диаграмм или только при наведении."
+  },
+  "Quick Look follows the same choices, except for the copy buttons: those are only in the app.": {
+    "de": "Die Übersicht folgt denselben Einstellungen, außer bei den Kopiertasten: Die gibt es nur in der App.",
+    "es": "Vista Rápida sigue las mismas opciones, salvo los botones de copiar, que solo están en la app.",
+    "fr": "Coup d’œil suit les mêmes choix, sauf pour les boutons de copie : ils n’existent que dans l’app.",
+    "it": "Visualizzazione rapida segue le stesse scelte, tranne che per i pulsanti di copia: sono solo nell’app.",
+    "ru": "Быстрый просмотр следует тем же настройкам, кроме кнопок копирования: они есть только в приложении."
   }
 }
