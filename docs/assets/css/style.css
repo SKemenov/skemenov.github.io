@@ -122,7 +122,7 @@
   --fx-shot:
     drop-shadow(0 0 .5px color-mix(in srgb, var(--accent) 90%, transparent))
     drop-shadow(0 0 1px color-mix(in srgb, var(--accent) 45%, transparent))
-    drop-shadow(0 30px 70px var(--glow))
+    drop-shadow(0 30px 70px color-mix(in srgb, var(--btn) 45%, transparent))
     drop-shadow(0 16px 32px var(--shadow));
   --ar-1610: 16 / 10;
 }
