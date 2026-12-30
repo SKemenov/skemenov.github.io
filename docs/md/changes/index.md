@@ -15,7 +15,7 @@ Every release and what changed in it, newest first.
 
 ## 1.3.0
 
-Release day
+December 30, 2026
 {: .meta}
 
 NEW
