@@ -6,12 +6,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="apple-itunes-app" content="app-id=6808280979">
   <title>MinimalMD – Markdown-Viewer für den Mac</title>
-  <meta name="description" content="Kostenloser Markdown-Viewer für den Mac. Lies, was du und deine KI-Agenten schreiben – nativ dargestellt, live und in der Übersicht. Nichts erfasst.">
+  <meta name="description" content="Kostenloser Markdown-Viewer für den Mac, mit Mermaid-Diagrammen. Lies, was du und deine KI-Agenten schreiben, live und in der Übersicht. Nichts wird erfasst.">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Sergey Kemenov">
   <meta property="og:locale" content="de_DE">
   <meta property="og:title" content="MinimalMD – Markdown-Viewer für den Mac">
-  <meta property="og:description" content="Kostenloser Markdown-Viewer für den Mac. Lies, was du und deine KI-Agenten schreiben – nativ dargestellt, live und in der Übersicht. Nichts erfasst.">
+  <meta property="og:description" content="Kostenloser Markdown-Viewer für den Mac, mit Mermaid-Diagrammen. Lies, was du und deine KI-Agenten schreiben, live und in der Übersicht. Nichts wird erfasst.">
   <meta property="og:url" content="https://skemenov.com/md/de/">
   <meta property="og:image" content="https://skemenov.com/assets/img/og/md-de.jpg">
   <meta property="og:image:width" content="1200">
@@ -28,8 +28,8 @@
   <link rel="alternate" hreflang="ru" href="https://skemenov.com/md/ru/">
   <link rel="alternate" hreflang="x-default" href="https://skemenov.com/md/">
   <!-- /hreflang -->
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "MinimalMD", "alternateName": "Minimal.md", "description": "Ein Markdown-Viewer mit Übersicht-Erweiterung für den Mac, für deine Notizen und für die Pläne und Berichte deiner KI-Agenten.", "operatingSystem": "macOS 15.6 Sequoia oder neuer", "applicationCategory": "ProductivityApplication", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "url": "https://skemenov.com/md/de/", "downloadUrl": "https://apps.apple.com/app/apple-store/id6808280979?pt=102473809&ct=site&mt=8", "image": "https://skemenov.com/assets/img/md/icon-light-512.png", "author": {"@type": "Person", "name": "Sergey Kemenov", "url": "https://skemenov.com/", "jobTitle": "iOS- und macOS-Entwickler", "sameAs": ["https://github.com/SKemenov", "https://t.me/skemenov"]}, "inLanguage": "de"}</script>
-  <link rel="stylesheet" href="../../assets/css/style.css?v=4">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "MinimalMD", "alternateName": "Minimal.md", "description": "Ein Markdown-Viewer mit Übersicht-Erweiterung für den Mac, mit Mermaid-Diagrammen und GitHub-Hinweisblöcken, für deine Notizen und die Pläne und Berichte, die deine KI-Agenten schreiben.", "operatingSystem": "macOS 15.6 Sequoia oder neuer", "applicationCategory": "ProductivityApplication", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "url": "https://skemenov.com/md/de/", "downloadUrl": "https://apps.apple.com/app/apple-store/id6808280979?pt=102473809&ct=site&mt=8", "image": "https://skemenov.com/assets/img/md/icon-light-512.png", "author": {"@type": "Person", "name": "Sergey Kemenov", "url": "https://skemenov.com/", "jobTitle": "iOS- und macOS-Entwickler", "sameAs": ["https://github.com/SKemenov", "https://t.me/skemenov"]}, "inLanguage": "de"}</script>
+  <link rel="stylesheet" href="../../assets/css/style.css?v=5">
   <link rel="icon" href="../../assets/img/md/icon-light-256.png">
   <link rel="apple-touch-icon" href="../../assets/img/md/icon-light-256.png">
   <script src="../../assets/js/carousel.js" defer></script>
@@ -51,7 +51,7 @@
       <img class="app-icon" src="../../assets/img/md/icon-light-256.png" width="96" height="96" alt="App-Symbol von MinimalMD">
       <p class="eyebrow">Markdown-Viewer &amp; Übersicht</p>
       <h1>Öffne eine Markdown-Datei und lies sie einfach.</h1>
-      <p class="sub">MinimalMD (ehemals Minimal.md) öffnet die .md-Dateien, die du und deine KI-Agenten schreiben, und zeigt sie so, wie sie gelesen werden sollen – und verändert sie nie.</p>
+      <p class="sub">MinimalMD öffnet die .md-Dateien, die du und deine KI-Agenten schreiben, und zeigt sie so, wie sie gelesen werden sollen – und verändert sie nie.</p>
       <div class="ctas">
         <a class="store-badge" href="https://apps.apple.com/app/apple-store/id6808280979?pt=102473809&amp;ct=site&amp;mt=8"><img src="../../assets/img/md/badges/de.svg" width="156" height="40" alt="Laden im Mac App Store"></a>
       </div>
@@ -88,7 +88,7 @@
         <div class="card">
           <div class="glyph" aria-hidden="true">∅</div>
           <h3>Privat von Grund auf</h3>
-          <p>Keine Netzwerkverbindungen, keine erfassten Daten, und Bilder aus dem Internet werden nie geladen. Die App liest nur die Dateien, die du öffnest, und die Ordner, die du freigibst.</p>
+          <p>Keine Netzwerkverbindungen (außer zum App Store), keine erfassten Daten, und Bilder aus dem Internet werden nie geladen. Die App liest nur die Dateien, die du öffnest, und die Ordner, die du freigibst.</p>
         </div>
       </div>
     </section>
@@ -100,30 +100,87 @@
       </div>
       <div class="carousel" data-carousel>
         <ol class="track" tabindex="0" aria-label="Bildschirmfotos">
-          <li class="slide" aria-label="1 von 5">
+          <li class="slide" aria-label="1 von 6">
             <div class="stage"><div class="shot"><img src="../../assets/img/md/de/1-agents.png" width="1600" height="933" loading="lazy" alt="Der Plan eines KI-Agenten in MinimalMD, mitten in der Arbeit: einige Aufgaben abgehakt, andere noch offen."></div></div>
             <p class="caption"><strong>Lies mit, während dein KI-Agent schreibt.</strong> Das Fenster aktualisiert sich bei jeder Änderung und behält deine Position. AGENTS.md und andere Anweisungen lesen sich klar, und Skills zeigen ihr YAML-Front-Matter als übersichtliche Tabelle.</p>
           </li>
-          <li class="slide" aria-label="2 von 5">
-            <div class="stage"><div class="shot"><img src="../../assets/img/md/de/3-content.png" width="1600" height="933" loading="lazy" alt="Eine dargestellte Tabelle, eine Aufgabenliste und ein Swift-Codeblock."></div></div>
+          <li class="slide" aria-label="2 von 6">
+            <div class="stage"><div class="shot"><img src="../../assets/img/md/de/3-diagram.png" width="1600" height="933" loading="lazy" alt="Ein Mermaid-Flussdiagramm im Dokument, darunter drei GitHub-Hinweisblöcke: Note, Tip und Important."></div></div>
+            <p class="caption"><strong>Diagramme und Hinweisblöcke direkt im Text.</strong> Mermaid-Flussdiagramme, Sequenzdiagramme und mehr erscheinen direkt im Dokument, und jeder GitHub-Hinweisblock hat seine eigene Farbe und sein eigenes Symbol.</p>
+          </li>
+          <li class="slide" aria-label="3 von 6">
+            <div class="stage"><div class="shot"><img src="../../assets/img/md/de/4-content.png" width="1600" height="933" loading="lazy" alt="Eine dargestellte Tabelle, eine Aufgabenliste und ein Swift-Codeblock."></div></div>
             <p class="caption"><strong>Tabellen, Aufgabenlisten und Code.</strong> GitHub-Flavored Markdown, nativ dargestellt: Tabellen behalten ihre Ausrichtung, Aufgabenlisten zeigen ihre Kästchen, und Codeblöcke bleiben in Festbreitenschrift.</p>
           </li>
-          <li class="slide" aria-label="3 von 5">
-            <div class="stage"><div class="shot"><img src="../../assets/img/md/de/4-quick-look.png" width="1600" height="933" loading="lazy" alt="Eine Markdown-Datei, dargestellt im Übersichtsfenster des Finder."></div></div>
+          <li class="slide" aria-label="4 von 6">
+            <div class="stage"><div class="shot"><img src="../../assets/img/md/de/5-quick-look.png" width="1600" height="933" loading="lazy" alt="Eine Markdown-Datei, dargestellt im Übersichtsfenster des Finder."></div></div>
             <p class="caption"><strong>Sieht in der Übersicht genauso aus.</strong> Die Vorschau im Finder nutzt den Renderer der App, daher liest sich ein Dokument genau wie in MinimalMD.</p>
           </li>
-          <li class="slide" aria-label="4 von 5">
-            <div class="stage"><div class="shot"><img src="../../assets/img/md/de/5-light-and-dark.png" width="1600" height="933" loading="lazy" alt="Ein Dokument, in der Mitte geteilt: links heller Modus, rechts dunkler Modus."></div></div>
-            <p class="caption"><strong>Zu Hause in Hell und Dunkel.</strong> Dokumente folgen dem Erscheinungsbild deines Mac, mit den Systemschriften und einer Textgröße, die du anpassen kannst.</p>
+          <li class="slide" aria-label="5 von 6">
+            <div class="stage"><div class="shot"><img src="../../assets/img/md/de/6-light-and-dark.png" width="1600" height="933" loading="lazy" alt="Ein Dokument, in der Mitte geteilt: links heller Modus, rechts dunkler Modus."></div></div>
+            <p class="caption"><strong>Zu Hause in Hell und Dunkel.</strong> Dokumente folgen dem Erscheinungsbild deines Mac oder dem, das du wählst, mit den Systemschriften und einer Textgröße, die du anpassen kannst.</p>
           </li>
-          <li class="slide" aria-label="5 von 5">
-            <div class="stage"><div class="shot"><img src="../../assets/img/md/de/6-privacy.png" width="1600" height="933" loading="lazy" alt="Einstellungen, Datenschutz: die Standardordner und weitere freigegebene Ordner, jeweils mit einer Taste, um den Zugriff zu erlauben oder zu entziehen."></div></div>
+          <li class="slide" aria-label="6 von 6">
+            <div class="stage"><div class="shot"><img src="../../assets/img/md/de/7-privacy.png" width="1600" height="933" loading="lazy" alt="Einstellungen, Datenschutz: die Standardordner und weitere freigegebene Ordner, jeweils mit einer Taste, um den Zugriff zu erlauben oder zu entziehen."></div></div>
             <p class="caption"><strong>Alle freigegebenen Ordner an einem Ort.</strong> Einstellungen → Datenschutz listet jeden Ordner, den MinimalMD lesen darf. Entziehe den Zugriff für einzelne oder alle auf einmal.</p>
           </li>
         </ol>
         <div class="carousel-nav" hidden>
           <button type="button" class="prev" aria-label="Vorheriges Bildschirmfoto"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
           <button type="button" class="next" aria-label="Nächstes Bildschirmfoto"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-head">
+        <p class="eyebrow">Im Dokument</p>
+        <h2>Markdown und noch viel mehr.</h2>
+        <p class="sub">Dargestellt, nicht als Quelltext gezeigt.</p>
+      </div>
+      <div class="grid">
+        <div class="card">
+          <div class="glyph" aria-hidden="true">◇</div>
+          <h3>Mermaid-Diagramme</h3>
+          <span class="tag">Neu</span>
+          <p>Flussdiagramme, Sequenzdiagramme und mehr, direkt im Dokument und in der Übersicht gezeichnet.</p>
+          <p>Sie werden auf deinem Mac gezeichnet, nichts wird irgendwohin gesendet.</p>
+        </div>
+        <div class="card">
+          <div class="glyph" aria-hidden="true">!</div>
+          <h3>GitHub-Hinweisblöcke</h3>
+          <span class="tag">Neu</span>
+          <p>Note, Tip, Important, Warning und Caution haben jeweils eine eigene Farbe und ein eigenes Symbol.</p>
+        </div>
+        <div class="card">
+          <div class="glyph" aria-hidden="true">▦</div>
+          <h3>Tabellen und Code</h3>
+          <span class="tag improved">Verbessert</span>
+          <p>Tabellen behalten ihre Ausrichtung, und Code bleibt in Festbreitenschrift.</p>
+          <p>Kopiere einen Codeblock oder den Quelltext eines Diagramms mit einem Klick.</p>
+        </div>
+        <div class="card">
+          <div class="glyph" aria-hidden="true">‹›</div>
+          <h3>HTML und Kommentare</h3>
+          <span class="tag improved">Verbessert</span>
+          <p>Zentrierter Text, Bilder mit Größenangabe, einfache Tabellen und aufklappbare Abschnitte.</p>
+          <p>Neugierig, welche Notizen Autoren in Kommentaren verstecken? Blende sie ein.</p>
+          <p class="keys"><kbd>⌥⌘/</kbd></p>
+        </div>
+        <div class="card">
+          <div class="glyph" aria-hidden="true">▣</div>
+          <h3>Bilder</h3>
+          <p>Bilder neben deinem Dokument erscheinen an ihrer Stelle.</p>
+          <p>Bilder aus dem Internet werden nie geladen: Du siehst einen Platzhalter mit der Bildbeschreibung statt einer Lücke.</p>
+          <p class="keys"><kbd>⌥⌘L</kbd></p>
+        </div>
+        <div class="card">
+          <div class="glyph" aria-hidden="true">↗</div>
+          <h3>Links, die funktionieren</h3>
+          <span class="tag improved">Verbessert</span>
+          <p>Ein Link zu einer Überschrift scrollt dorthin.</p>
+          <p>Ein Link zu einer anderen Markdown-Datei öffnet sie, direkt an der Überschrift, wenn der Link eine nennt.</p>
+          <p>Weblinks öffnen sich in deinem Browser.</p>
         </div>
       </div>
     </section>
@@ -150,34 +207,41 @@
           <p class="keys"><kbd>⌘↑</kbd> <kbd>⌘↓</kbd> <kbd>⌥⌘↑</kbd> <kbd>⌥⌘↓</kbd></p>
         </div>
         <div class="card">
-          <div class="glyph" aria-hidden="true">↗</div>
-          <h3>Links, die funktionieren</h3>
-          <p>Ein Link zu einer Überschrift scrollt dorthin.</p>
-          <p>Ein Link zu einer anderen Markdown-Datei öffnet sie.</p>
-          <p>Weblinks öffnen sich in deinem Browser.</p>
+          <div class="glyph" aria-hidden="true">⧉</div>
+          <h3>Tabs</h3>
+          <span class="tag">Neu</span>
+          <p>Öffne Dokumente als Tabs in einem Fenster.</p>
+          <p>Einen verloren? „Alle Tabs einblenden“ zeigt sie alle auf einmal.</p>
+          <p class="keys"><kbd>⌘T</kbd> <kbd>⇧⌘\</kbd></p>
         </div>
         <div class="card">
           <div class="glyph" aria-hidden="true">A</div>
           <h3>Komfort</h3>
-          <p>Vergrößere oder verkleinere den Text in der Symbolleiste – alle Fenster und die Übersicht folgen.</p>
-          <p>Hell oder dunkel: MinimalMD folgt dem Erscheinungsbild deines Mac.</p>
+          <span class="tag improved">Verbessert</span>
+          <p>Vergrößere oder verkleinere den Text: Alle Fenster und die Übersicht folgen.</p>
+          <p>Wähle „System“, „Hell“ oder „Dunkel“ in Einstellungen → Erscheinungsbild.</p>
           <p class="keys"><kbd>⌘+</kbd> <kbd>⌘−</kbd> <kbd>⌘0</kbd></p>
-        </div>
-        <div class="card">
-          <div class="glyph" aria-hidden="true">▣</div>
-          <h3>Bilder</h3>
-          <p>Bilder neben deinem Dokument erscheinen an ihrer Stelle.</p>
-          <p>Bilder aus dem Internet werden nie geladen: Du siehst einen Platzhalter mit der Bildbeschreibung statt einer Lücke.</p>
-          <p class="keys"><kbd>⌥⌘L</kbd></p>
         </div>
         <div class="card">
           <div class="glyph" aria-hidden="true">⌘</div>
           <h3>Kontext</h3>
           <p>Wähle Text aus für alles, was macOS bietet: „Nachschlagen“, „Übersetzen“, Schreibtools, „Siri fragen“ und Dienste.</p>
-          <p>Du brauchst den ganzen Text? „Dokument als Markdown kopieren“ in der Symbolleiste oder im Menü „Bearbeiten“ kopiert den gesamten Quelltext.</p>
-          <p>Du willst ihn ändern? „In … öffnen“ in der Symbolleiste oder unter Ablage → In … öffnen übergibt das Dokument an den Editor, den du in Einstellungen → Allgemein auswählst.</p>
+        </div>
+        <div class="card">
+          <div class="glyph" aria-hidden="true">✎</div>
+          <h3>Kopieren und bearbeiten</h3>
+          <p>„Dokument als Markdown kopieren“ kopiert den gesamten Quelltext.</p>
+          <p>„In … öffnen“ übergibt das Dokument an den Editor, den du in Einstellungen → Allgemein auswählst.</p>
           <p class="keys"><kbd>⇧⌘C</kbd> <kbd>⌘E</kbd></p>
         </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-head">
+        <p class="eyebrow">Kurzbefehle</p>
+        <h2>Hände auf die Tastatur.</h2>
+        <p class="sub">Alle Kurzbefehle in MinimalMD, auf <a href="shortcuts/">einer Seite</a>.</p>
       </div>
     </section>
 

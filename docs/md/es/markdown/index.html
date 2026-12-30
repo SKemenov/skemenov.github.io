@@ -5,12 +5,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Markdown compatible con MinimalMD</title>
-  <meta name="description" content="Qué Markdown renderiza MinimalMD: texto, encabezados, listas y listas de tareas, tablas y código, front matter YAML, imágenes locales y HTML seguro.">
+  <meta name="description" content="Qué Markdown renderiza MinimalMD: texto, listas, tablas, código, diagramas de Mermaid, avisos de GitHub, front matter YAML, imágenes locales y HTML seguro.">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Sergey Kemenov">
   <meta property="og:locale" content="es_419">
   <meta property="og:title" content="Markdown compatible con MinimalMD">
-  <meta property="og:description" content="Qué Markdown renderiza MinimalMD: texto, encabezados, listas y listas de tareas, tablas y código, front matter YAML, imágenes locales y HTML seguro.">
+  <meta property="og:description" content="Qué Markdown renderiza MinimalMD: texto, listas, tablas, código, diagramas de Mermaid, avisos de GitHub, front matter YAML, imágenes locales y HTML seguro.">
   <meta property="og:url" content="https://skemenov.com/md/es/markdown/">
   <meta property="og:image" content="https://skemenov.com/assets/img/og/md-es.jpg">
   <meta property="og:image:width" content="1200">
@@ -27,7 +27,7 @@
   <link rel="alternate" hreflang="ru" href="https://skemenov.com/md/ru/markdown/">
   <link rel="alternate" hreflang="x-default" href="https://skemenov.com/md/markdown/">
   <!-- /hreflang -->
-  <link rel="stylesheet" href="../../../assets/css/style.css?v=4">
+  <link rel="stylesheet" href="../../../assets/css/style.css?v=5">
   <link rel="icon" href="../../../assets/img/md/icon-light-256.png">
   <link rel="apple-touch-icon" href="../../../assets/img/md/icon-light-256.png">
 </head>
@@ -76,16 +76,34 @@
           <ul class="checks">
             <li>Tablas con alineación de columnas</li>
             <li>Negrita, cursiva, código y enlaces en las celdas</li>
-            <li>Bloques de código en la fuente monoespaciada del sistema</li>
+            <li>Bloques de código en la fuente monoespaciada del sistema, cada uno con un botón de copiar</li>
           </ul>
         </div>
         <div class="card">
-          <h3>Extras</h3>
+          <h3>Diagramas y avisos</h3>
+          <ul class="checks">
+            <li>Mermaid: diagramas de flujo, de secuencia, de clases y de estados, gráficos circulares y más</li>
+            <li>Avisos de GitHub: Note, Tip, Important, Warning y Caution</li>
+            <li>Un botón para copiar el código fuente de un diagrama</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Front matter e imágenes</h3>
           <ul class="checks">
             <li>Front matter YAML, mostrado como tabla</li>
             <li>Imágenes locales, también con enlace</li>
-            <li>HTML: texto centrado, imágenes con tamaño, tablas sencillas</li>
-            <li>Los comentarios HTML permanecen ocultos</li>
+            <li>Un marcador para las imágenes que no se pueden mostrar</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>HTML</h3>
+          <ul class="checks">
+            <li>Encabezados y texto centrado o alineado a la derecha</li>
+            <li>Imágenes con tamaño</li>
+            <li>Tablas sencillas</li>
+            <li>Secciones desplegables</li>
+            <li>Teclas y letra pequeña</li>
+            <li>Comentarios: ocultos, o visibles si quieres</li>
           </ul>
         </div>
       </div>

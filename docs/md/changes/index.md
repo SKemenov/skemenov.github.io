@@ -13,6 +13,24 @@ Changes
 Every release and what changed in it, newest first.
 {: .sub}
 
+## 1.3.0
+
+December 30, 2026
+{: .meta}
+
+NEW
+{: .eyebrow}
+
+- Mermaid diagrams: flowcharts, sequence diagrams and more, drawn right in the document
+- GitHub alerts: Note, Tip, Important, Warning and Caution, each with its own color and icon
+- Tabs: open documents as tabs in one window, or see them all with Show All Tabs
+- Copy buttons on code blocks and diagrams, always or on hover
+- More HTML tags render as what they mean, and HTML comments can be shown
+- A link to a heading in another Markdown file opens that file at the heading
+- A new Appearance pane in Settings
+- What's New in MinimalMD opens after each update, and the Help covers more
+- Support MinimalMD: buy the developer a coffee or rate the app from Settings → Support
+
 ## 1.2.0
 
 November 16, 2026

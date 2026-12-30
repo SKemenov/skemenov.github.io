@@ -15,6 +15,8 @@
   --tint: color-mix(in srgb, var(--accent) 15%, transparent);
   --edge-soft: color-mix(in srgb, var(--accent) 30%, transparent);
   --edge: color-mix(in srgb, var(--accent) 55%, transparent);
+  --new: #fbbf24;
+  --edge-new: color-mix(in srgb, var(--new) 55%, transparent);
   --btn: #2dd4bf;
   --btn-hover: var(--accent);
   --btn-text: var(--bg);
@@ -274,6 +276,23 @@ code { font: var(--fs-code) var(--mono); background: var(--surface-strong); padd
 .card p + p { margin-top: var(--sp-xxs); }
 .card .keys { margin-top: var(--sp-xl); display: flex; flex-wrap: wrap; gap: var(--sp-s); }
 kbd { font: var(--fw-medium) var(--fs-xxs)/1 var(--mono); color: var(--text); letter-spacing: var(--ls-kbd); padding: var(--sp-xs) calc(var(--sp-s) - var(--ls-kbd)) var(--sp-xs) var(--sp-s); border-radius: var(--radius-xxs); border: var(--border-s) solid var(--border); background: var(--surface); }
+.tag {
+  font: var(--fw-semibold) var(--fs-xxs)/1 var(--mono);
+  letter-spacing: var(--ls-eyebrow);
+  text-transform: uppercase;
+  color: var(--new);
+  padding: var(--sp-xs) calc(var(--sp-s) - var(--ls-eyebrow)) var(--sp-xs) var(--sp-s);
+  border: var(--border-s) solid var(--edge-new);
+  border-radius: var(--radius-xxs);
+}
+.tag.improved { color: var(--accent); border-color: var(--edge); }
+.card:has(> .tag) { position: relative; }
+.card > .tag { position: absolute; right: var(--sp-xxxl); top: calc(var(--sp-xxxl) + var(--size-glyph) / 2); transform: translateY(-50%); }
+.shortcuts { margin: var(--sp-m) 0 0; display: grid; gap: var(--sp-m); }
+.shortcuts > div { display: flex; justify-content: space-between; align-items: center; gap: var(--sp-m); }
+.shortcuts dt { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp-xxs) var(--sp-s); color: var(--muted); font-size: var(--fs-xs); }
+.shortcuts dd { margin: 0; flex: none; }
+.mark { color: var(--accent); }
 .card ul:not([class]) { margin: 0; padding-left: var(--sp-xl); }
 .grid { --gap: var(--sp-xl); --cols: 2; display: flex; flex-wrap: wrap; justify-content: center; gap: var(--gap); }
 .grid:has(> :nth-child(3n):last-child) { --cols: 3; }
