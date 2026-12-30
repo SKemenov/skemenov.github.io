@@ -27,7 +27,7 @@
   <link rel="alternate" hreflang="ru" href="https://skemenov.com/md/ru/support/">
   <link rel="alternate" hreflang="x-default" href="https://skemenov.com/md/support/">
   <!-- /hreflang -->
-  <link rel="stylesheet" href="../../../assets/css/style.css?v=4">
+  <link rel="stylesheet" href="../../../assets/css/style.css?v=5">
   <script src="../../../assets/js/contact.js" defer></script>
   <link rel="icon" href="../../../assets/img/md/icon-light-256.png">
   <link rel="apple-touch-icon" href="../../../assets/img/md/icon-light-256.png">
@@ -61,22 +61,58 @@
     <p>MinimalMD est gratuit <a href="https://apps.apple.com/app/apple-store/id6808280979?pt=102473809&amp;ct=site&amp;mt=8">sur le Mac App Store</a> et nécessite macOS 15.6 Sequoia ou ultérieur.</p>
 
     <h3>Pourquoi les images de mon document ne s’affichent-elles pas ?</h3>
-    <p>macOS ne laisse MinimalMD lire que les fichiers que vous ouvrez. Pour les images enregistrées à côté de votre document, une barre apparaît en bas de la fenêtre : choisissez-y le dossier pour autoriser l’accès. Vous pouvez vérifier et retirer l’accès à tout moment dans Réglages → Confidentialité. Les images du web ne sont jamais chargées : MinimalMD n’établit aucune connexion réseau.</p>
+    <p>macOS ne laisse MinimalMD lire que les fichiers que vous ouvrez. Pour les images enregistrées à côté de votre document, une barre apparaît en bas de la fenêtre : choisissez-y le dossier pour autoriser l’accès.</p>
+    <p>C’est à vous de décider : sans accès, vous voyez à la place un repère avec la description de l’image. Pour masquer aussi ces repères, désactivez <em>Images locales</em> dans la barre d’outils ou appuyez sur <kbd>⌥⌘L</kbd>. Vous pouvez vérifier et retirer l’accès à tout moment dans <em>Réglages → Confidentialité</em>.</p>
+    <p>Les images du web ne sont jamais chargées ; vous voyez là aussi un repère.</p>
 
     <h3>Coup d’œil n’affiche pas mes fichiers Markdown en rendu.</h3>
-    <p>Ouvrez MinimalMD une fois après l’avoir installé, pour que macOS enregistre son extension Coup d’œil. Si les aperçus affichent toujours du texte brut, vérifiez que MinimalMD est activé dans Réglages Système → Général → Ouverture et extensions → Coup d’œil.</p>
+    <p>Ouvrez MinimalMD une fois après l’avoir installé, pour que macOS enregistre son extension Coup d’œil. Si les aperçus affichent toujours du texte brut, vérifiez que MinimalMD est activé dans <em>Réglages Système → Général → Ouverture et extensions → Coup d’œil</em>.</p>
 
     <h3>Comment faire de MinimalMD mon app Markdown par défaut ?</h3>
-    <p>Ouvrez Réglages → Général et choisissez Définir par défaut. macOS vous demande de confirmer la modification.</p>
+    <p>Ouvrez <em>Réglages → Général</em> et choisissez <em>Définir par défaut</em>. macOS vous demande de confirmer la modification.</p>
 
     <h3>Comment rendre les fichiers Markdown à mon app précédente ?</h3>
-    <p>Ouvrez Réglages → Général et choisissez Rétablir à côté de « Revenir à … ». Cette ligne apparaît tant que MinimalMD est l’app par défaut et que votre app précédente est encore installée. Sinon, sélectionnez un fichier Markdown dans le Finder, choisissez Fichier → Lire les informations, choisissez une app sous Ouvrir avec, puis cliquez sur Tout modifier.</p>
+    <p>Ouvrez <em>Réglages → Général</em> et choisissez <em>Rétablir</em> à côté de <em>Revenir à …</em>. Cette ligne apparaît tant que MinimalMD est l’app par défaut et que votre app précédente est encore installée. Sinon, sélectionnez un fichier Markdown dans le Finder, choisissez <em>Fichier → Lire les informations</em>, choisissez une app sous <em>Ouvrir avec</em>, puis cliquez sur <em>Tout modifier</em>.</p>
 
     <h3>Puis-je modifier mes fichiers avec MinimalMD ?</h3>
-    <p>Non : MinimalMD est un lecteur et ne modifie jamais vos fichiers. Pour modifier un document, cliquez sur le bouton de l’éditeur dans la barre d’outils ou choisissez Fichier → Ouvrir dans… (⌘E) : MinimalMD le transmet à votre éditeur. Choisissez lequel dans Réglages → Général, ou gardez celui du système par défaut. Pour en reprendre le texte ailleurs, utilisez Copier le document au format Markdown dans la barre d’outils ou le menu Édition.</p>
+    <p>Non : MinimalMD est un lecteur et ne modifie jamais vos fichiers. Pour modifier un document, cliquez sur le bouton de l’éditeur dans la barre d’outils, choisissez <em>Fichier → Ouvrir dans…</em> ou appuyez sur <kbd>⌘E</kbd> : MinimalMD le transmet à votre éditeur. Choisissez lequel dans <em>Réglages → Général</em>, ou gardez celui du système par défaut. Pour en reprendre le texte ailleurs, utilisez <em>Copier le document au format Markdown</em> dans la barre d’outils ou le menu <em>Édition</em>.</p>
+
+    <h3>Puis-je changer l’apparence des documents ?</h3>
+    <p>Oui. Depuis la version 1.3, MinimalMD a une section dédiée, <em>Apparence</em>, dans Réglages. Dans <em>Réglages → Apparence</em>, vous pouvez :</p>
+    <ul>
+      <li>Choisir <em>Système</em>, <em>Clair</em> ou <em>Sombre</em>.</li>
+      <li>Agrandir ou réduire le texte. Dans un document, vous pouvez aussi appuyer sur <kbd>⌘+</kbd> et <kbd>⌘−</kbd>.</li>
+      <li>Afficher ou masquer les images locales, aussi avec <kbd>⌥⌘L</kbd>.</li>
+      <li>Afficher les commentaires qu’un auteur a laissés dans le fichier, aussi avec <kbd>⌥⌘/</kbd>.</li>
+      <li>Garder toujours visibles les boutons de copie sur les blocs de code et les diagrammes, ou ne les afficher qu’au survol.</li>
+    </ul>
+    <p>Coup d’œil suit les mêmes choix, sauf pour les boutons de copie : ils n’existent que dans l’app.</p>
+
+    <h3>Où trouver tous les raccourcis clavier ?</h3>
+    <p>Sur la <a href="../shortcuts/">page des raccourcis clavier</a>, ou dans l’app : choisissez <em>Aide → Aide MinimalMD</em>.</p>
+
+    <h3>Comment ouvrir des documents dans des onglets ?</h3>
+    <p>Choisissez <em>Fichier → Nouvel onglet</em> ou appuyez sur <kbd>⌘T</kbd>. Pour ouvrir chaque document dans un onglet, activez <em>Ouvrir les documents dans des onglets plutôt que dans de nouvelles fenêtres</em> dans <em>Réglages → Général</em>. Pour voir tous vos onglets à la fois, choisissez <em>Présentation → Afficher tous les onglets</em> ou appuyez sur <kbd>⇧⌘\</kbd>.</p>
 
     <h3>Une partie de mon document s’affiche en Markdown ou HTML brut.</h3>
-    <p>C’est voulu : ce que MinimalMD ne peut pas rendre fidèlement s’affiche en code source au lieu d’être masqué. Si vous pensez qu’il devrait être rendu, envoyez-nous le document. Voir <a href="../markdown/">ce que MinimalMD affiche en rendu</a>.</p>
+    <p>C’est voulu : ce que MinimalMD ne peut pas rendre fidèlement s’affiche en code source au lieu d’être masqué. Un diagramme Mermaid qui contient une erreur, ou d’un type que MinimalMD ne dessine pas encore, s’affiche sous forme de code. Si vous pensez qu’il devrait être rendu, envoyez-nous le document. Voir <a href="../markdown/">ce que MinimalMD affiche en rendu</a>.</p>
+
+    <h3>Comment soutenir MinimalMD ?</h3>
+    <p>Lire dans MinimalMD est gratuit, et le restera toujours. Si l’app vous est utile, vous pouvez aider de deux façons, dans <em>Réglages → Soutien</em> :</p>
+    <ul>
+      <li>Offrez un café au développeur dans le <em>Pot à pourboires</em>. Chaque pourboire est un achat unique sur l’App Store et, en remerciement, l’app affiche une tasse pour chaque café acheté.</li>
+      <li>Choisissez <em>Évaluer MinimalMD…</em> pour laisser une note ou un avis sur l’App Store. Cela aide d’autres personnes à trouver l’app.</li>
+    </ul>
+
+    <h3>Comment supprimer complètement MinimalMD ?</h3>
+    <p>Quittez MinimalMD, puis faites glisser l’app depuis le dossier Applications vers la Corbeille.</p>
+    <p>Vos réglages et les dossiers que vous avez partagés restent sur votre Mac, si bien qu’une réinstallation les retrouve. Pour les supprimer aussi, fermez tout aperçu Coup d’œil d’un fichier Markdown. Ensuite, pour chaque dossier ci-dessous, choisissez <em>Aller → Aller au dossier…</em> dans le Finder ou appuyez sur <kbd>⇧⌘G</kbd>, collez le chemin et appuyez sur <kbd>↵</kbd>. Appuyez sur <kbd>⌘↑</kbd> pour remonter d’un niveau, puis sur <kbd>⌘⌫</kbd> pour placer le dossier dans la Corbeille.</p>
+    <ul>
+      <li>Vos réglages et dossiers partagés :<br><code>~/Library/Group Containers/<wbr>group.com.skemenov.<wbr>MinimalMD</code></li>
+      <li>Les données propres à l’app :<br><code>~/Library/Containers/<wbr>com.skemenov.<wbr>MinimalMD</code></li>
+      <li>Les données de l’aperçu Coup d’œil :<br><code>~/Library/Containers/<wbr>com.skemenov.<wbr>MinimalMD.QuickLook</code></li>
+    </ul>
+    <p>Si le Finder ne trouve pas un dossier, c’est qu’il n’a jamais été créé : il n’y a rien à supprimer.</p>
 
     <h3>Quelles langues MinimalMD prend-il en charge ?</h3>
     <p>Allemand, anglais, espagnol, français, italien et russe, selon la langue choisie pour votre Mac. Vous avez repéré une erreur de traduction ou voulez MinimalMD dans votre langue ? <a href="https://github.com/SKemenov/skemenov.github.io/issues/new?template=translation.md">Dites-le-nous</a>.</p>

@@ -26,7 +26,7 @@
   <link rel="alternate" hreflang="ru" href="https://skemenov.com/md/ru/support/">
   <link rel="alternate" hreflang="x-default" href="https://skemenov.com/md/support/">
   <!-- /hreflang -->
-  <link rel="stylesheet" href="../../assets/css/style.css?v=4">
+  <link rel="stylesheet" href="../../assets/css/style.css?v=5">
   <script src="../../assets/js/contact.js" defer></script>
   <link rel="icon" href="../../assets/img/md/icon-light-256.png">
   <link rel="apple-touch-icon" href="../../assets/img/md/icon-light-256.png">
@@ -60,22 +60,58 @@
     <p>MinimalMD is free <a href="https://apps.apple.com/app/apple-store/id6808280979?pt=102473809&amp;ct=site&amp;mt=8">on the Mac App Store</a> and requires macOS 15.6 Sequoia or later.</p>
 
     <h3>Why don't the images in my document show?</h3>
-    <p>macOS lets MinimalMD read only the files you open. For images stored next to your document, a bar appears at the bottom of the window — choose the folder there to grant access. You can review and revoke access at any time in Settings → Privacy. Images on the web are never loaded: MinimalMD makes no network connections.</p>
+    <p>macOS lets MinimalMD read only the files you open. For images stored next to your document, a bar appears at the bottom of the window — choose the folder there to grant access.</p>
+    <p>That's up to you: without access, you see a placeholder with the image's description instead. To hide the placeholders too, turn off <em>Local Images</em> in the toolbar or press <kbd>⌥⌘L</kbd>. You can review and revoke access at any time in <em>Settings → Privacy</em>.</p>
+    <p>Images on the web are never loaded; you see a placeholder for them too.</p>
 
     <h3>Quick Look doesn't show my Markdown files rendered.</h3>
-    <p>Open MinimalMD once after installing it, so macOS registers its Quick Look extension. If previews still show plain text, check that MinimalMD is turned on in System Settings → General → Login Items &amp; Extensions → Quick Look.</p>
+    <p>Open MinimalMD once after installing it, so macOS registers its Quick Look extension. If previews still show plain text, check that MinimalMD is turned on in <em>System Settings → General → Login Items &amp; Extensions → Quick Look</em>.</p>
 
     <h3>How do I make MinimalMD my default Markdown app?</h3>
-    <p>Open Settings → General and choose Set as Default. macOS asks you to confirm the change.</p>
+    <p>Open <em>Settings → General</em> and choose <em>Set as Default</em>. macOS asks you to confirm the change.</p>
 
     <h3>How do I give Markdown files back to my previous app?</h3>
-    <p>Open Settings → General and choose Restore next to “Give it back to …”. That row appears while MinimalMD is the default and your previous app is still installed. Otherwise, select any Markdown file in Finder, choose File → Get Info, pick an app under Open with, and click Change All.</p>
+    <p>Open <em>Settings → General</em> and choose <em>Restore</em> next to <em>Give it back to …</em>. That row appears while MinimalMD is the default and your previous app is still installed. Otherwise, select any Markdown file in Finder, choose <em>File → Get Info</em>, pick an app under <em>Open with</em>, and click <em>Change All</em>.</p>
 
     <h3>Can I edit my files with MinimalMD?</h3>
-    <p>No — MinimalMD is a viewer and never changes your files. To edit a document, click the editor button in the toolbar or choose File → Open in… (⌘E): MinimalMD hands it to your editor. Choose which one in Settings → General, or keep the system default. To take its text elsewhere, use Copy Document as Markdown in the toolbar or the Edit menu.</p>
+    <p>No — MinimalMD is a viewer and never changes your files. To edit a document, click the editor button in the toolbar, choose <em>File → Open in…</em> or press <kbd>⌘E</kbd>: MinimalMD hands it to your editor. Choose which one in <em>Settings → General</em>, or keep the system default. To take its text elsewhere, use <em>Copy Document as Markdown</em> in the toolbar or the <em>Edit</em> menu.</p>
+
+    <h3>Can I change how documents look?</h3>
+    <p>Yes. Since version 1.3, MinimalMD has a dedicated <em>Appearance</em> pane in Settings. Open <em>Settings → Appearance</em> to:</p>
+    <ul>
+      <li>Choose <em>System</em>, <em>Light</em> or <em>Dark</em>.</li>
+      <li>Make the text larger or smaller, or press <kbd>⌘+</kbd> and <kbd>⌘−</kbd> in a document.</li>
+      <li>Show or hide local images, or press <kbd>⌥⌘L</kbd>.</li>
+      <li>Show the comments an author left in the file, or press <kbd>⌥⌘/</kbd>.</li>
+      <li>Keep the copy buttons on code blocks and diagrams always in view, or show them only on hover.</li>
+    </ul>
+    <p>Quick Look follows the same choices, except for the copy buttons: those are only in the app.</p>
+
+    <h3>Where can I find all the keyboard shortcuts?</h3>
+    <p>On the <a href="../shortcuts/">keyboard shortcuts page</a>, or in the app: choose <em>Help → MinimalMD Help</em>.</p>
+
+    <h3>How do I open documents in tabs?</h3>
+    <p>Choose <em>File → New Tab</em> or press <kbd>⌘T</kbd>. To open every document as a tab, turn on <em>Open documents in tabs instead of new windows</em> in <em>Settings → General</em>. To see all your tabs at once, choose <em>View → Show All Tabs</em> or press <kbd>⇧⌘\</kbd>.</p>
 
     <h3>Part of my document shows as raw Markdown or HTML.</h3>
-    <p>That's deliberate: anything MinimalMD can't render faithfully is shown as its source rather than hidden. If you think it should be rendered, please send us the document. See <a href="../markdown/">what MinimalMD renders</a>.</p>
+    <p>That's deliberate: anything MinimalMD can't render faithfully is shown as its source rather than hidden. A Mermaid diagram with a mistake in it, or of a type MinimalMD doesn't draw yet, is shown as its code. If you think it should be rendered, please send us the document. See <a href="../markdown/">what MinimalMD renders</a>.</p>
+
+    <h3>How can I support MinimalMD?</h3>
+    <p>Reading in MinimalMD is free, and always will be. If the app is useful to you, there are two ways to help, both in <em>Settings → Support</em>:</p>
+    <ul>
+      <li>Buy the developer a coffee in the <em>Tip Jar</em>. Each tip is a one-time purchase through the App Store, and as a thank-you the app shows a cup for every coffee you've bought.</li>
+      <li>Choose <em>Rate MinimalMD…</em> to rate or review the app on the App Store. It helps other people find it.</li>
+    </ul>
+
+    <h3>How do I remove MinimalMD completely?</h3>
+    <p>Quit MinimalMD, then drag it from the Applications folder to the Trash.</p>
+    <p>Your settings and the folders you've shared stay on your Mac, so a reinstall picks them up again. To remove them too, close any Quick Look preview of a Markdown file. Then, for each folder below, choose <em>Go → Go to Folder…</em> in Finder or press <kbd>⇧⌘G</kbd>, paste the path and press <kbd>↵</kbd>. Press <kbd>⌘↑</kbd> to go up one level, then <kbd>⌘⌫</kbd> to move the folder to the Trash.</p>
+    <ul>
+      <li>Your settings and shared folders:<br><code>~/Library/Group Containers/<wbr>group.com.skemenov.<wbr>MinimalMD</code></li>
+      <li>The app's own data:<br><code>~/Library/Containers/<wbr>com.skemenov.<wbr>MinimalMD</code></li>
+      <li>The Quick Look preview's data:<br><code>~/Library/Containers/<wbr>com.skemenov.<wbr>MinimalMD.QuickLook</code></li>
+    </ul>
+    <p>If Finder can't find a folder, it was never created, so there's nothing to remove.</p>
 
     <h3>Which languages does MinimalMD support?</h3>
     <p>English, French, German, Italian, Russian and Spanish, following the language set for your Mac. Spotted a translation mistake, or want MinimalMD in your language? <a href="https://github.com/SKemenov/skemenov.github.io/issues/new?template=translation.md">Let us know</a>.</p>
